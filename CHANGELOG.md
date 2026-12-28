@@ -13,6 +13,7 @@ This file starts at 0.28.0. Notes for earlier releases are on the
 ### Added
 
 - The Timeline page opens with a combined chart: consumption as a line, with repairs and services placed on it and other expenses along the bottom. Tap a point, or use the arrow keys, to see its date, cost, reading and notes under the chart. Shows the last 12 months or all time.
+- `flask import-may` adds what May's backup leaves out (notes, mileage allowances, trip templates, engine-hour intervals) and keeps May's details that have no field here as notes. See [Moving from May](docs/usage.md#moving-from-may).
 
 ## [0.59.0] - 2026-12-24
 

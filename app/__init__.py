@@ -585,6 +585,9 @@ def create_app(config_class=Config):
     app.register_blueprint(design.bp)
     app.register_blueprint(backups.bp)
 
+    from app.services.may_import import import_may_command
+    app.cli.add_command(import_may_command)
+
     # Per-user permissions (#285) — refuse writes the account's role does not
     # cover, and expose can_write() to templates.
     from app.permissions import register_permission_hooks
