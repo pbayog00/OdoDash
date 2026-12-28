@@ -364,8 +364,9 @@ def create_app(config_class=Config):
     babel.init_app(app, locale_selector=get_locale)
 
     # Exempt API endpoints from CSRF (they use API key auth)
-    from app.routes import api
+    from app.routes import api, mcp
     csrf.exempt(api.bp)
+    csrf.exempt(mcp.bp)
 
     from app.models import User, AppSettings
 
@@ -562,7 +563,8 @@ def create_app(config_class=Config):
         return value.strftime(fmt)
 
     from app.routes import api_records  # noqa: F401 - adds its routes to api.bp
-    from app.routes import main, auth, vehicles, fuel, expenses, api, reminders, maintenance, documents, stations, recurring, homeassistant, calendar, trips, charging, notes, allowance, search, tires, design, backups
+    from app.routes import main, auth, vehicles, fuel, expenses, api, reminders, maintenance, documents, stations, recurring, homeassistant, calendar, trips, charging, notes, allowance, search, tires, design, backups, agents, mcp
+    from app.services import agent_log  # noqa: F401 - notes what AI agents change
     app.register_blueprint(main.bp)
     app.register_blueprint(auth.bp)
     app.register_blueprint(vehicles.bp)
@@ -584,6 +586,8 @@ def create_app(config_class=Config):
     app.register_blueprint(tires.bp)
     app.register_blueprint(design.bp)
     app.register_blueprint(backups.bp)
+    app.register_blueprint(agents.bp)
+    app.register_blueprint(mcp.bp)
 
     from app.services.may_import import import_may_command
     app.cli.add_command(import_may_command)

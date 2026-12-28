@@ -16,6 +16,11 @@
             <a href="#expenses" class="api-nav__link">Expenses</a>
             <a href="#trips" class="api-nav__link">Trips</a>
             <a href="#charging" class="api-nav__link">Charging</a>
+            {% for resource in resources %}
+            <a href="#{{ resource.name }}" class="api-nav__link">{{ resource.name|capitalize }}</a>
+            {% endfor %}
+            <a href="#overview" class="api-nav__link">Summary and History</a>
+            <a href="#agents" class="api-nav__link">AI Agents</a>
             <a href="#errors" class="api-nav__link">Error Handling</a>
         </div>
     </div>
@@ -654,6 +659,98 @@
                     </div>
                     <p class="api-p">Get, update, or delete a specific charging session</p>
                 </div>
+            </div>
+        </div>
+    </section>
+
+    {#- Records whose fields are described in app/routes/api_records.py. -#}
+    {% macro endpoint(methods, path, text) %}
+                <div class="api-endpoint__body">
+                    <div class="api-endpoint__line">
+                        {% for method in methods %}
+                        <span class="api-method api-method--{{ {'GET': 'get', 'POST': 'post', 'PATCH': 'put', 'DELETE': 'delete'}[method] }}">{{ method }}</span>
+                        {% endfor %}
+                        <code class="api-path">{{ path }}</code>
+                    </div>
+                    <p class="api-p">{{ text }}</p>
+                    {% if caller is defined %}{{ caller() }}{% endif %}
+                </div>
+    {% endmacro %}
+    {% macro field_table(fields) %}
+                    <div class="ds-table-wrap">
+                        <table class="api-table">
+                            <thead><tr><th>Field</th><th>Type</th><th>Description</th></tr></thead>
+                            <tbody>
+                                {% for name, field in fields.items() %}
+                                <tr>
+                                    <td><code>{{ name }}</code>{% if field.required %} (required){% endif %}</td>
+                                    <td>{{ field.schema.format or field.schema.type }}</td>
+                                    <td>{{ field.schema.description }}{% if field.schema.enum %}. One of: {{ field.schema.enum|join(', ') }}{% endif %}</td>
+                                </tr>
+                                {% endfor %}
+                            </tbody>
+                        </table>
+                    </div>
+    {% endmacro %}
+
+    {% for resource in resources %}
+    <section id="{{ resource.name }}" class="api-section">
+        <div class="ds-card">
+            <div class="api-section__head">
+                <h2 class="api-section__title">{{ resource.name|capitalize }}</h2>
+            </div>
+            <div class="api-endpoint">
+                {{ endpoint(['GET'], '/vehicles/{id}/' ~ resource.name,
+                            'List them. Takes limit (default 100, at most 500) and offset.'
+                            ~ (' Completed ones are left out unless completed=true.' if resource.name == 'reminders' else '')) }}
+            </div>
+            <div class="api-endpoint">
+                {% call endpoint(['POST'], '/vehicles/{id}/' ~ resource.name, 'Add a ' ~ resource.single) %}{{ field_table(resource.fields) }}{% endcall %}
+            </div>
+            <div class="api-endpoint">
+                {{ endpoint(['GET', 'PATCH', 'DELETE'], '/' ~ resource.name ~ '/{id}',
+                            'Get, update or delete one. An update changes only the fields it has, and null empties one.') }}
+            </div>
+            {% if resource.name == 'maintenance' %}
+            <div class="api-endpoint">
+                {% call endpoint(['POST'], '/maintenance/{id}/complete', 'Record that the work was done and start the next cycle. Every field is optional.') %}{{ field_table(completion_fields) }}{% endcall %}
+            </div>
+            {% elif resource.name == 'reminders' %}
+            <div class="api-endpoint">
+                {{ endpoint(['POST'], '/reminders/{id}/complete', 'Mark it done. A repeating reminder gets its next occurrence. /reminders/{id}/uncomplete reopens it.') }}
+            </div>
+            {% endif %}
+        </div>
+    </section>
+    {% endfor %}
+
+    <section id="overview" class="api-section">
+        <div class="ds-card">
+            <div class="api-section__head">
+                <h2 class="api-section__title">Summary and History</h2>
+            </div>
+            <div class="api-endpoint">
+                {{ endpoint(['GET'], '/vehicles/{id}/summary', 'The vehicle today: odometer, average and recent consumption, total costs, last fill-up, maintenance and open reminders with when they are due, and the units it is all in') }}
+            </div>
+            <div class="api-endpoint">
+                {{ endpoint(['GET'], '/vehicles/{id}/history', 'Consumption over time with every expense and service, oldest first. Takes start and end (YYYY-MM-DD, both included).') }}
+            </div>
+        </div>
+    </section>
+
+    <section id="agents" class="api-section">
+        <div class="ds-card">
+            <div class="api-section__head">
+                <h2 class="api-section__title">AI Agents</h2>
+                <p class="api-muted">An MCP server with the same data, for AI assistants</p>
+            </div>
+            <div class="api-endpoint__body">
+                <p class="api-p">
+                    Create a key for each agent under <a href="{{ url_for('agents.index') }}" class="api-link">Settings &rarr; API &rarr; AI agents</a>
+                    and connect to <code class="api-chip">{{ request.host_url }}mcp</code> (Streamable HTTP, key as a Bearer token).
+                    An agent key also works on every endpoint on this page, except for deleting a vehicle.
+                    A read-only key can only use GET. What an agent changes is listed on that page.
+                </p>
             </div>
         </div>
     </section>

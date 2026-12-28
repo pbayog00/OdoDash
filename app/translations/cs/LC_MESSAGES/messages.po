@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: May\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-28 00:32+0000\n"
+"POT-Creation-Date: 2026-12-28 00:46+0000\n"
 "PO-Revision-Date: 2026-03-08 17:23+0000\n"
 "Last-Translator: javlk <jv.vlk83@gmail.com>\n"
 "Language-Team: Czech <https://hosted.weblate.org/projects/may/may-0-15-0/cs/>\n"
@@ -18,43 +18,43 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=((n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2);\n"
 "Generated-By: Babel 2.19.0\n"
 
-#: app/models.py:60
+#: app/models.py:62
 msgid "Editor"
 msgstr "Editor"
 
-#: app/models.py:61
+#: app/models.py:63
 msgid "Contributor"
 msgstr "Přispěvatel"
 
-#: app/models.py:62
+#: app/models.py:64
 msgid "Viewer"
 msgstr "Prohlížející"
 
-#: app/models.py:66
+#: app/models.py:68
 msgid "Full access to the vehicles and data this account can see."
 msgstr "Plný přístup k vozidlům a datům, která tento účet vidí."
 
-#: app/models.py:67
+#: app/models.py:69
 msgid ""
 "Can record fuel fill-ups and charging sessions. Everything else is read-"
 "only."
 msgstr "Může zaznamenávat tankování a nabíjení. Vše ostatní je jen pro čtení."
 
-#: app/models.py:68
+#: app/models.py:70
 msgid "Read-only. Can see the data but cannot change anything."
 msgstr "Jen pro čtení. Vidí data, ale nemůže nic měnit."
 
-#: app/models.py:236 app/templates/auth/_user_list.html:15
+#: app/models.py:238 app/templates/auth/_user_list.html:15
 #: app/templates/auth/create_user.html:47 app/templates/auth/edit_user.html:31
 msgid "Administrator"
 msgstr "Správce"
 
-#: app/models.py:467 app/templates/bulk/_review.html:107
+#: app/models.py:545 app/templates/bulk/_review.html:107
 #: app/templates/maintenance/form.html:113
 msgid "Engine hours"
 msgstr "Motohodiny"
 
-#: app/models.py:468 app/templates/charging/_log.html:41
+#: app/models.py:546 app/templates/charging/_log.html:41
 #: app/templates/charging/form.html:101 app/templates/dashboard.html:184
 #: app/templates/dashboard.html:214 app/templates/expenses/form.html:71
 #: app/templates/fuel/_quick_form.html:33 app/templates/fuel/form.html:81
@@ -68,11 +68,11 @@ msgstr "Motohodiny"
 msgid "Odometer"
 msgstr "Tachometr"
 
-#: app/models.py:473 app/models.py:1755 app/templates/trips/form.html:153
+#: app/models.py:551 app/models.py:1837 app/templates/trips/form.html:153
 msgid "Hours"
 msgstr "Motohodiny"
 
-#: app/models.py:474 app/templates/allowance/form.html:36
+#: app/models.py:552 app/templates/allowance/form.html:36
 #: app/templates/allowance/index.html:52
 #: app/templates/auth/settings/_units.html:33 app/templates/trips/form.html:86
 #: app/templates/trips/form.html:153 app/templates/trips/index.html:82
@@ -80,72 +80,72 @@ msgstr "Motohodiny"
 msgid "Distance"
 msgstr "Vzdálenost"
 
-#: app/models.py:1701
+#: app/models.py:1783
 msgid "Front Tire Size"
 msgstr "Rozměr přední pneumatiky"
 
-#: app/models.py:1702
+#: app/models.py:1784
 msgid "Rear Tire Size"
 msgstr "Rozměr zadní pneumatiky"
 
-#: app/models.py:1703
+#: app/models.py:1785
 msgid "Wheel Size"
 msgstr "Rozměr kola"
 
-#: app/models.py:1704
+#: app/models.py:1786
 msgid "Engine Oil Type"
 msgstr "Typ motorového oleje"
 
-#: app/models.py:1705
+#: app/models.py:1787
 msgid "Oil Capacity"
 msgstr "Objem oleje"
 
-#: app/models.py:1706
+#: app/models.py:1788
 msgid "Coolant Type"
 msgstr "Typ chladicí kapaliny"
 
-#: app/models.py:1707
+#: app/models.py:1789
 msgid "Front Wiper Size"
 msgstr "Rozměr předního stěrače"
 
-#: app/models.py:1708
+#: app/models.py:1790
 msgid "Rear Wiper Size"
 msgstr "Rozměr zadního stěrače"
 
-#: app/models.py:1709
+#: app/models.py:1791
 msgid "Battery Type"
 msgstr "Typ baterie"
 
-#: app/models.py:1710
+#: app/models.py:1792
 msgid "Spark Plug Type"
 msgstr "Typ zapalovací svíčky"
 
-#: app/models.py:1711
+#: app/models.py:1793
 msgid "Air Filter Part #"
 msgstr "Číslo dílu vzduchového filtru"
 
-#: app/models.py:1712
+#: app/models.py:1794
 msgid "Cabin Filter Part #"
 msgstr "Číslo dílu kabinového filtru"
 
-#: app/models.py:1713
+#: app/models.py:1795
 msgid "Front Brake Pads"
 msgstr "Přední brzdové destičky"
 
-#: app/models.py:1714
+#: app/models.py:1796
 msgid "Rear Brake Pads"
 msgstr "Zadní brzdové destičky"
 
-#: app/models.py:1715 app/models.py:2625
+#: app/models.py:1797 app/models.py:2734
 msgid "Transmission Fluid"
 msgstr "Převodový olej"
 
-#: app/models.py:1716 app/models.py:1863 app/models.py:1932
+#: app/models.py:1798 app/models.py:1945 app/models.py:2014
 #: app/templates/auth/settings/_units.html:62
 msgid "Custom"
 msgstr "Vlastní"
 
-#: app/models.py:1721 app/routes/maintenance.py:100
+#: app/models.py:1803 app/routes/maintenance.py:81
 #: app/templates/auth/settings/_menu.html:6
 #: app/templates/auth/settings/_menu.html:10 app/templates/base.html:546
 #: app/templates/partials/mobile_nav.html:28
@@ -153,429 +153,429 @@ msgstr "Vlastní"
 msgid "Maintenance"
 msgstr "Údržba"
 
-#: app/models.py:1722 app/templates/timeline/index.html:23
+#: app/models.py:1804 app/templates/timeline/index.html:23
 msgid "Repairs"
 msgstr "Opravy"
 
-#: app/models.py:1723
+#: app/models.py:1805
 msgid "Inspection"
 msgstr "Technická kontrola"
 
-#: app/models.py:1724
+#: app/models.py:1806
 msgid "Insurance"
 msgstr "Pojištění"
 
-#: app/models.py:1725
+#: app/models.py:1807
 msgid "Loan Payment"
 msgstr "Splátka úvěru"
 
-#: app/models.py:1726 app/models.py:1854
+#: app/models.py:1808 app/models.py:1936
 msgid "Road Tax"
 msgstr "Silniční daň"
 
-#: app/models.py:1727 app/templates/auth/settings/_users.html:8
+#: app/models.py:1809 app/templates/auth/settings/_users.html:8
 msgid "Registration"
 msgstr "Registrace"
 
-#: app/models.py:1728
+#: app/models.py:1810
 msgid "Parking"
 msgstr "Parkování"
 
-#: app/models.py:1729
+#: app/models.py:1811
 msgid "Tolls"
 msgstr "Mýtné"
 
-#: app/models.py:1730
+#: app/models.py:1812
 msgid "Cleaning"
 msgstr "Čištění"
 
-#: app/models.py:1731
+#: app/models.py:1813
 msgid "Accessories"
 msgstr "Příslušenství"
 
-#: app/models.py:1732 app/models.py:1749 app/models.py:1784 app/models.py:1900
-#: app/models.py:1910 app/models.py:1972 app/models.py:1980 app/models.py:2631
+#: app/models.py:1814 app/models.py:1831 app/models.py:1866 app/models.py:1982
+#: app/models.py:1992 app/models.py:2054 app/models.py:2062 app/models.py:2740
 msgid "Other"
 msgstr "Ostatní"
 
-#: app/models.py:1737
+#: app/models.py:1819
 msgid "Car"
 msgstr "Auto"
 
-#: app/models.py:1738
+#: app/models.py:1820
 msgid "Van"
 msgstr "Dodávka"
 
-#: app/models.py:1739
+#: app/models.py:1821
 msgid "Motorbike"
 msgstr "Motorka"
 
-#: app/models.py:1740
+#: app/models.py:1822
 msgid "Scooter"
 msgstr "Skútr"
 
-#: app/models.py:1741
+#: app/models.py:1823
 msgid "Truck"
 msgstr "Nákladní vozidlo"
 
-#: app/models.py:1742
+#: app/models.py:1824
 msgid "SUV"
 msgstr "SUV"
 
-#: app/models.py:1743
+#: app/models.py:1825
 msgid "Hatchback"
 msgstr "Hatchback"
 
-#: app/models.py:1744
+#: app/models.py:1826
 msgid "Station Wagon / Estate"
 msgstr "Kombi"
 
-#: app/models.py:1745
+#: app/models.py:1827
 msgid "Pickup / Ute"
 msgstr "Pickup"
 
-#: app/models.py:1746
+#: app/models.py:1828
 msgid "Tractor"
 msgstr "Traktor"
 
-#: app/models.py:1747
+#: app/models.py:1829
 msgid "ATV/UTV"
 msgstr "Čtyřkolka/UTV"
 
-#: app/models.py:1748
+#: app/models.py:1830
 msgid "Boat"
 msgstr "Loď"
 
-#: app/models.py:1754
+#: app/models.py:1836
 msgid "Mileage (km/mi)"
 msgstr "Nájezd (km/mi)"
 
-#: app/models.py:1760 app/templates/auth/settings/_units.html:35
+#: app/models.py:1842 app/templates/auth/settings/_units.html:35
 msgid "Kilometres (km)"
 msgstr "Kilometry (km)"
 
-#: app/models.py:1761 app/templates/auth/settings/_units.html:36
+#: app/models.py:1843 app/templates/auth/settings/_units.html:36
 msgid "Miles (mi)"
 msgstr "Míle (mi)"
 
-#: app/models.py:1766
+#: app/models.py:1848
 msgid "Petrol/Gasoline"
 msgstr "Benzín"
 
-#: app/models.py:1771
+#: app/models.py:1853
 msgid "Mid-grade petrol"
 msgstr "Benzin střední třídy"
 
-#: app/models.py:1772
+#: app/models.py:1854
 msgid "Premium petrol (Octane)"
 msgstr "Prémiový benzin (oktan)"
 
-#: app/models.py:1773
+#: app/models.py:1855
 msgid "Diesel"
 msgstr "Nafta"
 
-#: app/models.py:1774
+#: app/models.py:1856
 msgid "Electric"
 msgstr "Elektrické"
 
-#: app/models.py:1775
+#: app/models.py:1857
 msgid "Hybrid"
 msgstr "Hybridní"
 
-#: app/models.py:1776
+#: app/models.py:1858
 msgid "Plug-in Hybrid"
 msgstr "Plug-in hybridní"
 
-#: app/models.py:1777
+#: app/models.py:1859
 msgid "LPG"
 msgstr "LPG"
 
-#: app/models.py:1778
+#: app/models.py:1860
 msgid "CNG"
 msgstr "CNG"
 
-#: app/models.py:1779
+#: app/models.py:1861
 msgid "Hydrogen"
 msgstr "Vodík"
 
-#: app/models.py:1780
+#: app/models.py:1862
 msgid "E85/Flex Fuel"
 msgstr "E85/Flex Fuel"
 
-#: app/models.py:1783
+#: app/models.py:1865
 msgid "AdBlue/DEF"
 msgstr "AdBlue/DEF"
 
-#: app/models.py:1851
+#: app/models.py:1933
 msgid "MOT/Inspection"
 msgstr "STK/Technická kontrola"
 
-#: app/models.py:1852
+#: app/models.py:1934
 msgid "Service Due"
 msgstr "Servis je splatný"
 
-#: app/models.py:1853
+#: app/models.py:1935
 msgid "Insurance Renewal"
 msgstr "Obnovení pojištění"
 
-#: app/models.py:1855
+#: app/models.py:1937
 msgid "Registration Renewal"
 msgstr "Obnovení registrace"
 
-#: app/models.py:1856 app/models.py:1964
+#: app/models.py:1938 app/models.py:2046
 msgid "Tax Token"
 msgstr "Daňová známka"
 
-#: app/models.py:1857 app/models.py:1965
+#: app/models.py:1939 app/models.py:2047
 msgid "Fitness Certificate"
 msgstr "Osvědčení o technické způsobilosti"
 
-#: app/models.py:1858 app/models.py:1966
+#: app/models.py:1940 app/models.py:2048
 msgid "Route Permit"
 msgstr "Povolení k trase"
 
-#: app/models.py:1859 app/models.py:1967
+#: app/models.py:1941 app/models.py:2049
 msgid "Driving Licence"
 msgstr "Řidičský průkaz"
 
-#: app/models.py:1860
+#: app/models.py:1942
 msgid "Warranty Expiry"
 msgstr "Konec záruky"
 
-#: app/models.py:1861
+#: app/models.py:1943
 msgid "Tire Change"
 msgstr "Výměna pneumatik"
 
-#: app/models.py:1862 app/models.py:1915
+#: app/models.py:1944 app/models.py:1997
 msgid "Oil Change"
 msgstr "Výměna oleje"
 
-#: app/models.py:1886
+#: app/models.py:1968
 msgid "No Repeat"
 msgstr "Neopakovat"
 
-#: app/models.py:1887
+#: app/models.py:1969
 msgid "Day(s)"
 msgstr "Den(dny)"
 
-#: app/models.py:1888
+#: app/models.py:1970
 msgid "Week(s)"
 msgstr "Týden(týdny)"
 
-#: app/models.py:1889
+#: app/models.py:1971
 msgid "Month(s)"
 msgstr "Měsíc(e)"
 
-#: app/models.py:1890
+#: app/models.py:1972
 msgid "Year(s)"
 msgstr "Rok(y)"
 
-#: app/models.py:1895
+#: app/models.py:1977
 msgid "Business"
 msgstr "Pracovní"
 
-#: app/models.py:1896
+#: app/models.py:1978
 msgid "Personal"
 msgstr "Soukromá"
 
-#: app/models.py:1897
+#: app/models.py:1979
 msgid "Commute"
 msgstr "Dojíždění"
 
-#: app/models.py:1898
+#: app/models.py:1980
 msgid "Medical"
 msgstr "Zdravotní"
 
-#: app/models.py:1899
+#: app/models.py:1981
 msgid "Charity"
 msgstr "Charitativní"
 
-#: app/models.py:1905
+#: app/models.py:1987
 msgid "Home Charging"
 msgstr "Domácí nabíjení"
 
-#: app/models.py:1906
+#: app/models.py:1988
 msgid "Level 1"
 msgstr "Úroveň 1"
 
-#: app/models.py:1907
+#: app/models.py:1989
 msgid "Level 2"
 msgstr "Úroveň 2"
 
-#: app/models.py:1908
+#: app/models.py:1990
 msgid "DC Fast Charge"
 msgstr "Rychlonabíjení DC"
 
-#: app/models.py:1909
+#: app/models.py:1991
 msgid "Tesla Supercharger"
 msgstr "Tesla Supercharger"
 
-#: app/models.py:1916 app/models.py:2617
+#: app/models.py:1998 app/models.py:2726
 msgid "Oil Filter"
 msgstr "Olejový filtr"
 
-#: app/models.py:1917 app/models.py:2618
+#: app/models.py:1999 app/models.py:2727
 msgid "Air Filter"
 msgstr "Vzduchový filtr"
 
-#: app/models.py:1918
+#: app/models.py:2000
 msgid "Cabin/Pollen Filter"
 msgstr "Kabinový/pylový filtr"
 
-#: app/models.py:1919 app/models.py:2619
+#: app/models.py:2001 app/models.py:2728
 msgid "Fuel Filter"
 msgstr "Palivový filtr"
 
-#: app/models.py:1920
+#: app/models.py:2002
 msgid "Spark Plugs"
 msgstr "Zapalovací svíčky"
 
-#: app/models.py:1921
+#: app/models.py:2003
 msgid "Brake Pads"
 msgstr "Brzdové destičky"
 
-#: app/models.py:1922 app/models.py:2623
+#: app/models.py:2004 app/models.py:2732
 msgid "Brake Fluid"
 msgstr "Brzdová kapalina"
 
-#: app/models.py:1923
+#: app/models.py:2005
 msgid "Coolant Flush"
 msgstr "Výměna chladicí kapaliny"
 
-#: app/models.py:1924
+#: app/models.py:2006
 msgid "Transmission Service"
 msgstr "Servis převodovky"
 
-#: app/models.py:1925
+#: app/models.py:2007
 msgid "Timing Belt"
 msgstr "Rozvodový řemen"
 
-#: app/models.py:1926
+#: app/models.py:2008
 msgid "Serpentine Belt"
 msgstr "Klínový žebrový řemen"
 
-#: app/models.py:1927
+#: app/models.py:2009
 msgid "Tire Rotation"
 msgstr "Rotace pneumatik"
 
-#: app/models.py:1928
+#: app/models.py:2010
 msgid "Wheel Alignment"
 msgstr "Geometrie kol"
 
-#: app/models.py:1929
+#: app/models.py:2011
 msgid "Battery Check/Replace"
 msgstr "Kontrola/výměna baterie"
 
-#: app/models.py:1930
+#: app/models.py:2012
 msgid "Wiper Blades"
 msgstr "Stěrače"
 
-#: app/models.py:1931
+#: app/models.py:2013
 msgid "Full Service"
 msgstr "Kompletní servis"
 
-#: app/models.py:1936 app/models.py:2616
+#: app/models.py:2018 app/models.py:2725
 msgid "Engine Oil"
 msgstr "Motorový olej"
 
-#: app/models.py:1937
+#: app/models.py:2019
 msgid "Servicing"
 msgstr "Servis"
 
-#: app/models.py:1938 app/services/account_deletion.py:27
+#: app/models.py:2020 app/services/account_deletion.py:27
 #: app/templates/vehicles/view.html:261
 msgid "Parts"
 msgstr "Díly"
 
-#: app/models.py:1961
+#: app/models.py:2043
 msgid "Insurance Policy"
 msgstr "Pojistná smlouva"
 
-#: app/models.py:1962
+#: app/models.py:2044
 msgid "Registration/V5C"
 msgstr "Osvědčení o registraci"
 
-#: app/models.py:1963
+#: app/models.py:2045
 msgid "MOT Certificate"
 msgstr "Osvědčení o STK"
 
-#: app/models.py:1968
+#: app/models.py:2050
 msgid "Service Record"
 msgstr "Servisní záznam"
 
-#: app/models.py:1969
+#: app/models.py:2051
 msgid "Purchase Invoice"
 msgstr "Faktura o koupi"
 
-#: app/models.py:1970
+#: app/models.py:2052
 msgid "Warranty Document"
 msgstr "Záruční list"
 
-#: app/models.py:1971
+#: app/models.py:2053
 msgid "Owner's Manual"
 msgstr "Uživatelská příručka"
 
-#: app/models.py:1977
+#: app/models.py:2059
 msgid "Summer"
 msgstr "Letní"
 
-#: app/models.py:1978
+#: app/models.py:2060
 msgid "Winter"
 msgstr "Zimní"
 
-#: app/models.py:1979
+#: app/models.py:2061
 msgid "All Season"
 msgstr "Celoroční"
 
-#: app/models.py:2620
+#: app/models.py:2729
 msgid "Cabin Filter"
 msgstr "Kabinový filtr"
 
-#: app/models.py:2621
+#: app/models.py:2730
 msgid "Spark Plug"
 msgstr "Zapalovací svíčka"
 
-#: app/models.py:2622
+#: app/models.py:2731
 msgid "Brake Pad"
 msgstr "Brzdová destička"
 
-#: app/models.py:2624
+#: app/models.py:2733
 msgid "Coolant"
 msgstr "Chladicí kapalina"
 
-#: app/models.py:2626
+#: app/models.py:2735
 msgid "Battery"
 msgstr "Baterie"
 
-#: app/models.py:2627
+#: app/models.py:2736
 msgid "Tire"
 msgstr "Pneumatika"
 
-#: app/models.py:2628
+#: app/models.py:2737
 msgid "Belt"
 msgstr "Řemen"
 
-#: app/models.py:2629
+#: app/models.py:2738
 msgid "Wiper Blade"
 msgstr "Stěrač"
 
-#: app/models.py:2630
+#: app/models.py:2739
 msgid "Light Bulb"
 msgstr "Žárovka"
 
-#: app/models.py:2900 app/templates/tires/index.html:68
+#: app/models.py:3009 app/templates/tires/index.html:68
 msgid "All axles"
 msgstr "Všechny nápravy"
 
-#: app/models.py:2900 app/templates/tires/index.html:69
+#: app/models.py:3009 app/templates/tires/index.html:69
 msgid "Front axle"
 msgstr "Přední náprava"
 
-#: app/models.py:2900 app/templates/tires/index.html:70
+#: app/models.py:3009 app/templates/tires/index.html:70
 msgid "Rear axle"
 msgstr "Zadní náprava"
 
-#: app/permissions.py:154
+#: app/permissions.py:173
 msgid "Your account does not have permission to change this data."
 msgstr "Váš účet nemá oprávnění tato data měnit."
 
@@ -599,6 +599,18 @@ msgstr "Heslo musí obsahovat alespoň jedno malé písmeno"
 msgid "Password must contain at least one digit"
 msgstr "Heslo musí obsahovat alespoň jednu číslici"
 
+#: app/routes/agents.py:39
+msgid "Give the key a name"
+msgstr "Pojmenujte klíč"
+
+#: app/routes/agents.py:42
+msgid "Revoke a key you no longer use first"
+msgstr "Nejprve zrušte klíč, který už nepoužíváte"
+
+#: app/routes/agents.py:59
+msgid "Key revoked"
+msgstr "Klíč zrušen"
+
 #: app/routes/allowance.py:62 app/routes/expenses.py:281
 #: app/routes/fuel.py:264 app/routes/fuel.py:645 app/routes/notes.py:44
 #: app/routes/reminders.py:77 app/routes/tires.py:77 app/routes/trips.py:97
@@ -615,8 +627,8 @@ msgstr "Nejprve prosím přidejte vozidlo"
 #: app/routes/expenses.py:438 app/routes/expenses.py:462
 #: app/routes/expenses.py:467 app/routes/fuel.py:273 app/routes/fuel.py:420
 #: app/routes/fuel.py:576 app/routes/fuel.py:602 app/routes/fuel.py:607
-#: app/routes/fuel.py:657 app/routes/fuel.py:658 app/routes/maintenance.py:232
-#: app/routes/maintenance.py:281 app/routes/maintenance.py:340
+#: app/routes/fuel.py:657 app/routes/fuel.py:658 app/routes/maintenance.py:213
+#: app/routes/maintenance.py:262 app/routes/maintenance.py:296
 #: app/routes/notes.py:53 app/routes/notes.py:100 app/routes/notes.py:141
 #: app/routes/reminders.py:85 app/routes/reminders.py:144
 #: app/routes/reminders.py:197 app/routes/reminders.py:287
@@ -654,21 +666,21 @@ msgstr "Náhrada za nájezd byla úspěšně aktualizována"
 msgid "Mileage allowance deleted successfully"
 msgstr "Náhrada za nájezd byla úspěšně smazána"
 
-#: app/routes/api.py:2436 app/routes/api.py:2650 app/routes/api.py:2852
+#: app/routes/api.py:2455 app/routes/api.py:2669 app/routes/api.py:2871
 msgid "No file uploaded"
 msgstr "Žádný soubor nebyl nahrán"
 
-#: app/routes/api.py:2441 app/routes/api.py:2655 app/routes/api.py:2825
-#: app/routes/api.py:2857 app/routes/documents.py:70
+#: app/routes/api.py:2460 app/routes/api.py:2674 app/routes/api.py:2844
+#: app/routes/api.py:2876 app/routes/documents.py:70
 #: app/routes/documents.py:75
 msgid "No file selected"
 msgstr "Není vybrán žádný soubor"
 
-#: app/routes/api.py:2463
+#: app/routes/api.py:2482
 msgid "The uploaded file is not a valid SQLite database."
 msgstr "Nahraný soubor není platnou databází SQLite."
 
-#: app/routes/api.py:2468
+#: app/routes/api.py:2487
 msgid ""
 "This does not appear to be a Hammond database — no vehicles, fillups, or "
 "expenses tables found."
@@ -676,7 +688,7 @@ msgstr ""
 "Zdá se, že se nejedná o databázi Hammond – nenašly se žádné tabulky s "
 "vozidly, tankováními ani výdaji."
 
-#: app/routes/api.py:2618
+#: app/routes/api.py:2637
 #, python-format
 msgid ""
 "Hammond import complete: %(vehicles)s vehicles, %(fuel_logs)s fuel logs, "
@@ -685,7 +697,7 @@ msgstr ""
 "Import Hammond dokončen: importováno %(vehicles)s vozidel, %(fuel_logs)s "
 "záznamů o palivu, %(expenses)s výdajů."
 
-#: app/routes/api.py:2620
+#: app/routes/api.py:2639
 #, python-format
 msgid ""
 "(%(total_skipped)s records skipped due to errors — check server logs for "
@@ -694,7 +706,7 @@ msgstr ""
 "(%(total_skipped)s záznamů bylo přeskočeno kvůli chybám – podrobnosti "
 "naleznete v protokolech serveru.)"
 
-#: app/routes/api.py:2627
+#: app/routes/api.py:2646
 #, python-format
 msgid ""
 "Import failed due to a database error. Check that the file is a valid "
@@ -703,13 +715,13 @@ msgstr ""
 "Import se nezdařil kvůli chybě databáze. Zkontrolujte, zda je soubor platnou"
 " databází Hammond. Chyba: %(error)s"
 
-#: app/routes/api.py:2632 app/routes/api.py:2777 app/routes/api.py:2836
-#: app/routes/api.py:2840 app/routes/api.py:2976 app/routes/api.py:3548
+#: app/routes/api.py:2651 app/routes/api.py:2796 app/routes/api.py:2855
+#: app/routes/api.py:2859 app/routes/api.py:2995 app/routes/api.py:3567
 #, python-format
 msgid "Import failed: %(error)s"
 msgstr "Import se nezdařil: %(error)s"
 
-#: app/routes/api.py:2773
+#: app/routes/api.py:2792
 #, python-format
 msgid ""
 "Clarkson import complete: %(vehicles)s vehicles, %(fuel_logs)s fuel logs"
@@ -717,7 +729,7 @@ msgstr ""
 "Import Clarksonu dokončen: %(vehicles)s vozidel, %(fuel_logs)s záznamů o "
 "spotřebě paliva"
 
-#: app/routes/api.py:2830
+#: app/routes/api.py:2849
 #, python-format
 msgid ""
 "aCar import complete: %(vehicles)s new vehicles, %(fuel)s fuel logs, "
@@ -728,7 +740,7 @@ msgstr ""
 "tankování, %(services)s servisů, %(expenses)s výdajů, %(parts)s dílů, "
 "%(reminders)s připomínek (%(skipped)s přeskočeno)"
 
-#: app/routes/api.py:2972
+#: app/routes/api.py:2991
 #, python-format
 msgid ""
 "Fuelly import complete: %(vehicles)s new vehicles, %(fuel_logs)s fuel logs"
@@ -736,63 +748,63 @@ msgstr ""
 "Import paliva dokončen: %(vehicles)s nových vozidel, %(fuel_logs)s záznamů o"
 " palivu"
 
-#: app/routes/api.py:3384
+#: app/routes/api.py:3403
 msgid "Please add a vehicle before importing data."
 msgstr "Před importem dat prosím přidejte vozidlo."
 
-#: app/routes/api.py:3397
+#: app/routes/api.py:3416
 msgid "Invalid data type selected."
 msgstr "Vybrán neplatný datový typ."
 
-#: app/routes/api.py:3402 app/routes/api.py:3487
+#: app/routes/api.py:3421 app/routes/api.py:3506
 msgid "Vehicle not found."
 msgstr "Vozidlo nenalezeno."
 
-#: app/routes/api.py:3406
+#: app/routes/api.py:3425
 msgid "No CSV file uploaded."
 msgstr "Nebyl nahrán žádný soubor CSV."
 
-#: app/routes/api.py:3425
+#: app/routes/api.py:3444
 msgid "CSV file has no column headers."
 msgstr "Soubor CSV nemá žádné záhlaví sloupců."
 
-#: app/routes/api.py:3467
+#: app/routes/api.py:3486
 #, python-format
 msgid "Failed to parse CSV file: %(error)s"
 msgstr "Nepodařilo se analyzovat soubor CSV: %(error)s"
 
-#: app/routes/api.py:3482
+#: app/routes/api.py:3501
 msgid "Invalid data type."
 msgstr "Neplatný datový typ."
 
-#: app/routes/api.py:3491
+#: app/routes/api.py:3510
 msgid "CSV file expired. Please upload again."
 msgstr "Platnost souboru CSV vypršela. Nahrajte jej prosím znovu."
 
-#: app/routes/api.py:3533
+#: app/routes/api.py:3552
 #, python-format
 msgid "CSV import complete: %(count)s %(label)s imported."
 msgstr "Import CSV dokončen: %(count)s %(label)s importováno."
 
-#: app/routes/api.py:3536
+#: app/routes/api.py:3555
 #, python-format
 msgid "%(count)s duplicate(s) skipped."
 msgstr "Přeskočeno %(count)s duplicit."
 
-#: app/routes/api.py:3583
+#: app/routes/api.py:3602
 msgid "No backup file uploaded."
 msgstr "Nebyl nahrán žádný soubor zálohy."
 
-#: app/routes/api.py:3606
+#: app/routes/api.py:3625
 #, python-format
 msgid "Could not read that backup: %(error)s"
 msgstr "Zálohu se nepodařilo přečíst: %(error)s"
 
-#: app/routes/api.py:3625
+#: app/routes/api.py:3644
 msgid "The uploaded backup has expired. Please upload it again."
 msgstr "Nahraná záloha vypršela. Nahrajte ji prosím znovu."
 
-#: app/routes/api.py:3638
+#: app/routes/api.py:3657
 #, python-format
 msgid ""
 "Backup restored: %(added)s records added, %(skipped)s already present and "
@@ -801,7 +813,7 @@ msgstr ""
 "Záloha obnovena: přidáno %(added)s záznamů, %(skipped)s již existovalo a "
 "zůstalo beze změny."
 
-#: app/routes/api.py:3646
+#: app/routes/api.py:3665
 #, python-format
 msgid "Restore failed: %(error)s"
 msgstr "Obnovení selhalo: %(error)s"
@@ -1064,7 +1076,7 @@ msgstr "Relace nabíjení byla úspěšně aktualizována"
 msgid "Charging session deleted successfully"
 msgstr "Relace nabíjení byla úspěšně smazána"
 
-#: app/routes/documents.py:65 app/routes/maintenance.py:168
+#: app/routes/documents.py:65 app/routes/maintenance.py:149
 msgid "Invalid vehicle"
 msgstr "Neplatné vozidlo"
 
@@ -1203,10 +1215,12 @@ msgid "Fuel log added!"
 msgstr "Přidán záznam o palivu!"
 
 #: app/routes/fuel.py:763 app/routes/fuel.py:770 app/routes/fuel.py:772
+#: app/templates/agents/index.html:8
 msgid "Yes"
 msgstr "Ano"
 
 #: app/routes/fuel.py:763 app/routes/fuel.py:770 app/routes/fuel.py:772
+#: app/templates/agents/index.html:8
 msgid "No"
 msgstr "Ne"
 
@@ -1307,21 +1321,21 @@ msgstr "Nabíjení: %(kwh).1f kWh"
 msgid "Charging Session"
 msgstr "Nabíjecí relace"
 
-#: app/routes/maintenance.py:209
+#: app/routes/maintenance.py:190
 #, python-format
 msgid "Maintenance schedule \"%(name)s\" created"
 msgstr "Plán údržby „%(name)s“ byl vytvořen"
 
-#: app/routes/maintenance.py:261
+#: app/routes/maintenance.py:242
 msgid "Maintenance schedule updated"
 msgstr "Harmonogram údržby aktualizován"
 
-#: app/routes/maintenance.py:328
+#: app/routes/maintenance.py:284
 #, python-format
 msgid "Maintenance \"%(name)s\" marked as completed"
 msgstr "Údržba uživatele „%(name)s“ byla označena jako dokončená"
 
-#: app/routes/maintenance.py:349
+#: app/routes/maintenance.py:305
 #, python-format
 msgid "Maintenance schedule \"%(name)s\" deleted"
 msgstr "Plán údržby „%(name)s“ byl smazán"
@@ -2406,6 +2420,140 @@ msgstr "Zkusit znovu"
 msgid "Go Back"
 msgstr "Zpět"
 
+#: app/templates/agents/index.html:6 app/templates/agents/index.html:13
+#: app/templates/auth/settings/_api.html:53
+msgid "AI agents"
+msgstr "Agenti AI"
+
+#: app/templates/agents/index.html:12
+#: app/templates/import/backup_upload.html:8
+#: app/templates/import/csv_upload.html:8
+msgid "Back to settings"
+msgstr "Zpět do nastavení"
+
+#: app/templates/agents/index.html:13
+msgid ""
+"Let an AI assistant read your logbook, and add to it if you allow it, over "
+"MCP"
+msgstr ""
+"Nechte asistenta AI číst váš deník a, pokud to povolíte, doplňovat ho přes "
+"MCP"
+
+#: app/templates/agents/index.html:20
+msgid "Key created"
+msgstr "Klíč vytvořen"
+
+#: app/templates/agents/index.html:21
+msgid "Copy it now. It is not shown again."
+msgstr "Zkopírujte ho teď. Znovu se nezobrazí."
+
+#: app/templates/agents/index.html:26 app/templates/agents/index.html:34
+#: app/templates/auth/settings/_api.html:21
+#: app/templates/auth/settings/_api.html:45
+#: app/templates/auth/settings/_integrations.html:57
+#: app/templates/auth/settings/_integrations.html:143
+#: app/templates/auth/settings/_integrations.html:184
+msgid "Copy"
+msgstr "kopírovat"
+
+#: app/templates/agents/index.html:31
+#: app/templates/auth/settings/_integrations.html:124
+#: app/templates/auth/settings/_integrations.html:174
+msgid "Connect"
+msgstr "Připojit"
+
+#: app/templates/agents/index.html:31
+msgid ""
+"In your assistant, add a remote MCP server with this address. Send the key "
+"in the Authorization header, as a Bearer token."
+msgstr ""
+"Ve svém asistentovi přidejte vzdálený server MCP s touto adresou. Klíč "
+"posílejte v hlavičce Authorization jako token Bearer."
+
+#: app/templates/agents/index.html:37
+msgid "Example for Claude Code"
+msgstr "Příklad pro Claude Code"
+
+#: app/templates/agents/index.html:43
+msgid "Keys"
+msgstr "Klíče"
+
+#: app/templates/agents/index.html:43
+msgid ""
+"Give each agent its own key, so you can tell them apart below and revoke one"
+" without the others"
+msgstr ""
+"Dejte každému agentovi vlastní klíč, abyste je níže rozlišili a mohli zrušit"
+" jeden bez ostatních"
+
+#: app/templates/agents/index.html:47 app/templates/agents/index.html:71
+msgid "Read and write"
+msgstr "Čtení a zápis"
+
+#: app/templates/agents/index.html:47 app/templates/agents/index.html:70
+msgid "Read only"
+msgstr "Jen čtení"
+
+#: app/templates/agents/index.html:50
+msgid "Last used"
+msgstr "Naposledy použit"
+
+#: app/templates/agents/index.html:50
+msgid "Never used"
+msgstr "Nepoužit"
+
+#: app/templates/agents/index.html:54
+msgid "Revoke this key? The agent that uses it loses access."
+msgstr "Zrušit tento klíč? Agent, který ho používá, ztratí přístup."
+
+#: app/templates/agents/index.html:56 app/templates/auth/settings/_api.html:27
+msgid "Revoke Key"
+msgstr "Zrušit klíč"
+
+#: app/templates/agents/index.html:63 app/templates/maintenance/form.html:32
+#: app/templates/recurring/form.html:26 app/templates/stations/form.html:16
+#: app/templates/tires/form.html:22 app/templates/vehicles/form.html:38
+#: app/templates/vehicles/part_form.html:24
+msgid "Name"
+msgstr "Jméno"
+
+#: app/templates/agents/index.html:65
+msgid "e.g., Claude"
+msgstr "např. Claude"
+
+#: app/templates/agents/index.html:68
+msgid "Access"
+msgstr "Přístup"
+
+#: app/templates/agents/index.html:74
+#: app/templates/auth/settings/_integrations.html:124
+msgid "Create key"
+msgstr "Vytvořit klíč"
+
+#: app/templates/agents/index.html:78
+msgid "What agents changed"
+msgstr "Změny provedené agenty"
+
+#: app/templates/agents/index.html:82
+msgid "Added"
+msgstr "Přidáno"
+
+#: app/templates/agents/index.html:82
+msgid "Edited"
+msgstr "Upraveno"
+
+#: app/templates/agents/index.html:82
+msgid "Deleted"
+msgstr "Smazáno"
+
+#: app/templates/agents/index.html:110
+msgid "No changes yet"
+msgstr "Zatím žádné změny"
+
+#: app/templates/agents/index.html:110
+msgid "Everything an agent adds, edits or deletes shows up here."
+msgstr "Zde se zobrazí vše, co agent přidá, upraví nebo smaže."
+
 #: app/templates/allowance/form.html:4 app/templates/allowance/form.html:13
 msgid "Edit Allowance"
 msgstr "Upravit náhradu"
@@ -2794,10 +2942,6 @@ msgstr "Vzhled a logo"
 msgid "About"
 msgstr "O"
 
-#: app/templates/auth/settings.html:81
-msgid "Copied to clipboard"
-msgstr "Zkopírováno do schránky"
-
 #: app/templates/auth/settings.html:82
 msgid "Sending..."
 msgstr "Odesílání…"
@@ -2806,7 +2950,7 @@ msgstr "Odesílání…"
 msgid "Testing..."
 msgstr "Testování…"
 
-#: app/templates/auth/settings.html:83
+#: app/templates/auth/settings.html:83 app/templates/components/_copy.html:5
 msgid "Something went wrong. Please try again."
 msgstr "Něco se pokazilo. Zkuste to prosím znovu."
 
@@ -2855,23 +2999,23 @@ msgstr ""
 "Zrušit klíč pro Home Assistant? Home Assistant se přestane aktualizovat, "
 "dokud nevytvoříte nový."
 
-#: app/templates/auth/settings.html:305
+#: app/templates/auth/settings.html:280
 msgid "Checking..."
 msgstr "Kontrola..."
 
-#: app/templates/auth/settings.html:321
+#: app/templates/auth/settings.html:296
 msgid "A newer version is available"
 msgstr "K dispozici je novější verze"
 
-#: app/templates/auth/settings.html:326
+#: app/templates/auth/settings.html:301
 msgid "Last checked just now"
 msgstr "Naposledy zkontrolováno právě teď"
 
-#: app/templates/auth/settings.html:330
+#: app/templates/auth/settings.html:305
 msgid "Could not check for updates"
 msgstr "Nepodařilo se zkontrolovat aktualizace"
 
-#: app/templates/auth/settings.html:335
+#: app/templates/auth/settings.html:310
 msgid "Error checking for updates"
 msgstr "Chyba při kontrole aktualizací"
 
@@ -3090,14 +3234,6 @@ msgstr "Zobrazit heslo"
 msgid "Hide password"
 msgstr "Skrýt heslo"
 
-#: app/templates/auth/settings/_api.html:21
-#: app/templates/auth/settings/_api.html:45
-#: app/templates/auth/settings/_integrations.html:57
-#: app/templates/auth/settings/_integrations.html:143
-#: app/templates/auth/settings/_integrations.html:184
-msgid "Copy"
-msgstr "kopírovat"
-
 #: app/templates/auth/settings/_api.html:23
 #: app/templates/auth/settings/_integrations.html:145
 msgid "Created"
@@ -3106,10 +3242,6 @@ msgstr "Vytvořeno"
 #: app/templates/auth/settings/_api.html:26
 msgid "Regenerate Key"
 msgstr "Vygenerovat klíč"
-
-#: app/templates/auth/settings/_api.html:27
-msgid "Revoke Key"
-msgstr "Zrušit klíč"
 
 #: app/templates/auth/settings/_api.html:30
 msgid ""
@@ -3137,7 +3269,7 @@ msgstr ""
 msgid "Done"
 msgstr "Hotovo"
 
-#: app/templates/auth/settings/_api.html:53
+#: app/templates/auth/settings/_api.html:59
 msgid "View API Docs"
 msgstr "Zobrazit dokumentaci k API"
 
@@ -3573,17 +3705,8 @@ msgstr ""
 " Bez YAML."
 
 #: app/templates/auth/settings/_integrations.html:124
-msgid "Create key"
-msgstr "Vytvořit klíč"
-
-#: app/templates/auth/settings/_integrations.html:124
 msgid "Install"
 msgstr "Nainstalovat"
-
-#: app/templates/auth/settings/_integrations.html:124
-#: app/templates/auth/settings/_integrations.html:174
-msgid "Connect"
-msgstr "Připojit"
 
 #: app/templates/auth/settings/_integrations.html:128
 msgid "Create a Home Assistant key"
@@ -4778,6 +4901,10 @@ msgstr "Mějte přehled o nabíjení svého EV"
 msgid "Log Charge"
 msgstr "Protokol nabíjení"
 
+#: app/templates/components/_copy.html:5
+msgid "Copied to clipboard"
+msgstr "Zkopírováno do schránky"
+
 #: app/templates/components/ui.html:183
 msgid "Pagination"
 msgstr "Stránkování"
@@ -5338,11 +5465,6 @@ msgid ""
 "change nothing."
 msgstr "Vše z této zálohy už ve vašem účtu je. Obnovení nic nezmění."
 
-#: app/templates/import/backup_upload.html:8
-#: app/templates/import/csv_upload.html:8
-msgid "Back to settings"
-msgstr "Zpět do nastavení"
-
 #: app/templates/import/backup_upload.html:9
 msgid "Restore a May Backup"
 msgstr "Obnovit zálohu May"
@@ -5483,13 +5605,6 @@ msgstr "Nový plán údržby"
 #: app/templates/maintenance/history.html:9
 msgid "Back to Maintenance"
 msgstr "Zpět k údržbě"
-
-#: app/templates/maintenance/form.html:32 app/templates/recurring/form.html:26
-#: app/templates/stations/form.html:16 app/templates/tires/form.html:22
-#: app/templates/vehicles/form.html:38
-#: app/templates/vehicles/part_form.html:24
-msgid "Name"
-msgstr "Jméno"
 
 #: app/templates/maintenance/form.html:34
 msgid "e.g., Oil Change"

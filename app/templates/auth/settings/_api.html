@@ -48,6 +48,12 @@
     </div>
     {% endcall %}
 
+    <a class="ds-card settings-link" href="{{ url_for('agents.index') }}">
+        <span class="settings-link__icon" aria-hidden="true">{{ icon('link', 18) }}</span>
+        <span><strong>{{ _('AI agents') }}</strong></span>
+        {{ icon('arrow-right', 16) }}
+    </a>
+
     <a class="ds-card settings-link" href="{{ url_for('api.docs') }}">
         <span class="settings-link__icon" aria-hidden="true">{{ icon('document', 18) }}</span>
         <span><strong>{{ _('View API Docs') }}</strong></span>

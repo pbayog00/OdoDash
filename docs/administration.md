@@ -59,5 +59,6 @@ curl -H "Authorization: ******" \
   http://localhost:5050/api/v1/vehicles
 ```
 
-Vehicles, fuel logs, expenses, trips, and charging sessions can all be read and
-created through the API. See the API documentation at `/api/docs` when logged in.
+Vehicles, fuel logs, expenses, trips, charging sessions, maintenance schedules,
+reminders, parts and notes can all be read, created and changed through the API.
+AI assistants can use the same data over [MCP](integrations.md#ai-agents-mcp). See the API documentation at `/api/docs` when logged in.

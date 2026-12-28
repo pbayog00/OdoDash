@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-28 00:32+0000\n"
+"POT-Creation-Date: 2026-12-28 00:46+0000\n"
 "PO-Revision-Date: 2026-02-17 20:56+0000\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: ko <LL@li.org>\n"
@@ -18,43 +18,43 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "Generated-By: Babel 2.19.0\n"
 
-#: app/models.py:60
+#: app/models.py:62
 msgid "Editor"
 msgstr "편집자"
 
-#: app/models.py:61
+#: app/models.py:63
 msgid "Contributor"
 msgstr "기여자"
 
-#: app/models.py:62
+#: app/models.py:64
 msgid "Viewer"
 msgstr "조회자"
 
-#: app/models.py:66
+#: app/models.py:68
 msgid "Full access to the vehicles and data this account can see."
 msgstr "이 계정이 볼 수 있는 차량과 데이터에 대한 전체 접근 권한입니다."
 
-#: app/models.py:67
+#: app/models.py:69
 msgid ""
 "Can record fuel fill-ups and charging sessions. Everything else is read-"
 "only."
 msgstr "주유와 충전을 기록할 수 있습니다. 그 외에는 읽기 전용입니다."
 
-#: app/models.py:68
+#: app/models.py:70
 msgid "Read-only. Can see the data but cannot change anything."
 msgstr "읽기 전용. 데이터를 볼 수 있지만 변경할 수 없습니다."
 
-#: app/models.py:236 app/templates/auth/_user_list.html:15
+#: app/models.py:238 app/templates/auth/_user_list.html:15
 #: app/templates/auth/create_user.html:47 app/templates/auth/edit_user.html:31
 msgid "Administrator"
 msgstr "관리자"
 
-#: app/models.py:467 app/templates/bulk/_review.html:107
+#: app/models.py:545 app/templates/bulk/_review.html:107
 #: app/templates/maintenance/form.html:113
 msgid "Engine hours"
 msgstr "엔진 가동 시간"
 
-#: app/models.py:468 app/templates/charging/_log.html:41
+#: app/models.py:546 app/templates/charging/_log.html:41
 #: app/templates/charging/form.html:101 app/templates/dashboard.html:184
 #: app/templates/dashboard.html:214 app/templates/expenses/form.html:71
 #: app/templates/fuel/_quick_form.html:33 app/templates/fuel/form.html:81
@@ -68,11 +68,11 @@ msgstr "엔진 가동 시간"
 msgid "Odometer"
 msgstr "주행거리계"
 
-#: app/models.py:473 app/models.py:1755 app/templates/trips/form.html:153
+#: app/models.py:551 app/models.py:1837 app/templates/trips/form.html:153
 msgid "Hours"
 msgstr "시간"
 
-#: app/models.py:474 app/templates/allowance/form.html:36
+#: app/models.py:552 app/templates/allowance/form.html:36
 #: app/templates/allowance/index.html:52
 #: app/templates/auth/settings/_units.html:33 app/templates/trips/form.html:86
 #: app/templates/trips/form.html:153 app/templates/trips/index.html:82
@@ -80,72 +80,72 @@ msgstr "시간"
 msgid "Distance"
 msgstr "거리"
 
-#: app/models.py:1701
+#: app/models.py:1783
 msgid "Front Tire Size"
 msgstr "앞 타이어 크기"
 
-#: app/models.py:1702
+#: app/models.py:1784
 msgid "Rear Tire Size"
 msgstr "뒤 타이어 크기"
 
-#: app/models.py:1703
+#: app/models.py:1785
 msgid "Wheel Size"
 msgstr "휠 크기"
 
-#: app/models.py:1704
+#: app/models.py:1786
 msgid "Engine Oil Type"
 msgstr "엔진 오일 유형"
 
-#: app/models.py:1705
+#: app/models.py:1787
 msgid "Oil Capacity"
 msgstr "오일 용량"
 
-#: app/models.py:1706
+#: app/models.py:1788
 msgid "Coolant Type"
 msgstr "냉각수 유형"
 
-#: app/models.py:1707
+#: app/models.py:1789
 msgid "Front Wiper Size"
 msgstr "앞 와이퍼 크기"
 
-#: app/models.py:1708
+#: app/models.py:1790
 msgid "Rear Wiper Size"
 msgstr "뒤 와이퍼 크기"
 
-#: app/models.py:1709
+#: app/models.py:1791
 msgid "Battery Type"
 msgstr "배터리 유형"
 
-#: app/models.py:1710
+#: app/models.py:1792
 msgid "Spark Plug Type"
 msgstr "점화 플러그 유형"
 
-#: app/models.py:1711
+#: app/models.py:1793
 msgid "Air Filter Part #"
 msgstr "에어 필터 부품 번호"
 
-#: app/models.py:1712
+#: app/models.py:1794
 msgid "Cabin Filter Part #"
 msgstr "캐빈 필터 부품 번호"
 
-#: app/models.py:1713
+#: app/models.py:1795
 msgid "Front Brake Pads"
 msgstr "앞 브레이크 패드"
 
-#: app/models.py:1714
+#: app/models.py:1796
 msgid "Rear Brake Pads"
 msgstr "뒤 브레이크 패드"
 
-#: app/models.py:1715 app/models.py:2625
+#: app/models.py:1797 app/models.py:2734
 msgid "Transmission Fluid"
 msgstr "변속기 오일"
 
-#: app/models.py:1716 app/models.py:1863 app/models.py:1932
+#: app/models.py:1798 app/models.py:1945 app/models.py:2014
 #: app/templates/auth/settings/_units.html:62
 msgid "Custom"
 msgstr "사용자 지정"
 
-#: app/models.py:1721 app/routes/maintenance.py:100
+#: app/models.py:1803 app/routes/maintenance.py:81
 #: app/templates/auth/settings/_menu.html:6
 #: app/templates/auth/settings/_menu.html:10 app/templates/base.html:546
 #: app/templates/partials/mobile_nav.html:28
@@ -153,429 +153,429 @@ msgstr "사용자 지정"
 msgid "Maintenance"
 msgstr "정비"
 
-#: app/models.py:1722 app/templates/timeline/index.html:23
+#: app/models.py:1804 app/templates/timeline/index.html:23
 msgid "Repairs"
 msgstr "수리"
 
-#: app/models.py:1723
+#: app/models.py:1805
 msgid "Inspection"
 msgstr "검사"
 
-#: app/models.py:1724
+#: app/models.py:1806
 msgid "Insurance"
 msgstr "보험"
 
-#: app/models.py:1725
+#: app/models.py:1807
 msgid "Loan Payment"
 msgstr "대출 상환"
 
-#: app/models.py:1726 app/models.py:1854
+#: app/models.py:1808 app/models.py:1936
 msgid "Road Tax"
 msgstr "자동차세"
 
-#: app/models.py:1727 app/templates/auth/settings/_users.html:8
+#: app/models.py:1809 app/templates/auth/settings/_users.html:8
 msgid "Registration"
 msgstr "등록"
 
-#: app/models.py:1728
+#: app/models.py:1810
 msgid "Parking"
 msgstr "주차"
 
-#: app/models.py:1729
+#: app/models.py:1811
 msgid "Tolls"
 msgstr "통행료"
 
-#: app/models.py:1730
+#: app/models.py:1812
 msgid "Cleaning"
 msgstr "청소"
 
-#: app/models.py:1731
+#: app/models.py:1813
 msgid "Accessories"
 msgstr "액세서리"
 
-#: app/models.py:1732 app/models.py:1749 app/models.py:1784 app/models.py:1900
-#: app/models.py:1910 app/models.py:1972 app/models.py:1980 app/models.py:2631
+#: app/models.py:1814 app/models.py:1831 app/models.py:1866 app/models.py:1982
+#: app/models.py:1992 app/models.py:2054 app/models.py:2062 app/models.py:2740
 msgid "Other"
 msgstr "기타"
 
-#: app/models.py:1737
+#: app/models.py:1819
 msgid "Car"
 msgstr "승용차"
 
-#: app/models.py:1738
+#: app/models.py:1820
 msgid "Van"
 msgstr "밴"
 
-#: app/models.py:1739
+#: app/models.py:1821
 msgid "Motorbike"
 msgstr "오토바이"
 
-#: app/models.py:1740
+#: app/models.py:1822
 msgid "Scooter"
 msgstr "스쿠터"
 
-#: app/models.py:1741
+#: app/models.py:1823
 msgid "Truck"
 msgstr "트럭"
 
-#: app/models.py:1742
+#: app/models.py:1824
 msgid "SUV"
 msgstr "SUV"
 
-#: app/models.py:1743
+#: app/models.py:1825
 msgid "Hatchback"
 msgstr "해치백"
 
-#: app/models.py:1744
+#: app/models.py:1826
 msgid "Station Wagon / Estate"
 msgstr "왜건"
 
-#: app/models.py:1745
+#: app/models.py:1827
 msgid "Pickup / Ute"
 msgstr "픽업트럭"
 
-#: app/models.py:1746
+#: app/models.py:1828
 msgid "Tractor"
 msgstr "트랙터"
 
-#: app/models.py:1747
+#: app/models.py:1829
 msgid "ATV/UTV"
 msgstr "ATV/UTV"
 
-#: app/models.py:1748
+#: app/models.py:1830
 msgid "Boat"
 msgstr "보트"
 
-#: app/models.py:1754
+#: app/models.py:1836
 msgid "Mileage (km/mi)"
 msgstr "주행거리 (km/mi)"
 
-#: app/models.py:1760 app/templates/auth/settings/_units.html:35
+#: app/models.py:1842 app/templates/auth/settings/_units.html:35
 msgid "Kilometres (km)"
 msgstr "킬로미터 (km)"
 
-#: app/models.py:1761 app/templates/auth/settings/_units.html:36
+#: app/models.py:1843 app/templates/auth/settings/_units.html:36
 msgid "Miles (mi)"
 msgstr "마일 (mi)"
 
-#: app/models.py:1766
+#: app/models.py:1848
 msgid "Petrol/Gasoline"
 msgstr "휘발유"
 
-#: app/models.py:1771
+#: app/models.py:1853
 msgid "Mid-grade petrol"
 msgstr "중급 휘발유"
 
-#: app/models.py:1772
+#: app/models.py:1854
 msgid "Premium petrol (Octane)"
 msgstr "프리미엄 휘발유 (옥탄)"
 
-#: app/models.py:1773
+#: app/models.py:1855
 msgid "Diesel"
 msgstr "경유"
 
-#: app/models.py:1774
+#: app/models.py:1856
 msgid "Electric"
 msgstr "전기"
 
-#: app/models.py:1775
+#: app/models.py:1857
 msgid "Hybrid"
 msgstr "하이브리드"
 
-#: app/models.py:1776
+#: app/models.py:1858
 msgid "Plug-in Hybrid"
 msgstr "플러그인 하이브리드"
 
-#: app/models.py:1777
+#: app/models.py:1859
 msgid "LPG"
 msgstr "LPG"
 
-#: app/models.py:1778
+#: app/models.py:1860
 msgid "CNG"
 msgstr "CNG"
 
-#: app/models.py:1779
+#: app/models.py:1861
 msgid "Hydrogen"
 msgstr "수소"
 
-#: app/models.py:1780
+#: app/models.py:1862
 msgid "E85/Flex Fuel"
 msgstr "E85/플렉스 연료"
 
-#: app/models.py:1783
+#: app/models.py:1865
 msgid "AdBlue/DEF"
 msgstr "AdBlue/DEF"
 
-#: app/models.py:1851
+#: app/models.py:1933
 msgid "MOT/Inspection"
 msgstr "MOT/검사"
 
-#: app/models.py:1852
+#: app/models.py:1934
 msgid "Service Due"
 msgstr "정비 예정"
 
-#: app/models.py:1853
+#: app/models.py:1935
 msgid "Insurance Renewal"
 msgstr "보험 갱신"
 
-#: app/models.py:1855
+#: app/models.py:1937
 msgid "Registration Renewal"
 msgstr "등록 갱신"
 
-#: app/models.py:1856 app/models.py:1964
+#: app/models.py:1938 app/models.py:2046
 msgid "Tax Token"
 msgstr "세금 토큰"
 
-#: app/models.py:1857 app/models.py:1965
+#: app/models.py:1939 app/models.py:2047
 msgid "Fitness Certificate"
 msgstr "적합성 증명서"
 
-#: app/models.py:1858 app/models.py:1966
+#: app/models.py:1940 app/models.py:2048
 msgid "Route Permit"
 msgstr "노선 허가증"
 
-#: app/models.py:1859 app/models.py:1967
+#: app/models.py:1941 app/models.py:2049
 msgid "Driving Licence"
 msgstr "운전면허증"
 
-#: app/models.py:1860
+#: app/models.py:1942
 msgid "Warranty Expiry"
 msgstr "보증 만료"
 
-#: app/models.py:1861
+#: app/models.py:1943
 msgid "Tire Change"
 msgstr "타이어 교체"
 
-#: app/models.py:1862 app/models.py:1915
+#: app/models.py:1944 app/models.py:1997
 msgid "Oil Change"
 msgstr "오일 교환"
 
-#: app/models.py:1886
+#: app/models.py:1968
 msgid "No Repeat"
 msgstr "반복 안 함"
 
-#: app/models.py:1887
+#: app/models.py:1969
 msgid "Day(s)"
 msgstr "일"
 
-#: app/models.py:1888
+#: app/models.py:1970
 msgid "Week(s)"
 msgstr "주"
 
-#: app/models.py:1889
+#: app/models.py:1971
 msgid "Month(s)"
 msgstr "개월"
 
-#: app/models.py:1890
+#: app/models.py:1972
 msgid "Year(s)"
 msgstr "년"
 
-#: app/models.py:1895
+#: app/models.py:1977
 msgid "Business"
 msgstr "업무"
 
-#: app/models.py:1896
+#: app/models.py:1978
 msgid "Personal"
 msgstr "개인"
 
-#: app/models.py:1897
+#: app/models.py:1979
 msgid "Commute"
 msgstr "출퇴근"
 
-#: app/models.py:1898
+#: app/models.py:1980
 msgid "Medical"
 msgstr "의료"
 
-#: app/models.py:1899
+#: app/models.py:1981
 msgid "Charity"
 msgstr "자선"
 
-#: app/models.py:1905
+#: app/models.py:1987
 msgid "Home Charging"
 msgstr "자택 충전"
 
-#: app/models.py:1906
+#: app/models.py:1988
 msgid "Level 1"
 msgstr "레벨 1"
 
-#: app/models.py:1907
+#: app/models.py:1989
 msgid "Level 2"
 msgstr "레벨 2"
 
-#: app/models.py:1908
+#: app/models.py:1990
 msgid "DC Fast Charge"
 msgstr "DC 고속 충전"
 
-#: app/models.py:1909
+#: app/models.py:1991
 msgid "Tesla Supercharger"
 msgstr "Tesla 슈퍼차저"
 
-#: app/models.py:1916 app/models.py:2617
+#: app/models.py:1998 app/models.py:2726
 msgid "Oil Filter"
 msgstr "오일 필터"
 
-#: app/models.py:1917 app/models.py:2618
+#: app/models.py:1999 app/models.py:2727
 msgid "Air Filter"
 msgstr "에어 필터"
 
-#: app/models.py:1918
+#: app/models.py:2000
 msgid "Cabin/Pollen Filter"
 msgstr "캐빈/폴렌 필터"
 
-#: app/models.py:1919 app/models.py:2619
+#: app/models.py:2001 app/models.py:2728
 msgid "Fuel Filter"
 msgstr "연료 필터"
 
-#: app/models.py:1920
+#: app/models.py:2002
 msgid "Spark Plugs"
 msgstr "점화 플러그"
 
-#: app/models.py:1921
+#: app/models.py:2003
 msgid "Brake Pads"
 msgstr "브레이크 패드"
 
-#: app/models.py:1922 app/models.py:2623
+#: app/models.py:2004 app/models.py:2732
 msgid "Brake Fluid"
 msgstr "브레이크 오일"
 
-#: app/models.py:1923
+#: app/models.py:2005
 msgid "Coolant Flush"
 msgstr "냉각수 교환"
 
-#: app/models.py:1924
+#: app/models.py:2006
 msgid "Transmission Service"
 msgstr "변속기 정비"
 
-#: app/models.py:1925
+#: app/models.py:2007
 msgid "Timing Belt"
 msgstr "타이밍 벨트"
 
-#: app/models.py:1926
+#: app/models.py:2008
 msgid "Serpentine Belt"
 msgstr "보조 구동 벨트"
 
-#: app/models.py:1927
+#: app/models.py:2009
 msgid "Tire Rotation"
 msgstr "타이어 로테이션"
 
-#: app/models.py:1928
+#: app/models.py:2010
 msgid "Wheel Alignment"
 msgstr "휠 얼라인먼트"
 
-#: app/models.py:1929
+#: app/models.py:2011
 msgid "Battery Check/Replace"
 msgstr "배터리 점검/교체"
 
-#: app/models.py:1930
+#: app/models.py:2012
 msgid "Wiper Blades"
 msgstr "와이퍼 블레이드"
 
-#: app/models.py:1931
+#: app/models.py:2013
 msgid "Full Service"
 msgstr "종합 정비"
 
-#: app/models.py:1936 app/models.py:2616
+#: app/models.py:2018 app/models.py:2725
 msgid "Engine Oil"
 msgstr "엔진 오일"
 
-#: app/models.py:1937
+#: app/models.py:2019
 msgid "Servicing"
 msgstr "정기 점검"
 
-#: app/models.py:1938 app/services/account_deletion.py:27
+#: app/models.py:2020 app/services/account_deletion.py:27
 #: app/templates/vehicles/view.html:261
 msgid "Parts"
 msgstr "부품"
 
-#: app/models.py:1961
+#: app/models.py:2043
 msgid "Insurance Policy"
 msgstr "보험 증권"
 
-#: app/models.py:1962
+#: app/models.py:2044
 msgid "Registration/V5C"
 msgstr "등록증/V5C"
 
-#: app/models.py:1963
+#: app/models.py:2045
 msgid "MOT Certificate"
 msgstr "MOT 인증서"
 
-#: app/models.py:1968
+#: app/models.py:2050
 msgid "Service Record"
 msgstr "정비 기록"
 
-#: app/models.py:1969
+#: app/models.py:2051
 msgid "Purchase Invoice"
 msgstr "구매 영수증"
 
-#: app/models.py:1970
+#: app/models.py:2052
 msgid "Warranty Document"
 msgstr "보증서"
 
-#: app/models.py:1971
+#: app/models.py:2053
 msgid "Owner's Manual"
 msgstr "사용자 설명서"
 
-#: app/models.py:1977
+#: app/models.py:2059
 msgid "Summer"
 msgstr "여름용"
 
-#: app/models.py:1978
+#: app/models.py:2060
 msgid "Winter"
 msgstr "겨울용"
 
-#: app/models.py:1979
+#: app/models.py:2061
 msgid "All Season"
 msgstr "사계절용"
 
-#: app/models.py:2620
+#: app/models.py:2729
 msgid "Cabin Filter"
 msgstr "캐빈 필터"
 
-#: app/models.py:2621
+#: app/models.py:2730
 msgid "Spark Plug"
 msgstr "점화 플러그"
 
-#: app/models.py:2622
+#: app/models.py:2731
 msgid "Brake Pad"
 msgstr "브레이크 패드"
 
-#: app/models.py:2624
+#: app/models.py:2733
 msgid "Coolant"
 msgstr "냉각수"
 
-#: app/models.py:2626
+#: app/models.py:2735
 msgid "Battery"
 msgstr "배터리"
 
-#: app/models.py:2627
+#: app/models.py:2736
 msgid "Tire"
 msgstr "타이어"
 
-#: app/models.py:2628
+#: app/models.py:2737
 msgid "Belt"
 msgstr "벨트"
 
-#: app/models.py:2629
+#: app/models.py:2738
 msgid "Wiper Blade"
 msgstr "와이퍼 블레이드"
 
-#: app/models.py:2630
+#: app/models.py:2739
 msgid "Light Bulb"
 msgstr "전구"
 
-#: app/models.py:2900 app/templates/tires/index.html:68
+#: app/models.py:3009 app/templates/tires/index.html:68
 msgid "All axles"
 msgstr "모든 차축"
 
-#: app/models.py:2900 app/templates/tires/index.html:69
+#: app/models.py:3009 app/templates/tires/index.html:69
 msgid "Front axle"
 msgstr "앞 차축"
 
-#: app/models.py:2900 app/templates/tires/index.html:70
+#: app/models.py:3009 app/templates/tires/index.html:70
 msgid "Rear axle"
 msgstr "뒤 차축"
 
-#: app/permissions.py:154
+#: app/permissions.py:173
 msgid "Your account does not have permission to change this data."
 msgstr "이 계정에는 데이터를 변경할 권한이 없습니다."
 
@@ -599,6 +599,18 @@ msgstr "비밀번호에 소문자가 하나 이상 포함되어야 합니다"
 msgid "Password must contain at least one digit"
 msgstr "비밀번호에 숫자가 하나 이상 포함되어야 합니다"
 
+#: app/routes/agents.py:39
+msgid "Give the key a name"
+msgstr "키 이름을 입력하세요"
+
+#: app/routes/agents.py:42
+msgid "Revoke a key you no longer use first"
+msgstr "먼저 더 이상 사용하지 않는 키를 취소하세요"
+
+#: app/routes/agents.py:59
+msgid "Key revoked"
+msgstr "키가 취소되었습니다"
+
 #: app/routes/allowance.py:62 app/routes/expenses.py:281
 #: app/routes/fuel.py:264 app/routes/fuel.py:645 app/routes/notes.py:44
 #: app/routes/reminders.py:77 app/routes/tires.py:77 app/routes/trips.py:97
@@ -615,8 +627,8 @@ msgstr "먼저 차량을 추가하십시오"
 #: app/routes/expenses.py:438 app/routes/expenses.py:462
 #: app/routes/expenses.py:467 app/routes/fuel.py:273 app/routes/fuel.py:420
 #: app/routes/fuel.py:576 app/routes/fuel.py:602 app/routes/fuel.py:607
-#: app/routes/fuel.py:657 app/routes/fuel.py:658 app/routes/maintenance.py:232
-#: app/routes/maintenance.py:281 app/routes/maintenance.py:340
+#: app/routes/fuel.py:657 app/routes/fuel.py:658 app/routes/maintenance.py:213
+#: app/routes/maintenance.py:262 app/routes/maintenance.py:296
 #: app/routes/notes.py:53 app/routes/notes.py:100 app/routes/notes.py:141
 #: app/routes/reminders.py:85 app/routes/reminders.py:144
 #: app/routes/reminders.py:197 app/routes/reminders.py:287
@@ -654,27 +666,27 @@ msgstr "주행 수당이 성공적으로 업데이트되었습니다"
 msgid "Mileage allowance deleted successfully"
 msgstr "주행 수당이 성공적으로 삭제되었습니다"
 
-#: app/routes/api.py:2436 app/routes/api.py:2650 app/routes/api.py:2852
+#: app/routes/api.py:2455 app/routes/api.py:2669 app/routes/api.py:2871
 msgid "No file uploaded"
 msgstr "파일이 업로드되지 않았습니다"
 
-#: app/routes/api.py:2441 app/routes/api.py:2655 app/routes/api.py:2825
-#: app/routes/api.py:2857 app/routes/documents.py:70
+#: app/routes/api.py:2460 app/routes/api.py:2674 app/routes/api.py:2844
+#: app/routes/api.py:2876 app/routes/documents.py:70
 #: app/routes/documents.py:75
 msgid "No file selected"
 msgstr "파일이 선택되지 않았습니다"
 
-#: app/routes/api.py:2463
+#: app/routes/api.py:2482
 msgid "The uploaded file is not a valid SQLite database."
 msgstr "업로드된 파일이 유효한 SQLite 데이터베이스가 아닙니다."
 
-#: app/routes/api.py:2468
+#: app/routes/api.py:2487
 msgid ""
 "This does not appear to be a Hammond database — no vehicles, fillups, or "
 "expenses tables found."
 msgstr "Hammond 데이터베이스가 아닌 것으로 보입니다 — 차량, 주유, 비용 테이블을 찾을 수 없습니다."
 
-#: app/routes/api.py:2618
+#: app/routes/api.py:2637
 #, python-format
 msgid ""
 "Hammond import complete: %(vehicles)s vehicles, %(fuel_logs)s fuel logs, "
@@ -683,14 +695,14 @@ msgstr ""
 "Hammond 가져오기 완료: 차량 %(vehicles)s대, 주유 기록 %(fuel_logs)s건, 비용 %(expenses)s건을 "
 "가져왔습니다."
 
-#: app/routes/api.py:2620
+#: app/routes/api.py:2639
 #, python-format
 msgid ""
 "(%(total_skipped)s records skipped due to errors — check server logs for "
 "details.)"
 msgstr "(오류로 인해 %(total_skipped)s건의 기록을 건너뛰었습니다 — 자세한 내용은 서버 로그를 확인하십시오.)"
 
-#: app/routes/api.py:2627
+#: app/routes/api.py:2646
 #, python-format
 msgid ""
 "Import failed due to a database error. Check that the file is a valid "
@@ -698,19 +710,19 @@ msgid ""
 msgstr ""
 "데이터베이스 오류로 인해 가져오기에 실패했습니다. 파일이 유효한 Hammond 데이터베이스인지 확인하십시오. 오류: %(error)s"
 
-#: app/routes/api.py:2632 app/routes/api.py:2777 app/routes/api.py:2836
-#: app/routes/api.py:2840 app/routes/api.py:2976 app/routes/api.py:3548
+#: app/routes/api.py:2651 app/routes/api.py:2796 app/routes/api.py:2855
+#: app/routes/api.py:2859 app/routes/api.py:2995 app/routes/api.py:3567
 #, python-format
 msgid "Import failed: %(error)s"
 msgstr "가져오기 실패: %(error)s"
 
-#: app/routes/api.py:2773
+#: app/routes/api.py:2792
 #, python-format
 msgid ""
 "Clarkson import complete: %(vehicles)s vehicles, %(fuel_logs)s fuel logs"
 msgstr "Clarkson 가져오기 완료: 차량 %(vehicles)s대, 주유 기록 %(fuel_logs)s건"
 
-#: app/routes/api.py:2830
+#: app/routes/api.py:2849
 #, python-format
 msgid ""
 "aCar import complete: %(vehicles)s new vehicles, %(fuel)s fuel logs, "
@@ -720,76 +732,76 @@ msgstr ""
 "aCar 가져오기 완료: 새 차량 %(vehicles)s대, 주유 기록 %(fuel)s건, 정비 %(services)s건, 지출 "
 "%(expenses)s건, 부품 %(parts)s건, 알림 %(reminders)s건 (%(skipped)s건 건너뜀)"
 
-#: app/routes/api.py:2972
+#: app/routes/api.py:2991
 #, python-format
 msgid ""
 "Fuelly import complete: %(vehicles)s new vehicles, %(fuel_logs)s fuel logs"
 msgstr "Fuelly 가져오기 완료: 새 차량 %(vehicles)s대, 주유 기록 %(fuel_logs)s건"
 
-#: app/routes/api.py:3384
+#: app/routes/api.py:3403
 msgid "Please add a vehicle before importing data."
 msgstr "데이터를 가져오기 전에 차량을 추가하십시오."
 
-#: app/routes/api.py:3397
+#: app/routes/api.py:3416
 msgid "Invalid data type selected."
 msgstr "잘못된 데이터 유형이 선택되었습니다."
 
-#: app/routes/api.py:3402 app/routes/api.py:3487
+#: app/routes/api.py:3421 app/routes/api.py:3506
 msgid "Vehicle not found."
 msgstr "차량을 찾을 수 없습니다."
 
-#: app/routes/api.py:3406
+#: app/routes/api.py:3425
 msgid "No CSV file uploaded."
 msgstr "CSV 파일이 업로드되지 않았습니다."
 
-#: app/routes/api.py:3425
+#: app/routes/api.py:3444
 msgid "CSV file has no column headers."
 msgstr "CSV 파일에 열 헤더가 없습니다."
 
-#: app/routes/api.py:3467
+#: app/routes/api.py:3486
 #, python-format
 msgid "Failed to parse CSV file: %(error)s"
 msgstr "CSV 파일 구문 분석 실패: %(error)s"
 
-#: app/routes/api.py:3482
+#: app/routes/api.py:3501
 msgid "Invalid data type."
 msgstr "잘못된 데이터 유형입니다."
 
-#: app/routes/api.py:3491
+#: app/routes/api.py:3510
 msgid "CSV file expired. Please upload again."
 msgstr "CSV 파일이 만료되었습니다. 다시 업로드하십시오."
 
-#: app/routes/api.py:3533
+#: app/routes/api.py:3552
 #, python-format
 msgid "CSV import complete: %(count)s %(label)s imported."
 msgstr "CSV 가져오기 완료: %(count)s건의 %(label)s을(를) 가져왔습니다."
 
-#: app/routes/api.py:3536
+#: app/routes/api.py:3555
 #, python-format
 msgid "%(count)s duplicate(s) skipped."
 msgstr "중복 %(count)s개를 건너뛰었습니다."
 
-#: app/routes/api.py:3583
+#: app/routes/api.py:3602
 msgid "No backup file uploaded."
 msgstr "업로드된 백업 파일이 없습니다."
 
-#: app/routes/api.py:3606
+#: app/routes/api.py:3625
 #, python-format
 msgid "Could not read that backup: %(error)s"
 msgstr "백업을 읽을 수 없습니다: %(error)s"
 
-#: app/routes/api.py:3625
+#: app/routes/api.py:3644
 msgid "The uploaded backup has expired. Please upload it again."
 msgstr "업로드한 백업이 만료되었습니다. 다시 업로드해 주세요."
 
-#: app/routes/api.py:3638
+#: app/routes/api.py:3657
 #, python-format
 msgid ""
 "Backup restored: %(added)s records added, %(skipped)s already present and "
 "left alone."
 msgstr "백업 복원 완료: %(added)s개 추가, %(skipped)s개는 이미 있어 그대로 두었습니다."
 
-#: app/routes/api.py:3646
+#: app/routes/api.py:3665
 #, python-format
 msgid "Restore failed: %(error)s"
 msgstr "복원 실패: %(error)s"
@@ -1044,7 +1056,7 @@ msgstr "충전 세션이 성공적으로 업데이트되었습니다"
 msgid "Charging session deleted successfully"
 msgstr "충전 세션이 성공적으로 삭제되었습니다"
 
-#: app/routes/documents.py:65 app/routes/maintenance.py:168
+#: app/routes/documents.py:65 app/routes/maintenance.py:149
 msgid "Invalid vehicle"
 msgstr "잘못된 차량입니다"
 
@@ -1182,10 +1194,12 @@ msgid "Fuel log added!"
 msgstr "주유 기록이 추가되었습니다!"
 
 #: app/routes/fuel.py:763 app/routes/fuel.py:770 app/routes/fuel.py:772
+#: app/templates/agents/index.html:8
 msgid "Yes"
 msgstr "예"
 
 #: app/routes/fuel.py:763 app/routes/fuel.py:770 app/routes/fuel.py:772
+#: app/templates/agents/index.html:8
 msgid "No"
 msgstr "아니요"
 
@@ -1286,21 +1300,21 @@ msgstr "충전: %(kwh).1f kWh"
 msgid "Charging Session"
 msgstr "충전 세션"
 
-#: app/routes/maintenance.py:209
+#: app/routes/maintenance.py:190
 #, python-format
 msgid "Maintenance schedule \"%(name)s\" created"
 msgstr "정비 일정 \"%(name)s\"이(가) 생성되었습니다"
 
-#: app/routes/maintenance.py:261
+#: app/routes/maintenance.py:242
 msgid "Maintenance schedule updated"
 msgstr "정비 일정이 업데이트되었습니다"
 
-#: app/routes/maintenance.py:328
+#: app/routes/maintenance.py:284
 #, python-format
 msgid "Maintenance \"%(name)s\" marked as completed"
 msgstr "정비 \"%(name)s\"이(가) 완료로 표시되었습니다"
 
-#: app/routes/maintenance.py:349
+#: app/routes/maintenance.py:305
 #, python-format
 msgid "Maintenance schedule \"%(name)s\" deleted"
 msgstr "정비 일정 \"%(name)s\"이(가) 삭제되었습니다"
@@ -2350,6 +2364,135 @@ msgstr "다시 시도"
 msgid "Go Back"
 msgstr "뒤로"
 
+#: app/templates/agents/index.html:6 app/templates/agents/index.html:13
+#: app/templates/auth/settings/_api.html:53
+msgid "AI agents"
+msgstr "AI 에이전트"
+
+#: app/templates/agents/index.html:12
+#: app/templates/import/backup_upload.html:8
+#: app/templates/import/csv_upload.html:8
+msgid "Back to settings"
+msgstr "설정으로 돌아가기"
+
+#: app/templates/agents/index.html:13
+msgid ""
+"Let an AI assistant read your logbook, and add to it if you allow it, over "
+"MCP"
+msgstr "AI 어시스턴트가 MCP로 기록을 읽고, 허용하면 추가도 할 수 있게 합니다"
+
+#: app/templates/agents/index.html:20
+msgid "Key created"
+msgstr "키가 생성되었습니다"
+
+#: app/templates/agents/index.html:21
+msgid "Copy it now. It is not shown again."
+msgstr "지금 복사하세요. 다시 표시되지 않습니다."
+
+#: app/templates/agents/index.html:26 app/templates/agents/index.html:34
+#: app/templates/auth/settings/_api.html:21
+#: app/templates/auth/settings/_api.html:45
+#: app/templates/auth/settings/_integrations.html:57
+#: app/templates/auth/settings/_integrations.html:143
+#: app/templates/auth/settings/_integrations.html:184
+msgid "Copy"
+msgstr "복사"
+
+#: app/templates/agents/index.html:31
+#: app/templates/auth/settings/_integrations.html:124
+#: app/templates/auth/settings/_integrations.html:174
+msgid "Connect"
+msgstr "연결"
+
+#: app/templates/agents/index.html:31
+msgid ""
+"In your assistant, add a remote MCP server with this address. Send the key "
+"in the Authorization header, as a Bearer token."
+msgstr ""
+"어시스턴트에서 이 주소로 원격 MCP 서버를 추가하세요. 키는 Authorization 헤더에 Bearer 토큰으로 보내세요."
+
+#: app/templates/agents/index.html:37
+msgid "Example for Claude Code"
+msgstr "Claude Code 예시"
+
+#: app/templates/agents/index.html:43
+msgid "Keys"
+msgstr "키"
+
+#: app/templates/agents/index.html:43
+msgid ""
+"Give each agent its own key, so you can tell them apart below and revoke one"
+" without the others"
+msgstr "에이전트마다 별도의 키를 주면 아래에서 구분할 수 있고 하나만 취소할 수 있습니다"
+
+#: app/templates/agents/index.html:47 app/templates/agents/index.html:71
+msgid "Read and write"
+msgstr "읽기 및 쓰기"
+
+#: app/templates/agents/index.html:47 app/templates/agents/index.html:70
+msgid "Read only"
+msgstr "읽기 전용"
+
+#: app/templates/agents/index.html:50
+msgid "Last used"
+msgstr "마지막 사용"
+
+#: app/templates/agents/index.html:50
+msgid "Never used"
+msgstr "사용 안 함"
+
+#: app/templates/agents/index.html:54
+msgid "Revoke this key? The agent that uses it loses access."
+msgstr "이 키를 취소할까요? 사용 중인 에이전트는 접근할 수 없게 됩니다."
+
+#: app/templates/agents/index.html:56 app/templates/auth/settings/_api.html:27
+msgid "Revoke Key"
+msgstr "키 해지"
+
+#: app/templates/agents/index.html:63 app/templates/maintenance/form.html:32
+#: app/templates/recurring/form.html:26 app/templates/stations/form.html:16
+#: app/templates/tires/form.html:22 app/templates/vehicles/form.html:38
+#: app/templates/vehicles/part_form.html:24
+msgid "Name"
+msgstr "이름"
+
+#: app/templates/agents/index.html:65
+msgid "e.g., Claude"
+msgstr "예: Claude"
+
+#: app/templates/agents/index.html:68
+msgid "Access"
+msgstr "접근 권한"
+
+#: app/templates/agents/index.html:74
+#: app/templates/auth/settings/_integrations.html:124
+msgid "Create key"
+msgstr "키 만들기"
+
+#: app/templates/agents/index.html:78
+msgid "What agents changed"
+msgstr "에이전트의 변경 내역"
+
+#: app/templates/agents/index.html:82
+msgid "Added"
+msgstr "추가됨"
+
+#: app/templates/agents/index.html:82
+msgid "Edited"
+msgstr "수정됨"
+
+#: app/templates/agents/index.html:82
+msgid "Deleted"
+msgstr "삭제됨"
+
+#: app/templates/agents/index.html:110
+msgid "No changes yet"
+msgstr "아직 변경 내역이 없습니다"
+
+#: app/templates/agents/index.html:110
+msgid "Everything an agent adds, edits or deletes shows up here."
+msgstr "에이전트가 추가, 수정, 삭제한 모든 내용이 여기에 표시됩니다."
+
 #: app/templates/allowance/form.html:4 app/templates/allowance/form.html:13
 msgid "Edit Allowance"
 msgstr "수당 편집"
@@ -2733,10 +2876,6 @@ msgstr "브랜딩"
 msgid "About"
 msgstr "정보"
 
-#: app/templates/auth/settings.html:81
-msgid "Copied to clipboard"
-msgstr "클립보드에 복사했습니다"
-
 #: app/templates/auth/settings.html:82
 msgid "Sending..."
 msgstr "전송 중…"
@@ -2745,7 +2884,7 @@ msgstr "전송 중…"
 msgid "Testing..."
 msgstr "테스트 중…"
 
-#: app/templates/auth/settings.html:83
+#: app/templates/auth/settings.html:83 app/templates/components/_copy.html:5
 msgid "Something went wrong. Please try again."
 msgstr "문제가 발생했습니다. 다시 시도하세요."
 
@@ -2788,23 +2927,23 @@ msgid ""
 "create a new one."
 msgstr "Home Assistant 키를 취소할까요? 새 키를 만들 때까지 Home Assistant가 업데이트되지 않습니다."
 
-#: app/templates/auth/settings.html:305
+#: app/templates/auth/settings.html:280
 msgid "Checking..."
 msgstr "확인 중..."
 
-#: app/templates/auth/settings.html:321
+#: app/templates/auth/settings.html:296
 msgid "A newer version is available"
 msgstr "최신 버전을 사용할 수 있습니다"
 
-#: app/templates/auth/settings.html:326
+#: app/templates/auth/settings.html:301
 msgid "Last checked just now"
 msgstr "방금 확인함"
 
-#: app/templates/auth/settings.html:330
+#: app/templates/auth/settings.html:305
 msgid "Could not check for updates"
 msgstr "업데이트를 확인할 수 없습니다"
 
-#: app/templates/auth/settings.html:335
+#: app/templates/auth/settings.html:310
 msgid "Error checking for updates"
 msgstr "업데이트 확인 중 오류 발생"
 
@@ -3017,14 +3156,6 @@ msgstr "비밀번호 표시"
 msgid "Hide password"
 msgstr "비밀번호 숨기기"
 
-#: app/templates/auth/settings/_api.html:21
-#: app/templates/auth/settings/_api.html:45
-#: app/templates/auth/settings/_integrations.html:57
-#: app/templates/auth/settings/_integrations.html:143
-#: app/templates/auth/settings/_integrations.html:184
-msgid "Copy"
-msgstr "복사"
-
 #: app/templates/auth/settings/_api.html:23
 #: app/templates/auth/settings/_integrations.html:145
 msgid "Created"
@@ -3033,10 +3164,6 @@ msgstr "생성됨"
 #: app/templates/auth/settings/_api.html:26
 msgid "Regenerate Key"
 msgstr "키 재생성"
-
-#: app/templates/auth/settings/_api.html:27
-msgid "Revoke Key"
-msgstr "키 해지"
 
 #: app/templates/auth/settings/_api.html:30
 msgid ""
@@ -3062,7 +3189,7 @@ msgstr "지금 API 키를 복사하십시오. 보안상의 이유로 전체 키�
 msgid "Done"
 msgstr "완료"
 
-#: app/templates/auth/settings/_api.html:53
+#: app/templates/auth/settings/_api.html:59
 msgid "View API Docs"
 msgstr "API 문서 보기"
 
@@ -3478,17 +3605,8 @@ msgid ""
 msgstr "각 차량이 센서와 알림이 있는 Home Assistant 기기가 됩니다. YAML이 필요 없습니다."
 
 #: app/templates/auth/settings/_integrations.html:124
-msgid "Create key"
-msgstr "키 만들기"
-
-#: app/templates/auth/settings/_integrations.html:124
 msgid "Install"
 msgstr "설치"
-
-#: app/templates/auth/settings/_integrations.html:124
-#: app/templates/auth/settings/_integrations.html:174
-msgid "Connect"
-msgstr "연결"
 
 #: app/templates/auth/settings/_integrations.html:128
 msgid "Create a Home Assistant key"
@@ -4635,6 +4753,10 @@ msgstr "전기차 충전 세션 추적"
 msgid "Log Charge"
 msgstr "충전 기록"
 
+#: app/templates/components/_copy.html:5
+msgid "Copied to clipboard"
+msgstr "클립보드에 복사했습니다"
+
 #: app/templates/components/ui.html:183
 msgid "Pagination"
 msgstr "페이지 이동"
@@ -5190,11 +5312,6 @@ msgid ""
 "change nothing."
 msgstr "이 백업의 내용은 모두 이미 계정에 있습니다. 복원해도 달라지는 것이 없습니다."
 
-#: app/templates/import/backup_upload.html:8
-#: app/templates/import/csv_upload.html:8
-msgid "Back to settings"
-msgstr "설정으로 돌아가기"
-
 #: app/templates/import/backup_upload.html:9
 msgid "Restore a May Backup"
 msgstr "May 백업 복원"
@@ -5330,13 +5447,6 @@ msgstr "새 정비 일정"
 #: app/templates/maintenance/history.html:9
 msgid "Back to Maintenance"
 msgstr "정비로 돌아가기"
-
-#: app/templates/maintenance/form.html:32 app/templates/recurring/form.html:26
-#: app/templates/stations/form.html:16 app/templates/tires/form.html:22
-#: app/templates/vehicles/form.html:38
-#: app/templates/vehicles/part_form.html:24
-msgid "Name"
-msgstr "이름"
 
 #: app/templates/maintenance/form.html:34
 msgid "e.g., Oil Change"

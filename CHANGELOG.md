@@ -13,6 +13,8 @@ This file starts at 0.28.0. Notes for earlier releases are on the
 ### Added
 
 - The Timeline page opens with a combined chart: consumption as a line, with repairs and services placed on it and other expenses along the bottom. Tap a point, or use the arrow keys, to see its date, cost, reading and notes under the chart. Shows the last 12 months or all time.
+- AI agents can connect over MCP at `/mcp`: they can read the whole logbook and, with a read and write key, add, edit, complete and delete records. Each agent gets its own key under Settings → API → AI agents, and everything it changes is listed there with the values before and after. An agent key also works on API v1. See [the setup](docs/integrations.md#ai-agents-mcp).
+- API v1 covers maintenance schedules, reminders, parts and notes, can complete maintenance and reminders, and has a summary and a combined history for each vehicle.
 - `flask import-may` adds what May's backup leaves out (notes, mileage allowances, trip templates, engine-hour intervals) and keeps May's details that have no field here as notes. See [Moving from May](docs/usage.md#moving-from-may).
 
 ## [0.59.0] - 2026-12-24

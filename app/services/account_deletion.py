@@ -32,17 +32,20 @@ RECORD_LABELS = {
     'fuel_price_history': _l('Price History'),
 }
 
+# Part of the account itself, and deleted along with it: access to someone
+# else's vehicle, the keys given to AI agents and the list of what they did.
+ACCOUNT_TABLES = {vehicle_users.name, 'agent_keys', 'agent_changes'}
+
 
 def remaining_records(user):
     """``[(label, count), ...]`` for the records that still belong to ``user``.
 
     The tables are found from the schema, so a new one counts without being
-    added here. Access to someone else's vehicle is not a record: it is removed
-    along with the account.
+    added here, except for :data:`ACCOUNT_TABLES`.
     """
     counts = {}
     for table in db.metadata.tables.values():
-        if table is vehicle_users:
+        if table.name in ACCOUNT_TABLES:
             continue
         owner_columns = [fk.parent for fk in table.foreign_keys
                          if fk.column.table is User.__table__]

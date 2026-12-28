@@ -104,6 +104,7 @@ Looking at other self-hosted options? [LubeLogger](https://github.com/hargata/lu
 - 📁 **Documents and receipts:** attach files to vehicles, fuel logs and expenses
 - 📊 **Analytics and PDF reports:** spending trends, consumption charts, printable vehicle reports
 - 🎨 **Customisable:** dark mode, branding, units, many currencies and 20 languages
+- 🤖 **AI agents:** built-in MCP server with a key for each agent, read-only or read and write, and a list of what each one changed ([setup](docs/integrations.md#ai-agents-mcp))
 - 🔌 **Integrations:** REST API, Home Assistant, Telegram fuel logging, calendar subscription, UK and Chile fuel prices, DVLA lookup
 - 📥 **Import and export:** May backups, Fuelly CSV, aCar backups and CSV, JSON and CSV export
 - 🐳 **Self-hosted:** Docker and PWA ready

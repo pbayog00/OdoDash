@@ -113,6 +113,9 @@ ACCOUNT_ENDPOINTS = {
     'api.generate_ha_token',
     'api.revoke_ha_token',
     'api.test_notification',
+    # An account's own keys for AI agents.
+    'agents.create',
+    'agents.revoke',
     # An account's own scheduled backups (#29).
     'backups.delete',
 }

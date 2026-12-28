@@ -1462,6 +1462,26 @@ html:has(.bulk-dialog[open]) { overflow: hidden; }
   border: 1px solid var(--ds-border-soft); font-family: var(--ds-font-mono); font-size: 12.5px; overflow-wrap: anywhere; }
 .settings-code--block { display: block; margin: 0; white-space: pre; overflow-x: auto; overflow-wrap: normal; }
 .settings-code--big { align-self: flex-start; font-size: var(--ds-text-base); font-weight: 600; }
+.agent-new { align-items: flex-end; }
+.agent-new__name { flex: 2 1 200px; }
+.agent-new__access { flex: 1 1 150px; }
+.agent-example summary { cursor: pointer; font-size: var(--ds-text-sm); color: var(--ds-text-muted); }
+.agent-example pre { margin-top: 8px; }
+.agent-log { margin: 0; padding: 0; list-style: none; }
+.agent-log li { border-top: 1px solid var(--ds-border-soft); }
+.agent-log summary { display: flex; align-items: center; gap: 12px; padding: 12px 24px; cursor: pointer; list-style: none; }
+.agent-log summary::-webkit-details-marker { display: none; }
+.agent-log summary:hover { background: var(--ds-surface-sunken); }
+.agent-log summary > svg { flex: none; color: var(--ds-text-subtle); }
+.agent-log details[open] summary > svg { transform: rotate(180deg); }
+.agent-log__text { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.agent-log__title { font-size: var(--ds-text-sm); font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.agent-log__meta { font-size: var(--ds-text-xs); color: var(--ds-text-muted); overflow-wrap: anywhere; }
+.agent-log__fields { display: flex; flex-direction: column; gap: 4px; margin: 0; padding: 0 24px 14px; font-size: var(--ds-text-xs); }
+.agent-log__fields > div { display: flex; flex-wrap: wrap; gap: 2px 10px; }
+.agent-log__fields dt { font-family: var(--ds-font-mono); color: var(--ds-text-muted); }
+.agent-log__fields dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
+.agent-log__fields svg { vertical-align: -2px; }
 .settings-link { display: flex; align-items: center; gap: 12px; padding: 14px 20px; color: var(--ds-text); text-decoration: none; }
 .settings-link:hover { border-color: var(--ds-accent); }
 .settings-link > svg:last-child { margin-inline-start: auto; color: var(--ds-text-subtle); }

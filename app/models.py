@@ -1,4 +1,6 @@
 import calendar
+import hashlib
+import json
 import secrets
 from datetime import date, datetime, timedelta
 from werkzeug.security import generate_password_hash, check_password_hash
@@ -325,6 +327,82 @@ class User(UserMixin, db.Model):
         if not ha_token:
             return None
         return User.query.filter_by(ha_token=ha_token).first()
+
+
+class AgentKey(db.Model):
+    """A key for one AI agent, separate from the account's own API key.
+
+    Only a hash is stored, so the key is shown once, when it is created.
+    """
+    __tablename__ = 'agent_keys'
+
+    PREFIX = 'odoagent_'
+
+    id = db.Column(db.Integer, primary_key=True)
+    user_id = db.Column(db.Integer, db.ForeignKey('users.id'), nullable=False, index=True)
+    name = db.Column(db.String(60), nullable=False)
+    key_hash = db.Column(db.String(64), unique=True, nullable=False)
+    # The end of the key, to tell two of them apart.
+    hint = db.Column(db.String(8), nullable=False)
+    can_write = db.Column(db.Boolean, nullable=False, default=False)
+    created_at = db.Column(db.DateTime, default=utcnow)
+    last_used_at = db.Column(db.DateTime)
+
+    user = db.relationship('User', backref=db.backref(
+        'agent_keys', lazy='dynamic', cascade='all, delete-orphan'))
+
+    @staticmethod
+    def _hash(key):
+        # The key is 160 random bits, so a fast hash is enough.
+        return hashlib.sha256(key.encode()).hexdigest()
+
+    @classmethod
+    def create(cls, user, name, can_write):
+        """``(record, key)``. The caller adds the record and shows the key."""
+        key = cls.PREFIX + secrets.token_hex(20)
+        return cls(user_id=user.id, name=name, can_write=can_write,
+                   key_hash=cls._hash(key), hint=key[-4:]), key
+
+    @classmethod
+    def find(cls, key):
+        if not key or not key.startswith(cls.PREFIX):
+            return None
+        return cls.query.filter_by(key_hash=cls._hash(key)).first()
+
+    def mark_used(self):
+        """Remember the time of use, at most once a minute."""
+        now = utcnow()
+        if self.last_used_at is None or now - self.last_used_at > timedelta(minutes=1):
+            self.last_used_at = now
+            db.session.commit()
+
+
+class AgentChange(db.Model):
+    """One record that an AI agent added, edited or deleted.
+
+    It names the key, vehicle and record without linking to them, because it
+    has to outlive all three.
+    """
+    __tablename__ = 'agent_changes'
+
+    id = db.Column(db.Integer, primary_key=True)
+    user_id = db.Column(db.Integer, db.ForeignKey('users.id'), nullable=False, index=True)
+    key_name = db.Column(db.String(60), nullable=False)
+    action = db.Column(db.String(10), nullable=False)  # create, update, delete
+    record_type = db.Column(db.String(50), nullable=False)  # table name
+    record_id = db.Column(db.Integer)
+    vehicle_id = db.Column(db.Integer)
+    label = db.Column(db.String(200))
+    changes = db.Column(db.Text, nullable=False)  # JSON: {field: [before, after]}
+    created_at = db.Column(db.DateTime, default=utcnow)
+
+    user = db.relationship('User', backref=db.backref(
+        'agent_changes', lazy='dynamic', cascade='all, delete-orphan'))
+
+    @property
+    def fields(self):
+        """``[(field, before, after), ...]``"""
+        return [(name, before, after) for name, (before, after) in json.loads(self.changes).items()]
 
 
 class Vehicle(db.Model):

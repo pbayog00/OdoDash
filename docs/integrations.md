@@ -61,6 +61,46 @@ DI → Diesel, using the attended ("Asistido") price. The self-service
 GNC, which are sold per m³. Prices are recorded in
 pesos per litre as published; set your currency to CLP.
 
+## AI agents (MCP)
+
+OdoDash has a built-in [MCP](https://modelcontextprotocol.io) server, so an AI
+assistant can answer questions from your logbook ("what did I spend on the van
+this year, and what is due next?") and, if you let it, add and correct records.
+
+1. Go to **Settings → API → AI agents** and create a key for the agent. **Read
+   only** is the default; **Read and write** also lets it add, edit, complete
+   and delete records. The key is shown once.
+2. In the assistant, add a remote (Streamable HTTP) MCP server with the address
+   on that page, `https://your-ododash/mcp`, and the header
+   `Authorization: Bearer <key>`. For Claude Code:
+
+   ```bash
+   claude mcp add --transport http ododash https://your-ododash/mcp \
+     --header "Authorization: Bearer odoagent_..."
+   ```
+
+The assistant has to be able to reach that address, and has to let you set a
+header: OdoDash does not offer OAuth sign-in, which some hosted assistants
+require. Use HTTPS outside your own network, because the key travels with every
+request.
+
+What an agent can do:
+
+- **Read:** vehicles, a summary of each (odometer, consumption, costs, what is
+  due), the combined history, and every fill-up, charging session, expense,
+  trip, maintenance schedule, reminder, part and note.
+- **Write:** add any of those records, edit or delete one, and complete
+  maintenance or a reminder. It cannot add, change or delete a vehicle through
+  MCP, and no agent key can delete a vehicle through the REST API.
+
+A key acts as your account: it sees the vehicles you see, and your
+[role](administration.md#user-roles) limits what it can change. Everything an
+agent adds, edits or deletes is listed under **What agents changed** with the
+values before and after, so a mistake can be put right by hand. Revoking a key
+leaves that list in place.
+
+The server speaks MCP 2026-07-28 and the handshake versions from 2025-03-26 on.
+
 ## Home Assistant
 
 The [ododash-homeassistant](https://github.com/moshiur-hridoy/ododash-homeassistant)

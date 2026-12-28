@@ -1,0 +1,118 @@
+{% extends "base.html" %}
+{% from 'components/ui.html' import page_header, back_link, button, badge, empty_state, pager %}
+{% from 'components/forms.html' import req %}
+{% from 'components/icons.html' import icon %}
+{% from 'auth/settings/_ui.html' import card %}
+{% block title %}{{ _('AI agents') }}{% endblock %}
+
+{% macro show(value) %}{% if value is none or value == '' %}&mdash;{% elif value is sameas true %}{{ _('Yes') }}{% elif value is sameas false %}{{ _('No') }}{% else %}{{ value }}{% endif %}{% endmacro %}
+
+{% block content %}
+<div class="ds form-page">
+{{ back_link(_('Back to settings'), url_for('auth.settings') ~ '#api') }}
+{{ page_header(_('AI agents'), subtitle=_('Let an AI assistant read your logbook, and add to it if you allow it, over MCP')) }}
+
+{% if new_key %}
+<section class="ds-card form-section" aria-labelledby="new-key-title">
+    <div class="import-note import-note--success">
+        {{ icon('check', 18) }}
+        <div>
+            <p id="new-key-title"><strong>{{ _('Key created') }}</strong></p>
+            <p>{{ _('Copy it now. It is not shown again.') }}</p>
+        </div>
+    </div>
+    <div class="form-template__row">
+        <code id="agent-key" class="settings-code">{{ new_key }}</code>
+        {{ button(_('Copy'), variant='secondary', icon_name='copy', attrs={'data-copy': 'agent-key'}) }}
+    </div>
+</section>
+{% endif %}
+
+{% call card(_('Connect'), _('In your assistant, add a remote MCP server with this address. Send the key in the Authorization header, as a Bearer token.')) %}
+    <div class="form-template__row">
+        <code id="mcp-url" class="settings-code">{{ mcp_url }}</code>
+        {{ button(_('Copy'), variant='secondary', icon_name='copy', attrs={'data-copy': 'mcp-url'}) }}
+    </div>
+    <details class="agent-example">
+        <summary>{{ _('Example for Claude Code') }}</summary>
+        <pre class="settings-code settings-code--block">claude mcp add --transport http ododash {{ mcp_url }} \
+  --header "Authorization: Bearer {{ new_key or 'odoagent_...' }}"</pre>
+    </details>
+{% endcall %}
+
+{% call card(_('Keys'), _('Give each agent its own key, so you can tell them apart below and revoke one without the others')) %}
+    {% for key in keys %}
+    <div class="settings-row">
+        <div class="settings-row__text">
+            <h3 class="settings-row__title">{{ key.name }} {{ badge(_('Read and write'), 'accent') if key.can_write else badge(_('Read only')) }}</h3>
+            <p class="settings-row__hint">
+                <span class="ds-mono" dir="ltr">…{{ key.hint }}</span> ·
+                {% if key.last_used_at %}{{ _('Last used') }}: {{ key.last_used_at|format_date('long_datetime') }}{% else %}{{ _('Never used') }}{% endif %}
+            </p>
+        </div>
+        <form method="POST" action="{{ url_for('agents.revoke', key_id=key.id) }}" class="settings-row__control"
+              onsubmit='return confirm({{ _("Revoke this key? The agent that uses it loses access.")|tojson }});'>
+            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+            {{ button(_('Revoke Key'), type='submit', variant='danger', size='sm') }}
+        </form>
+    </div>
+    {% endfor %}
+    <form method="POST" action="{{ url_for('agents.create') }}" class="settings-row agent-new">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        <div class="ds-field agent-new__name">
+            <label class="ds-field__label" for="agent-name">{{ _('Name') }}{{ req() }}</label>
+            <input type="text" name="name" id="agent-name" class="ds-control" maxlength="60" required
+                   autocomplete="off" placeholder="{{ _('e.g., Claude') }}">
+        </div>
+        <div class="ds-field agent-new__access">
+            <label class="ds-field__label" for="agent-access">{{ _('Access') }}</label>
+            <select name="access" id="agent-access" class="ds-control">
+                <option value="read">{{ _('Read only') }}</option>
+                <option value="write">{{ _('Read and write') }}</option>
+            </select>
+        </div>
+        {{ button(_('Create key'), type='submit', icon_name='plus') }}
+    </form>
+{% endcall %}
+
+{% call card(_('What agents changed'), flush=true) %}
+    {% if pagination.items %}
+    <ul class="agent-log">
+        {% for change in pagination.items %}
+        {%- set action = {'create': _('Added'), 'update': _('Edited'), 'delete': _('Deleted')}[change.action] -%}
+        <li>
+            <details>
+                <summary>
+                    {{ badge(action, {'create': 'success', 'update': 'neutral', 'delete': 'danger'}[change.action]) }}
+                    <span class="agent-log__text">
+                        <span class="agent-log__title">{{ change.label or '#' ~ change.record_id }}</span>
+                        <span class="agent-log__meta">{{ record_labels.get(change.record_type, change.record_type) }}
+                            {%- if vehicle_names.get(change.vehicle_id) %} · {{ vehicle_names[change.vehicle_id] }}{% endif %} · {{ change.key_name }} · {{ change.created_at|format_date('long_datetime') }}</span>
+                    </span>
+                    {{ icon('chevron-down', 16) }}
+                </summary>
+                <dl class="agent-log__fields" dir="ltr">
+                    {% for field, before, after in change.fields %}
+                    <div>
+                        <dt>{{ field }}</dt>
+                        <dd>{% if change.action == 'update' %}<del>{{ show(before) }}</del> {{ icon('arrow-right', 14) }} {{ show(after) }}{% else %}{{ show(before if change.action == 'delete' else after) }}{% endif %}</dd>
+                    </div>
+                    {% endfor %}
+                </dl>
+            </details>
+        </li>
+        {% endfor %}
+    </ul>
+    {{ pager(pagination,
+             url_for('agents.index', page=pagination.prev_num) if pagination.has_prev else None,
+             url_for('agents.index', page=pagination.next_num) if pagination.has_next else None) }}
+    {% else %}
+    {{ empty_state(_('No changes yet'), _('Everything an agent adds, edits or deletes shows up here.'), 'clock') }}
+    {% endif %}
+{% endcall %}
+</div>
+{% endblock %}
+
+{% block extra_scripts %}
+{% include 'components/_copy.html' %}
+{% endblock %}

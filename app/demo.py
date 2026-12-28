@@ -45,6 +45,8 @@ BLOCKED_ENDPOINTS = {
     'api.revoke_api_key',
     'api.generate_ha_token',
     'api.revoke_ha_token',
+    'agents.create',
+    'agents.revoke',
     'api.backup_restore_execute',
     'backups.schedule',
     'backups.delete',
