@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-28 00:46+0000\n"
+"POT-Creation-Date: 2026-12-28 00:50+0000\n"
 "PO-Revision-Date: 2026-08-12 17:06+0200\n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -602,11 +602,11 @@ msgstr "A jelszónak tartalmaznia kell legalább egy számjegyet"
 
 #: app/routes/agents.py:39
 msgid "Give the key a name"
-msgstr "Adjon nevet a kulcsnak"
+msgstr "Adj nevet a kulcsnak"
 
 #: app/routes/agents.py:42
 msgid "Revoke a key you no longer use first"
-msgstr "Előbb vonjon vissza egy már nem használt kulcsot"
+msgstr "Előbb vonj vissza egy már nem használt kulcsot"
 
 #: app/routes/agents.py:59
 msgid "Key revoked"
@@ -2449,8 +2449,8 @@ msgid ""
 "Let an AI assistant read your logbook, and add to it if you allow it, over "
 "MCP"
 msgstr ""
-"Engedje, hogy egy MI-asszisztens MCP-n keresztül olvassa a naplóját, és ha "
-"engedélyezi, bővítse is"
+"Engedd, hogy egy MI-asszisztens MCP-n keresztül olvassa a naplódat, és ha "
+"engedélyezed, bővítse is"
 
 #: app/templates/agents/index.html:20
 msgid "Key created"
@@ -2458,7 +2458,7 @@ msgstr "Kulcs létrehozva"
 
 #: app/templates/agents/index.html:21
 msgid "Copy it now. It is not shown again."
-msgstr "Másolja ki most. Többé nem jelenik meg."
+msgstr "Másold ki most. Többé nem jelenik meg."
 
 #: app/templates/agents/index.html:26 app/templates/agents/index.html:34
 #: app/templates/auth/settings/_api.html:21
@@ -2480,8 +2480,8 @@ msgid ""
 "In your assistant, add a remote MCP server with this address. Send the key "
 "in the Authorization header, as a Bearer token."
 msgstr ""
-"Az asszisztensben adjon hozzá egy távoli MCP-kiszolgálót ezzel a címmel. A "
-"kulcsot az Authorization fejlécben, Bearer tokenként küldje."
+"Az asszisztensedben adj hozzá egy távoli MCP-kiszolgálót ezzel a címmel. A "
+"kulcsot az Authorization fejlécben, Bearer tokenként küldd."
 
 #: app/templates/agents/index.html:37
 msgid "Example for Claude Code"
@@ -2496,8 +2496,8 @@ msgid ""
 "Give each agent its own key, so you can tell them apart below and revoke one"
 " without the others"
 msgstr ""
-"Adjon minden ügynöknek saját kulcsot, hogy lent megkülönböztethesse őket, és"
-" egyet a többi nélkül is visszavonhasson"
+"Adj minden ügynöknek saját kulcsot, hogy lent megkülönböztethesd őket, és "
+"egyet a többi nélkül is visszavonhass"
 
 #: app/templates/agents/index.html:47 app/templates/agents/index.html:71
 msgid "Read and write"
@@ -2518,7 +2518,7 @@ msgstr "Még nem használt"
 #: app/templates/agents/index.html:54
 msgid "Revoke this key? The agent that uses it loses access."
 msgstr ""
-"Visszavonja ezt a kulcsot? Az azt használó ügynök elveszíti a hozzáférést."
+"Visszavonod ezt a kulcsot? Az azt használó ügynök elveszíti a hozzáférést."
 
 #: app/templates/agents/index.html:56 app/templates/auth/settings/_api.html:27
 msgid "Revoke Key"

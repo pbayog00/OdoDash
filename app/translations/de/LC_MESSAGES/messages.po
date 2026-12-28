@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: May 1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-28 00:46+0000\n"
+"POT-Creation-Date: 2026-12-28 00:50+0000\n"
 "PO-Revision-Date: 2026-04-28 12:00+0000\n"
 "Last-Translator: FleischpiratLanguage: de\n"
 "Language-Team: German\n"
@@ -604,11 +604,11 @@ msgstr "Das Passwort muss mindestens eine Ziffer enthalten"
 
 #: app/routes/agents.py:39
 msgid "Give the key a name"
-msgstr "Gib dem Schlüssel einen Namen"
+msgstr "Geben Sie dem Schlüssel einen Namen"
 
 #: app/routes/agents.py:42
 msgid "Revoke a key you no longer use first"
-msgstr "Widerrufe zuerst einen Schlüssel, den du nicht mehr brauchst"
+msgstr "Widerrufen Sie zuerst einen Schlüssel, den Sie nicht mehr brauchen"
 
 #: app/routes/agents.py:59
 msgid "Key revoked"
@@ -2474,8 +2474,8 @@ msgid ""
 "Let an AI assistant read your logbook, and add to it if you allow it, over "
 "MCP"
 msgstr ""
-"Lass einen KI-Assistenten dein Fahrtenbuch über MCP lesen und, wenn du es "
-"erlaubst, ergänzen"
+"Lassen Sie einen KI-Assistenten Ihr Fahrtenbuch über MCP lesen und, wenn Sie"
+" es erlauben, ergänzen"
 
 #: app/templates/agents/index.html:20
 msgid "Key created"
@@ -2483,7 +2483,7 @@ msgstr "Schlüssel erstellt"
 
 #: app/templates/agents/index.html:21
 msgid "Copy it now. It is not shown again."
-msgstr "Kopiere ihn jetzt. Er wird nicht noch einmal angezeigt."
+msgstr "Kopieren Sie ihn jetzt. Er wird nicht noch einmal angezeigt."
 
 #: app/templates/agents/index.html:26 app/templates/agents/index.html:34
 #: app/templates/auth/settings/_api.html:21
@@ -2505,8 +2505,9 @@ msgid ""
 "In your assistant, add a remote MCP server with this address. Send the key "
 "in the Authorization header, as a Bearer token."
 msgstr ""
-"Füge in deinem Assistenten einen entfernten MCP-Server mit dieser Adresse "
-"hinzu. Sende den Schlüssel im Authorization-Header als Bearer-Token."
+"Fügen Sie in Ihrem Assistenten einen entfernten MCP-Server mit dieser "
+"Adresse hinzu. Senden Sie den Schlüssel im Authorization-Header als Bearer-"
+"Token."
 
 #: app/templates/agents/index.html:37
 msgid "Example for Claude Code"
@@ -2521,8 +2522,8 @@ msgid ""
 "Give each agent its own key, so you can tell them apart below and revoke one"
 " without the others"
 msgstr ""
-"Gib jedem Agenten einen eigenen Schlüssel, damit du sie unten unterscheiden "
-"und einzeln widerrufen kannst"
+"Geben Sie jedem Agenten einen eigenen Schlüssel, damit Sie sie unten "
+"unterscheiden und einzeln widerrufen können"
 
 #: app/templates/agents/index.html:47 app/templates/agents/index.html:71
 msgid "Read and write"
@@ -6470,7 +6471,7 @@ msgstr "12 Monate"
 
 #: app/templates/timeline/index.html:34
 msgid "Tap a point to see its details."
-msgstr "Tippe auf einen Punkt, um die Details zu sehen."
+msgstr "Tippen Sie auf einen Punkt, um die Details zu sehen."
 
 #: app/templates/timeline/index.html:41
 msgid "Monthly Costs"

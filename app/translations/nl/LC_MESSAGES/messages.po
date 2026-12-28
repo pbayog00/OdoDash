@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-28 00:46+0000\n"
+"POT-Creation-Date: 2026-12-28 00:50+0000\n"
 "PO-Revision-Date: 2026-02-17 20:56+0000\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: nl <LL@li.org>\n"
@@ -607,7 +607,7 @@ msgstr "Geef de sleutel een naam"
 
 #: app/routes/agents.py:42
 msgid "Revoke a key you no longer use first"
-msgstr "Trek eerst een sleutel in die je niet meer gebruikt"
+msgstr "Trek eerst een sleutel in die u niet meer gebruikt"
 
 #: app/routes/agents.py:59
 msgid "Key revoked"
@@ -2455,8 +2455,8 @@ msgid ""
 "Let an AI assistant read your logbook, and add to it if you allow it, over "
 "MCP"
 msgstr ""
-"Laat een AI-assistent je logboek lezen en, als je dat toestaat, aanvullen "
-"via MCP"
+"Laat een AI-assistent uw logboek lezen en, als u dat toestaat, aanvullen via"
+" MCP"
 
 #: app/templates/agents/index.html:20
 msgid "Key created"
@@ -2486,7 +2486,7 @@ msgid ""
 "In your assistant, add a remote MCP server with this address. Send the key "
 "in the Authorization header, as a Bearer token."
 msgstr ""
-"Voeg in je assistent een externe MCP-server met dit adres toe. Stuur de "
+"Voeg in uw assistent een externe MCP-server met dit adres toe. Stuur de "
 "sleutel mee in de Authorization-header, als Bearer-token."
 
 #: app/templates/agents/index.html:37
@@ -2502,8 +2502,8 @@ msgid ""
 "Give each agent its own key, so you can tell them apart below and revoke one"
 " without the others"
 msgstr ""
-"Geef elke agent een eigen sleutel, zodat je ze hieronder uit elkaar houdt en"
-" er één kunt intrekken zonder de andere"
+"Geef elke agent een eigen sleutel, zodat u ze hieronder uit elkaar houdt en "
+"er één kunt intrekken zonder de andere"
 
 #: app/templates/agents/index.html:47 app/templates/agents/index.html:71
 msgid "Read and write"

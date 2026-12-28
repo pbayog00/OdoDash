@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-28 00:46+0000\n"
+"POT-Creation-Date: 2026-12-28 00:50+0000\n"
 "PO-Revision-Date: 2026-02-17 20:56+0000\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: es <LL@li.org>\n"
@@ -603,11 +603,11 @@ msgstr "La contraseña debe contener al menos un número"
 
 #: app/routes/agents.py:39
 msgid "Give the key a name"
-msgstr "Ponle un nombre a la clave"
+msgstr "Póngale un nombre a la clave"
 
 #: app/routes/agents.py:42
 msgid "Revoke a key you no longer use first"
-msgstr "Revoca antes una clave que ya no uses"
+msgstr "Revoque antes una clave que ya no use"
 
 #: app/routes/agents.py:59
 msgid "Key revoked"
@@ -2457,7 +2457,7 @@ msgid ""
 "Let an AI assistant read your logbook, and add to it if you allow it, over "
 "MCP"
 msgstr ""
-"Deja que un asistente de IA lea tu registro y, si se lo permites, añada "
+"Permita que un asistente de IA lea su registro y, si le da permiso, añada "
 "datos, por MCP"
 
 #: app/templates/agents/index.html:20
@@ -2466,7 +2466,7 @@ msgstr "Clave creada"
 
 #: app/templates/agents/index.html:21
 msgid "Copy it now. It is not shown again."
-msgstr "Cópiala ahora. No se volverá a mostrar."
+msgstr "Cópiela ahora. No se volverá a mostrar."
 
 #: app/templates/agents/index.html:26 app/templates/agents/index.html:34
 #: app/templates/auth/settings/_api.html:21
@@ -2488,7 +2488,7 @@ msgid ""
 "In your assistant, add a remote MCP server with this address. Send the key "
 "in the Authorization header, as a Bearer token."
 msgstr ""
-"En tu asistente, añade un servidor MCP remoto con esta dirección. Envía la "
+"En su asistente, añada un servidor MCP remoto con esta dirección. Envíe la "
 "clave en la cabecera Authorization, como token Bearer."
 
 #: app/templates/agents/index.html:37
@@ -2504,7 +2504,7 @@ msgid ""
 "Give each agent its own key, so you can tell them apart below and revoke one"
 " without the others"
 msgstr ""
-"Da a cada agente su propia clave: así los distingues abajo y puedes revocar "
+"Dé a cada agente su propia clave: así los distingue abajo y puede revocar "
 "una sin afectar a las demás"
 
 #: app/templates/agents/index.html:47 app/templates/agents/index.html:71
@@ -6435,7 +6435,7 @@ msgstr "12 meses"
 
 #: app/templates/timeline/index.html:34
 msgid "Tap a point to see its details."
-msgstr "Toca un punto para ver sus detalles."
+msgstr "Toque un punto para ver sus detalles."
 
 #: app/templates/timeline/index.html:41
 msgid "Monthly Costs"

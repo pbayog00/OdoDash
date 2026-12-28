@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: May 1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-28 00:46+0000\n"
+"POT-Creation-Date: 2026-12-28 00:50+0000\n"
 "PO-Revision-Date: 2026-02-17 20:56+0000\n"
 "Last-Translator: \n"
 "Language-Team: pt <LL@li.org>\n"
@@ -607,7 +607,7 @@ msgstr "Dê um nome à chave"
 
 #: app/routes/agents.py:42
 msgid "Revoke a key you no longer use first"
-msgstr "Revogue primeiro uma chave que já não use"
+msgstr "Revogue primeiro uma chave que você não usa mais"
 
 #: app/routes/agents.py:59
 msgid "Key revoked"
@@ -2449,8 +2449,8 @@ msgid ""
 "Let an AI assistant read your logbook, and add to it if you allow it, over "
 "MCP"
 msgstr ""
-"Deixe um assistente de IA ler o seu registo e, se o permitir, acrescentar "
-"dados, por MCP"
+"Permita que um assistente de IA leia seus registros e, se você autorizar, "
+"adicione dados, por MCP"
 
 #: app/templates/agents/index.html:20
 msgid "Key created"
@@ -2458,7 +2458,7 @@ msgstr "Chave criada"
 
 #: app/templates/agents/index.html:21
 msgid "Copy it now. It is not shown again."
-msgstr "Copie-a agora. Não voltará a ser mostrada."
+msgstr "Copie agora. Ela não será exibida novamente."
 
 #: app/templates/agents/index.html:26 app/templates/agents/index.html:34
 #: app/templates/auth/settings/_api.html:21
@@ -2496,8 +2496,8 @@ msgid ""
 "Give each agent its own key, so you can tell them apart below and revoke one"
 " without the others"
 msgstr ""
-"Dê a cada agente a sua própria chave, para os distinguir abaixo e revogar "
-"uma sem afetar as outras"
+"Dê a cada agente sua própria chave, para diferenciá-los abaixo e revogar uma"
+" sem afetar as outras"
 
 #: app/templates/agents/index.html:47 app/templates/agents/index.html:71
 msgid "Read and write"
@@ -2505,11 +2505,11 @@ msgstr "Leitura e escrita"
 
 #: app/templates/agents/index.html:47 app/templates/agents/index.html:70
 msgid "Read only"
-msgstr "Só leitura"
+msgstr "Somente leitura"
 
 #: app/templates/agents/index.html:50
 msgid "Last used"
-msgstr "Última utilização"
+msgstr "Último uso"
 
 #: app/templates/agents/index.html:50
 msgid "Never used"
@@ -2532,7 +2532,7 @@ msgstr "Nome"
 
 #: app/templates/agents/index.html:65
 msgid "e.g., Claude"
-msgstr "p. ex., Claude"
+msgstr "ex.: Claude"
 
 #: app/templates/agents/index.html:68
 msgid "Access"
@@ -2557,15 +2557,15 @@ msgstr "Editado"
 
 #: app/templates/agents/index.html:82
 msgid "Deleted"
-msgstr "Eliminado"
+msgstr "Excluído"
 
 #: app/templates/agents/index.html:110
 msgid "No changes yet"
-msgstr "Ainda sem alterações"
+msgstr "Nenhuma alteração ainda"
 
 #: app/templates/agents/index.html:110
 msgid "Everything an agent adds, edits or deletes shows up here."
-msgstr "Tudo o que um agente adiciona, edita ou elimina aparece aqui."
+msgstr "Tudo o que um agente adiciona, edita ou exclui aparece aqui."
 
 #: app/templates/allowance/form.html:4 app/templates/allowance/form.html:13
 msgid "Edit Allowance"
