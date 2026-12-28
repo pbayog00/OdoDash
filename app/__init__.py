@@ -561,6 +561,7 @@ def create_app(config_class=Config):
         fmt = formats.get(style, formats['default'])
         return value.strftime(fmt)
 
+    from app.routes import api_records  # noqa: F401 - adds its routes to api.bp
     from app.routes import main, auth, vehicles, fuel, expenses, api, reminders, maintenance, documents, stations, recurring, homeassistant, calendar, trips, charging, notes, allowance, search, tires, design, backups
     app.register_blueprint(main.bp)
     app.register_blueprint(auth.bp)

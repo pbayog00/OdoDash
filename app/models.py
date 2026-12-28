@@ -1645,7 +1645,11 @@ class Reminder(db.Model):
             'due_date': self.due_date.isoformat() if self.due_date and self.has_date() else None,
             'due_odometer': self.due_odometer,
             'recurrence': self.recurrence,
+            'recurrence_interval': self.recurrence_interval,
+            'notify_days_before': self.notify_days_before,
+            'maintenance_schedule_id': self.maintenance_schedule_id,
             'is_completed': self.is_completed,
+            'completed_at': self.completed_at.isoformat() if self.completed_at else None,
             'is_overdue': self.is_overdue(),
             'days_until_due': self.days_until_due(),
             'created_at': self.created_at.isoformat() if self.created_at else None
@@ -2166,6 +2170,33 @@ class MaintenanceSchedule(db.Model):
                 return True
 
         return False
+
+    def to_dict(self):
+        """Serialize schedule to dictionary for API"""
+        odometer = self.vehicle.get_last_odometer()
+        return {
+            'id': self.id,
+            'vehicle_id': self.vehicle_id,
+            'name': self.name,
+            'maintenance_type': self.maintenance_type,
+            'description': self.description,
+            'interval_km': self.interval_km,
+            'interval_miles': self.interval_miles,
+            'interval_hours': self.interval_hours,
+            'interval_months': self.interval_months,
+            'last_performed_date': self.last_performed_date.isoformat() if self.last_performed_date else None,
+            'last_performed_odometer': self.last_performed_odometer,
+            'next_due_date': self.next_due_date.isoformat() if self.next_due_date else None,
+            'next_due_odometer': self.next_due_odometer,
+            'is_due': self.is_due(odometer),
+            'is_due_soon': self.is_due_soon(odometer),
+            'estimated_cost': self.estimated_cost,
+            'auto_remind': self.auto_remind,
+            'remind_days_before': self.remind_days_before,
+            'remind_miles_before': self.remind_miles_before,
+            'is_active': self.is_active,
+            'created_at': self.created_at.isoformat() if self.created_at else None,
+        }
 
 
 class MaintenanceEvent(db.Model):
