@@ -1609,6 +1609,16 @@ html:has(.bulk-dialog[open]) { overflow: hidden; }
   .price-chart { height: 220px; }
 }
 
+/* ---- Combined history chart ------------------------------------------- */
+.history-head { flex-wrap: wrap; gap: 10px; }
+.history-chart { height: 340px; }
+.history-chart canvas:focus-visible { outline: none; box-shadow: var(--ds-focus-ring); border-radius: 9px; }
+.history-detail { margin-top: 12px; padding: 12px 14px; border-radius: 9px; background: var(--ds-surface-sunken); color: var(--ds-text-muted); font-size: var(--ds-text-sm); }
+.history-detail__item { display: flex; flex-direction: column; gap: 2px; overflow-wrap: anywhere; }
+.history-detail__item + .history-detail__item { margin-top: 10px; }
+.history-detail__item strong { color: var(--ds-text); }
+@media (max-width: 640px) { .history-chart { height: 300px; } }
+
 /* ---- Import and restore ---------------------------------------------- */
 .import-page { max-width: 720px; margin: 0 auto; display: flex; flex-direction: column; gap: 20px; }
 .import-page--wide { max-width: 960px; }

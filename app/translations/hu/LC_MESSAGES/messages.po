@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-16 12:51+0600\n"
+"POT-Creation-Date: 2026-12-28 00:32+0000\n"
 "PO-Revision-Date: 2026-08-12 17:06+0200\n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"Generated-By: Babel 2.18.0\n"
+"Generated-By: Babel 2.19.0\n"
 
 #: app/models.py:60
 msgid "Editor"
@@ -45,17 +45,17 @@ msgstr "Rögzíthet tankolásokat és töltéseket. Minden más csak olvasható.
 msgid "Read-only. Can see the data but cannot change anything."
 msgstr "Csak olvasható. Látja az adatokat, de nem módosíthat semmit."
 
-#: app/models.py:235 app/templates/auth/_user_list.html:15
+#: app/models.py:236 app/templates/auth/_user_list.html:15
 #: app/templates/auth/create_user.html:47 app/templates/auth/edit_user.html:31
 msgid "Administrator"
 msgstr "Adminisztrátor"
 
-#: app/models.py:466 app/templates/bulk/_review.html:107
+#: app/models.py:467 app/templates/bulk/_review.html:107
 #: app/templates/maintenance/form.html:113
 msgid "Engine hours"
 msgstr "Motoróra"
 
-#: app/models.py:467 app/templates/charging/_log.html:41
+#: app/models.py:468 app/templates/charging/_log.html:41
 #: app/templates/charging/form.html:101 app/templates/dashboard.html:184
 #: app/templates/dashboard.html:214 app/templates/expenses/form.html:71
 #: app/templates/fuel/_quick_form.html:33 app/templates/fuel/form.html:81
@@ -69,11 +69,11 @@ msgstr "Motoróra"
 msgid "Odometer"
 msgstr "Kilométeróra"
 
-#: app/models.py:472 app/models.py:1754 app/templates/trips/form.html:153
+#: app/models.py:473 app/models.py:1755 app/templates/trips/form.html:153
 msgid "Hours"
 msgstr "Óra"
 
-#: app/models.py:473 app/templates/allowance/form.html:36
+#: app/models.py:474 app/templates/allowance/form.html:36
 #: app/templates/allowance/index.html:52
 #: app/templates/auth/settings/_units.html:33 app/templates/trips/form.html:86
 #: app/templates/trips/form.html:153 app/templates/trips/index.html:82
@@ -81,497 +81,498 @@ msgstr "Óra"
 msgid "Distance"
 msgstr "Távolság"
 
-#: app/models.py:1700
+#: app/models.py:1701
 msgid "Front Tire Size"
 msgstr "Első gumiabroncs méret"
 
-#: app/models.py:1701
+#: app/models.py:1702
 msgid "Rear Tire Size"
 msgstr "Hátsó gumiabroncs méret"
 
-#: app/models.py:1702
+#: app/models.py:1703
 msgid "Wheel Size"
 msgstr "Kerékméret"
 
-#: app/models.py:1703
+#: app/models.py:1704
 msgid "Engine Oil Type"
 msgstr "Motorolaj típus"
 
-#: app/models.py:1704
+#: app/models.py:1705
 msgid "Oil Capacity"
 msgstr "Olaj mennyiség"
 
-#: app/models.py:1705
+#: app/models.py:1706
 msgid "Coolant Type"
 msgstr "Hűtőfolyadék típus"
 
-#: app/models.py:1706
+#: app/models.py:1707
 msgid "Front Wiper Size"
 msgstr "Első ablaktörlő méret"
 
-#: app/models.py:1707
+#: app/models.py:1708
 msgid "Rear Wiper Size"
 msgstr "Hátsó ablaktörlő méret"
 
-#: app/models.py:1708
+#: app/models.py:1709
 msgid "Battery Type"
 msgstr "Akkumulátor típus"
 
-#: app/models.py:1709
+#: app/models.py:1710
 msgid "Spark Plug Type"
 msgstr "Gyújtógyertya típus"
 
-#: app/models.py:1710
+#: app/models.py:1711
 msgid "Air Filter Part #"
 msgstr "Levegőszűrő #"
 
-#: app/models.py:1711
+#: app/models.py:1712
 msgid "Cabin Filter Part #"
 msgstr "Pollenszűrő #"
 
-#: app/models.py:1712
+#: app/models.py:1713
 msgid "Front Brake Pads"
 msgstr "Első fékbetét"
 
-#: app/models.py:1713
+#: app/models.py:1714
 msgid "Rear Brake Pads"
 msgstr "Hátsó fékbetét"
 
-#: app/models.py:1714 app/models.py:2620
+#: app/models.py:1715 app/models.py:2625
 msgid "Transmission Fluid"
 msgstr "Váltóolaj"
 
-#: app/models.py:1715 app/models.py:1862 app/models.py:1931
+#: app/models.py:1716 app/models.py:1863 app/models.py:1932
 #: app/templates/auth/settings/_units.html:62
 msgid "Custom"
 msgstr "Egyéni"
 
-#: app/models.py:1720 app/routes/maintenance.py:100
+#: app/models.py:1721 app/routes/maintenance.py:100
 #: app/templates/auth/settings/_menu.html:6
-#: app/templates/auth/settings/_menu.html:10 app/templates/base.html:541
+#: app/templates/auth/settings/_menu.html:10 app/templates/base.html:546
 #: app/templates/partials/mobile_nav.html:28
+#: app/templates/timeline/index.html:23
 msgid "Maintenance"
 msgstr "Karbantartás"
 
-#: app/models.py:1721
+#: app/models.py:1722 app/templates/timeline/index.html:23
 msgid "Repairs"
 msgstr "Javítások"
 
-#: app/models.py:1722
+#: app/models.py:1723
 msgid "Inspection"
 msgstr "Ellenőrzés"
 
-#: app/models.py:1723
+#: app/models.py:1724
 msgid "Insurance"
 msgstr "Biztosítás"
 
-#: app/models.py:1724
+#: app/models.py:1725
 msgid "Loan Payment"
 msgstr "Hiteltörlesztés"
 
-#: app/models.py:1725 app/models.py:1853
+#: app/models.py:1726 app/models.py:1854
 msgid "Road Tax"
 msgstr "Adó"
 
-#: app/models.py:1726 app/templates/auth/settings/_users.html:8
+#: app/models.py:1727 app/templates/auth/settings/_users.html:8
 msgid "Registration"
 msgstr "Regisztráció"
 
-#: app/models.py:1727
+#: app/models.py:1728
 msgid "Parking"
 msgstr "Parkolás"
 
-#: app/models.py:1728
+#: app/models.py:1729
 msgid "Tolls"
 msgstr "Útdíjak"
 
-#: app/models.py:1729
+#: app/models.py:1730
 msgid "Cleaning"
 msgstr "Tisztítás"
 
-#: app/models.py:1730
+#: app/models.py:1731
 msgid "Accessories"
 msgstr "Kiegészítők"
 
-#: app/models.py:1731 app/models.py:1748 app/models.py:1783 app/models.py:1899
-#: app/models.py:1909 app/models.py:1971 app/models.py:1979 app/models.py:2626
+#: app/models.py:1732 app/models.py:1749 app/models.py:1784 app/models.py:1900
+#: app/models.py:1910 app/models.py:1972 app/models.py:1980 app/models.py:2631
 msgid "Other"
 msgstr "Egyéb"
 
-#: app/models.py:1736
+#: app/models.py:1737
 msgid "Car"
 msgstr "Személygépkocsi"
 
-#: app/models.py:1737
+#: app/models.py:1738
 msgid "Van"
 msgstr "Furgon"
 
-#: app/models.py:1738
+#: app/models.py:1739
 msgid "Motorbike"
 msgstr "Motorkerékpár"
 
-#: app/models.py:1739
+#: app/models.py:1740
 msgid "Scooter"
 msgstr "Roller"
 
-#: app/models.py:1740
+#: app/models.py:1741
 msgid "Truck"
 msgstr "Kamion"
 
-#: app/models.py:1741
+#: app/models.py:1742
 msgid "SUV"
 msgstr "SUV"
 
-#: app/models.py:1742
+#: app/models.py:1743
 msgid "Hatchback"
 msgstr "Ferdehátú"
 
-#: app/models.py:1743
+#: app/models.py:1744
 msgid "Station Wagon / Estate"
 msgstr "Kombi"
 
-#: app/models.py:1744
+#: app/models.py:1745
 msgid "Pickup / Ute"
 msgstr "Pickup"
 
-#: app/models.py:1745
+#: app/models.py:1746
 msgid "Tractor"
 msgstr "Traktor"
 
-#: app/models.py:1746
+#: app/models.py:1747
 msgid "ATV/UTV"
 msgstr "ATV/UTV"
 
-#: app/models.py:1747
+#: app/models.py:1748
 msgid "Boat"
 msgstr "Hajó"
 
-#: app/models.py:1753
+#: app/models.py:1754
 msgid "Mileage (km/mi)"
 msgstr "Futásteljesítmény (km/mi)"
 
-#: app/models.py:1759 app/templates/auth/settings/_units.html:35
+#: app/models.py:1760 app/templates/auth/settings/_units.html:35
 msgid "Kilometres (km)"
 msgstr "Kilométer (km)"
 
-#: app/models.py:1760 app/templates/auth/settings/_units.html:36
+#: app/models.py:1761 app/templates/auth/settings/_units.html:36
 msgid "Miles (mi)"
 msgstr "Mérföld (mi)"
 
-#: app/models.py:1765
+#: app/models.py:1766
 msgid "Petrol/Gasoline"
 msgstr "Benzin"
 
-#: app/models.py:1770
+#: app/models.py:1771
 msgid "Mid-grade petrol"
 msgstr "Középkategóriás benzin"
 
-#: app/models.py:1771
+#: app/models.py:1772
 msgid "Premium petrol (Octane)"
 msgstr "Prémium benzin (oktán)"
 
-#: app/models.py:1772
+#: app/models.py:1773
 msgid "Diesel"
 msgstr "Gázolaj"
 
-#: app/models.py:1773
+#: app/models.py:1774
 msgid "Electric"
 msgstr "Elektromos"
 
-#: app/models.py:1774
+#: app/models.py:1775
 msgid "Hybrid"
 msgstr "Hibrid"
 
-#: app/models.py:1775
+#: app/models.py:1776
 msgid "Plug-in Hybrid"
 msgstr "Plug-in hibrid"
 
-#: app/models.py:1776
+#: app/models.py:1777
 msgid "LPG"
 msgstr "LPG"
 
-#: app/models.py:1777
+#: app/models.py:1778
 msgid "CNG"
 msgstr "CNG"
 
-#: app/models.py:1778
+#: app/models.py:1779
 msgid "Hydrogen"
 msgstr "Hidrogén"
 
-#: app/models.py:1779
+#: app/models.py:1780
 msgid "E85/Flex Fuel"
 msgstr "Bioetanol"
 
-#: app/models.py:1782
+#: app/models.py:1783
 msgid "AdBlue/DEF"
 msgstr "AdBlue/DEF"
 
-#: app/models.py:1850
+#: app/models.py:1851
 msgid "MOT/Inspection"
 msgstr "MOT/Átvizsgálás"
 
-#: app/models.py:1851
+#: app/models.py:1852
 msgid "Service Due"
 msgstr "Következő szerviz"
 
-#: app/models.py:1852
+#: app/models.py:1853
 msgid "Insurance Renewal"
 msgstr "Biztosítás megújítás"
 
-#: app/models.py:1854
+#: app/models.py:1855
 msgid "Registration Renewal"
 msgstr "Regisztráció megújítás"
 
-#: app/models.py:1855 app/models.py:1963
+#: app/models.py:1856 app/models.py:1964
 msgid "Tax Token"
 msgstr "Adójegy"
 
-#: app/models.py:1856 app/models.py:1964
+#: app/models.py:1857 app/models.py:1965
 msgid "Fitness Certificate"
 msgstr "Alkalmassági igazolás"
 
-#: app/models.py:1857 app/models.py:1965
+#: app/models.py:1858 app/models.py:1966
 msgid "Route Permit"
 msgstr "Útvonalengedély"
 
-#: app/models.py:1858 app/models.py:1966
+#: app/models.py:1859 app/models.py:1967
 msgid "Driving Licence"
 msgstr "Vezetői engedély"
 
-#: app/models.py:1859
+#: app/models.py:1860
 msgid "Warranty Expiry"
 msgstr "Garancia lejárat"
 
-#: app/models.py:1860
+#: app/models.py:1861
 msgid "Tire Change"
 msgstr "Gumiabroncs csere"
 
-#: app/models.py:1861 app/models.py:1914
+#: app/models.py:1862 app/models.py:1915
 msgid "Oil Change"
 msgstr "Olajcsere"
 
-#: app/models.py:1885
+#: app/models.py:1886
 msgid "No Repeat"
 msgstr "Nincs ismétlés"
 
-#: app/models.py:1886
+#: app/models.py:1887
 msgid "Day(s)"
 msgstr "Nap"
 
-#: app/models.py:1887
+#: app/models.py:1888
 msgid "Week(s)"
 msgstr "Hét"
 
-#: app/models.py:1888
+#: app/models.py:1889
 msgid "Month(s)"
 msgstr "Hónap"
 
-#: app/models.py:1889
+#: app/models.py:1890
 msgid "Year(s)"
 msgstr "Év"
 
-#: app/models.py:1894
+#: app/models.py:1895
 msgid "Business"
 msgstr "Üzleti"
 
-#: app/models.py:1895
+#: app/models.py:1896
 msgid "Personal"
 msgstr "Magán"
 
-#: app/models.py:1896
+#: app/models.py:1897
 msgid "Commute"
 msgstr "Ingázás"
 
-#: app/models.py:1897
+#: app/models.py:1898
 msgid "Medical"
 msgstr "Egészségügyi"
 
-#: app/models.py:1898
+#: app/models.py:1899
 msgid "Charity"
 msgstr "Jótékonyság"
 
-#: app/models.py:1904
+#: app/models.py:1905
 msgid "Home Charging"
 msgstr "Otthoni töltés"
 
-#: app/models.py:1905
+#: app/models.py:1906
 msgid "Level 1"
 msgstr "1-es típus"
 
-#: app/models.py:1906
+#: app/models.py:1907
 msgid "Level 2"
 msgstr "2-es típus"
 
-#: app/models.py:1907
+#: app/models.py:1908
 msgid "DC Fast Charge"
 msgstr "DC gyorstöltő"
 
-#: app/models.py:1908
+#: app/models.py:1909
 msgid "Tesla Supercharger"
 msgstr "Tesla Supercharger"
 
-#: app/models.py:1915 app/models.py:2612
+#: app/models.py:1916 app/models.py:2617
 msgid "Oil Filter"
 msgstr "Olajszűrő"
 
-#: app/models.py:1916 app/models.py:2613
+#: app/models.py:1917 app/models.py:2618
 msgid "Air Filter"
 msgstr "Levegőszűrő"
 
-#: app/models.py:1917
+#: app/models.py:1918
 msgid "Cabin/Pollen Filter"
 msgstr "Pollenszűrő"
 
-#: app/models.py:1918 app/models.py:2614
+#: app/models.py:1919 app/models.py:2619
 msgid "Fuel Filter"
 msgstr "Üzemanyagszűrő"
 
-#: app/models.py:1919
+#: app/models.py:1920
 msgid "Spark Plugs"
 msgstr "Gyújtógyertya"
 
-#: app/models.py:1920
+#: app/models.py:1921
 msgid "Brake Pads"
 msgstr "Fékbetét"
 
-#: app/models.py:1921 app/models.py:2618
+#: app/models.py:1922 app/models.py:2623
 msgid "Brake Fluid"
 msgstr "Fékfolyadék"
 
-#: app/models.py:1922
+#: app/models.py:1923
 msgid "Coolant Flush"
 msgstr "Hűtőfolyadék típus"
 
-#: app/models.py:1923
+#: app/models.py:1924
 msgid "Transmission Service"
 msgstr "Váltó karbantartás"
 
-#: app/models.py:1924
+#: app/models.py:1925
 msgid "Timing Belt"
 msgstr "Vezérműszíj"
 
-#: app/models.py:1925
+#: app/models.py:1926
 msgid "Serpentine Belt"
 msgstr "Hosszbordás szíj"
 
-#: app/models.py:1926
+#: app/models.py:1927
 msgid "Tire Rotation"
 msgstr "Forgásirány"
 
-#: app/models.py:1927
+#: app/models.py:1928
 msgid "Wheel Alignment"
 msgstr "Futómű beállítás"
 
-#: app/models.py:1928
+#: app/models.py:1929
 msgid "Battery Check/Replace"
 msgstr "Akkumulátor ellenőrzés/csere"
 
-#: app/models.py:1929
+#: app/models.py:1930
 msgid "Wiper Blades"
 msgstr "Ablaktörlő lapátok"
 
-#: app/models.py:1930
+#: app/models.py:1931
 msgid "Full Service"
 msgstr "Nagy szerviz"
 
-#: app/models.py:1935 app/models.py:2611
+#: app/models.py:1936 app/models.py:2616
 msgid "Engine Oil"
 msgstr "Motorolaj"
 
-#: app/models.py:1936
+#: app/models.py:1937
 msgid "Servicing"
 msgstr "Szerviz"
 
-#: app/models.py:1937 app/services/account_deletion.py:27
+#: app/models.py:1938 app/services/account_deletion.py:27
 #: app/templates/vehicles/view.html:261
 msgid "Parts"
 msgstr "Alkatrészek"
 
-#: app/models.py:1960
+#: app/models.py:1961
 msgid "Insurance Policy"
 msgstr "Biztosítási kötvény"
 
-#: app/models.py:1961
+#: app/models.py:1962
 msgid "Registration/V5C"
 msgstr "Regisztráció/V5C"
 
-#: app/models.py:1962
+#: app/models.py:1963
 msgid "MOT Certificate"
 msgstr "MOT tanúsítvány"
 
-#: app/models.py:1967
+#: app/models.py:1968
 msgid "Service Record"
 msgstr "Szervizbejegyzés"
 
-#: app/models.py:1968
+#: app/models.py:1969
 msgid "Purchase Invoice"
 msgstr "Vásárlás számla"
 
-#: app/models.py:1969
+#: app/models.py:1970
 msgid "Warranty Document"
 msgstr "Jótállási dokumentum"
 
-#: app/models.py:1970
+#: app/models.py:1971
 msgid "Owner's Manual"
 msgstr "Használati kézikönyv"
 
-#: app/models.py:1976
+#: app/models.py:1977
 msgid "Summer"
 msgstr "Nyári"
 
-#: app/models.py:1977
+#: app/models.py:1978
 msgid "Winter"
 msgstr "Téli"
 
-#: app/models.py:1978
+#: app/models.py:1979
 msgid "All Season"
 msgstr "Négyévszakos"
 
-#: app/models.py:2615
+#: app/models.py:2620
 msgid "Cabin Filter"
 msgstr "Pollenszűrő"
 
-#: app/models.py:2616
+#: app/models.py:2621
 msgid "Spark Plug"
 msgstr "Gyújtógyertya"
 
-#: app/models.py:2617
+#: app/models.py:2622
 msgid "Brake Pad"
 msgstr "Fékbetét"
 
-#: app/models.py:2619
+#: app/models.py:2624
 msgid "Coolant"
 msgstr "Hűtőfolyadék"
 
-#: app/models.py:2621
+#: app/models.py:2626
 msgid "Battery"
 msgstr "Akkumulátor"
 
-#: app/models.py:2622
+#: app/models.py:2627
 msgid "Tire"
 msgstr "Gumiabroncs"
 
-#: app/models.py:2623
+#: app/models.py:2628
 msgid "Belt"
 msgstr "Szíj"
 
-#: app/models.py:2624
+#: app/models.py:2629
 msgid "Wiper Blade"
 msgstr "Ablaktörlő lapát"
 
-#: app/models.py:2625
+#: app/models.py:2630
 msgid "Light Bulb"
 msgstr "Izzó"
 
-#: app/models.py:2895 app/templates/tires/index.html:68
+#: app/models.py:2900 app/templates/tires/index.html:68
 msgid "All axles"
 msgstr "Minden tengely"
 
-#: app/models.py:2895 app/templates/tires/index.html:69
+#: app/models.py:2900 app/templates/tires/index.html:69
 msgid "Front axle"
 msgstr "Első tengely"
 
-#: app/models.py:2895 app/templates/tires/index.html:70
+#: app/models.py:2900 app/templates/tires/index.html:70
 msgid "Rear axle"
 msgstr "Hátsó tengely"
 
@@ -807,169 +808,169 @@ msgstr ""
 msgid "Restore failed: %(error)s"
 msgstr "A visszaállítás sikertelen: %(error)s"
 
-#: app/routes/auth.py:44
+#: app/routes/auth.py:45
 #, python-format
 msgid "Too many failed sign-in attempts. Try again in %(minutes)s minutes."
 msgstr ""
 "Túl sok sikertelen bejelentkezési kísérlet. Próbáld újra %(minutes)s perc "
 "múlva."
 
-#: app/routes/auth.py:63
+#: app/routes/auth.py:64
 msgid "Invalid username or password"
 msgstr "Hibás felhasználónév vagy jelszó"
 
-#: app/routes/auth.py:97
+#: app/routes/auth.py:103
 #, python-format
 msgid "Disconnected from %(provider)s."
 msgstr "A(z) %(provider)s leválasztva."
 
-#: app/routes/auth.py:106
+#: app/routes/auth.py:112
 msgid "Single sign-on is not available right now."
 msgstr "Az egyszeri bejelentkezés jelenleg nem érhető el."
 
-#: app/routes/auth.py:128
+#: app/routes/auth.py:138
 #, python-format
 msgid "Connected to %(provider)s."
 msgstr "Sikeresen összekapcsolva: %(provider)s."
 
-#: app/routes/auth.py:138
+#: app/routes/auth.py:148
 msgid "Single sign-on failed. Please try again."
 msgstr "Az egyszeri bejelentkezés sikertelen. Próbáld újra."
 
-#: app/routes/auth.py:190
+#: app/routes/auth.py:200
 msgid ""
 "Password reset by email is not available. Please contact an administrator."
 msgstr ""
 "Az e-mailes jelszó-visszaállítás nem érhető el. Kérlek, lépj kapcsolatba egy"
 " rendszergazdával!"
 
-#: app/routes/auth.py:219
+#: app/routes/auth.py:229
 msgid ""
 "If an account with that email exists, a password reset link has been sent."
 msgstr ""
 "Ha létezik fiók ezzel az e-mail-címmel, akkor elküldtük a beállításhoz "
 "szükséges hivatkozást."
 
-#: app/routes/auth.py:232
+#: app/routes/auth.py:242
 msgid "Invalid or expired reset link. Please request a new one."
 msgstr "Érvénytelen vagy lejárt visszaállítási link. Kérlek, kérj újat!"
 
-#: app/routes/auth.py:240 app/routes/auth.py:298 app/routes/auth.py:384
-#: app/routes/auth.py:839 app/routes/auth.py:886
+#: app/routes/auth.py:250 app/routes/auth.py:308 app/routes/auth.py:394
+#: app/routes/auth.py:849 app/routes/auth.py:896
 #: app/templates/partials/password_rules.html:33
 #: app/templates/partials/password_rules.html:48
 msgid "Passwords do not match"
 msgstr "A jelszó nem egyeznek"
 
-#: app/routes/auth.py:252
+#: app/routes/auth.py:262
 msgid "Your password has been reset. Please log in."
 msgstr "Jelszavad beállítva. Kérlek lépj be!"
 
-#: app/routes/auth.py:288
+#: app/routes/auth.py:298
 msgid "New account registration is currently disabled."
 msgstr "A regisztráció jelenleg nincs engedélyezve."
 
-#: app/routes/auth.py:308 app/routes/auth.py:821 app/routes/auth.py:897
+#: app/routes/auth.py:318 app/routes/auth.py:831 app/routes/auth.py:907
 msgid "Username already exists"
 msgstr "A felhasználónév már foglalt"
 
-#: app/routes/auth.py:312
+#: app/routes/auth.py:322
 msgid "Email already registered"
 msgstr "E-mail cím már foglalt"
 
-#: app/routes/auth.py:320
+#: app/routes/auth.py:330
 msgid "Registration successful! Please log in."
 msgstr "Sikeres regisztráció. Kérlek lépj be!"
 
-#: app/routes/auth.py:330
+#: app/routes/auth.py:340
 msgid "You have been logged out."
 msgstr "Sikeresen kijelentkeztél."
 
-#: app/routes/auth.py:375 app/routes/auth.py:830
+#: app/routes/auth.py:385 app/routes/auth.py:840
 msgid "Email already in use by another account"
 msgstr "Az e-mail címet már valaki más használja."
 
-#: app/routes/auth.py:394
+#: app/routes/auth.py:404
 msgid "Settings updated successfully"
 msgstr "Beállítások frissítve"
 
-#: app/routes/auth.py:519
+#: app/routes/auth.py:529
 #, python-format
 msgid "Invalid webhook URL: %(error)s"
 msgstr "Hibás webhook URL: %(error)s"
 
-#: app/routes/auth.py:539
+#: app/routes/auth.py:549
 msgid "Notification preferences updated"
 msgstr "Értesítési beállítások frissítve"
 
-#: app/routes/auth.py:555
+#: app/routes/auth.py:565
 msgid "Menu preferences updated"
 msgstr "Menü beállítások frissítve"
 
-#: app/routes/auth.py:580
+#: app/routes/auth.py:590
 msgid "Notification settings updated"
 msgstr "Értesítési beállítások frissítve"
 
-#: app/routes/auth.py:604
+#: app/routes/auth.py:614
 msgid "Branding settings updated successfully"
 msgstr "Testreszabási beállítások frissítve"
 
-#: app/routes/auth.py:618
+#: app/routes/auth.py:628
 msgid "Logo removed successfully"
 msgstr "Lógó eltávolítva"
 
-#: app/routes/auth.py:631
+#: app/routes/auth.py:641
 msgid "DVLA settings updated"
 msgstr "DVLA beállítások frissítve"
 
-#: app/routes/auth.py:646
+#: app/routes/auth.py:656
 msgid "UK fuel price settings updated"
 msgstr "Az egyesült királyságbeli üzemanyagár-beállítások frissítve"
 
-#: app/routes/auth.py:669
+#: app/routes/auth.py:679
 msgid "CNE fuel price settings updated"
 msgstr "A CNE árbeállítások frissítve"
 
-#: app/routes/auth.py:682
+#: app/routes/auth.py:692
 msgid "Tessie settings updated"
 msgstr "Tessie beállítások frissítve"
 
-#: app/routes/auth.py:697
+#: app/routes/auth.py:707
 msgid "Telegram bot disconnected"
 msgstr "Telegram bot leválasztva"
 
-#: app/routes/auth.py:702
+#: app/routes/auth.py:712
 #, python-format
 msgid "Telegram rejected that token: %(error)s"
 msgstr "A Telegram elutasította a tokent: %(error)s"
 
-#: app/routes/auth.py:708
+#: app/routes/auth.py:718
 #, python-format
 msgid "Telegram bot @%(username)s connected"
 msgstr "@%(username)s Telegram bot csatlakoztatva"
 
-#: app/routes/auth.py:719
+#: app/routes/auth.py:729
 msgid "The Telegram bot is not set up on this instance."
 msgstr "A Telegram bot nincs beállítva ezen a példányon."
 
-#: app/routes/auth.py:731
+#: app/routes/auth.py:741
 msgid "Telegram disconnected"
 msgstr "Telegram leválasztva"
 
-#: app/routes/auth.py:744 app/templates/auth/settings/_users.html:10
+#: app/routes/auth.py:754 app/templates/auth/settings/_users.html:10
 msgid "Registration settings updated"
 msgstr "Regisztrációs beállítások frissítve"
 
-#: app/routes/auth.py:768
+#: app/routes/auth.py:778
 msgid "Cannot remove admin status from the last administrator."
 msgstr "Adminisztrátori státusz nem vonható meg az utolsó adminisztrátortól!"
 
-#: app/routes/auth.py:773
+#: app/routes/auth.py:783
 #, python-format
 msgid "Admin status updated for %(username)s"
 msgstr "%(username)s adminisztrátori státusza frissítve"
 
-#: app/routes/auth.py:787
+#: app/routes/auth.py:797
 #, python-format
 msgid ""
 "%(username)s was not deleted, because the account still has records: "
@@ -978,29 +979,29 @@ msgstr ""
 "%(username)s felhasználó nem lett törölve, mert a fiókban még vannak "
 "bejegyzések: %(records)s. Előbb ezeket távolítsd el."
 
-#: app/routes/auth.py:795
+#: app/routes/auth.py:805
 #, python-format
 msgid "User %(username)s deleted"
 msgstr "%(username)s felhasználó törölve"
 
-#: app/routes/auth.py:814
+#: app/routes/auth.py:824
 msgid "Username is required, up to 64 characters"
 msgstr "A felhasználónév kötelező, legfeljebb 64 karakter"
 
-#: app/routes/auth.py:858
+#: app/routes/auth.py:868
 #, python-format
 msgid "User %(username)s updated successfully"
 msgstr "%(username)s felhasználó frissítve"
 
-#: app/routes/auth.py:881
+#: app/routes/auth.py:891
 msgid "Username, email, and password are required"
 msgstr "Felhasználónév, e-mail cím és jelszó kötelező"
 
-#: app/routes/auth.py:902
+#: app/routes/auth.py:912
 msgid "Email already in use"
 msgstr "E-mail cím már foglalt"
 
-#: app/routes/auth.py:911
+#: app/routes/auth.py:921
 #, python-format
 msgid "User %(username)s created successfully"
 msgstr "%(username)s felhasználó létrehozva"
@@ -1150,14 +1151,14 @@ msgstr "Alkatrész neve"
 
 #: app/routes/expenses.py:512 app/services/account_deletion.py:18
 #: app/templates/auth/settings/_menu.html:6
-#: app/templates/auth/settings/_menu.html:9 app/templates/base.html:538
+#: app/templates/auth/settings/_menu.html:9 app/templates/base.html:543
 #: app/templates/expenses/index.html:6 app/templates/expenses/index.html:22
 #: app/templates/expenses/index.html:91 app/templates/expenses/index.html:100
 #: app/templates/expenses/index.html:244
 #: app/templates/import/csv_upload.html:18
 #: app/templates/partials/mobile_nav.html:25
-#: app/templates/search/index.html:55 app/templates/timeline/index.html:15
-#: app/templates/timeline/index.html:101 app/templates/vehicles/view.html:479
+#: app/templates/search/index.html:55 app/templates/timeline/index.html:16
+#: app/templates/timeline/index.html:120 app/templates/vehicles/view.html:479
 #: app/templates/vehicles/view.html:584
 msgid "Expenses"
 msgstr "Költségek"
@@ -1239,7 +1240,7 @@ msgstr "Kihagyott tankolás (hiányos adatok)"
 
 #: app/routes/fuel.py:779 app/services/account_deletion.py:17
 #: app/templates/auth/settings/_menu.html:5
-#: app/templates/auth/settings/_menu.html:9 app/templates/base.html:536
+#: app/templates/auth/settings/_menu.html:9 app/templates/base.html:541
 #: app/templates/fuel/index.html:5 app/templates/fuel/index.html:21
 #: app/templates/fuel/index.html:123 app/templates/import/csv_upload.html:18
 #: app/templates/search/index.html:64 app/templates/vehicles/view.html:582
@@ -1276,40 +1277,40 @@ msgstr "A(z) %(vehicle)s járműre áthelyezett tankolások: %(count)s"
 msgid "Fuel logs deleted: %(count)s"
 msgstr "Törölt tankolások: %(count)s"
 
-#: app/routes/main.py:146 app/routes/vehicles.py:248
-#: app/templates/base.html:595 app/templates/dashboard.html:73
+#: app/routes/main.py:225 app/routes/vehicles.py:248
+#: app/templates/base.html:600 app/templates/dashboard.html:73
 #: app/templates/dashboard.html:224 app/templates/partials/mobile_nav.html:23
-#: app/templates/timeline/index.html:15 app/templates/timeline/index.html:100
+#: app/templates/timeline/index.html:16 app/templates/timeline/index.html:119
 #: app/templates/trips/index.html:81 app/templates/vehicles/view.html:477
 #: app/templates/vehicles/view.html:504 app/templates/vehicles/view.html:506
 msgid "Fuel"
 msgstr "Üzemanyag"
 
-#: app/routes/main.py:149 app/routes/vehicles.py:251
+#: app/routes/main.py:228 app/routes/vehicles.py:251
 #: app/templates/charging/_log.html:67 app/templates/dashboard.html:74
 #: app/templates/dashboard.html:225 app/templates/dashboard.html:317
-#: app/templates/timeline/index.html:15 app/templates/timeline/index.html:102
+#: app/templates/timeline/index.html:16 app/templates/timeline/index.html:121
 #: app/templates/vehicles/view.html:478 app/templates/vehicles/view.html:528
 #: app/templates/vehicles/view.html:530 app/templates/vehicles/view.html:583
 #: app/templates/vehicles/view.html:997
 msgid "Charging"
 msgstr "Töltés"
 
-#: app/routes/main.py:410
+#: app/routes/main.py:489
 #, python-format
 msgid "Fuel: %(volume).1f L"
 msgstr "Üzemanyag: %(volume).1f L"
 
-#: app/routes/main.py:411 app/templates/search/index.html:66
+#: app/routes/main.py:490 app/templates/search/index.html:66
 msgid "Fuel Log"
 msgstr "Tankolás"
 
-#: app/routes/main.py:435
+#: app/routes/main.py:514
 #, python-format
 msgid "Charging: %(kwh).1f kWh"
 msgstr "Töltés: %(kwh).1f kWh"
 
-#: app/routes/main.py:436 app/templates/search/index.html:100
+#: app/routes/main.py:515 app/templates/search/index.html:100
 msgid "Charging Session"
 msgstr "Töltés"
 
@@ -1441,36 +1442,36 @@ msgstr "Emlékeztető nincs teljesítve"
 msgid "Reminder deleted"
 msgstr "Emlékeztető törölve"
 
-#: app/routes/stations.py:57
+#: app/routes/stations.py:69
 #, python-format
 msgid "Station \"%(name)s\" added"
 msgstr "“%(name)s\" állomás hozzáadva"
 
-#: app/routes/stations.py:99
+#: app/routes/stations.py:113
 msgid "Station updated"
 msgstr "Állomás frissítve"
 
-#: app/routes/stations.py:127
+#: app/routes/stations.py:141
 #, python-format
 msgid "Station \"%(name)s\" deleted"
 msgstr "“%(name)s” állomás törölve"
 
-#: app/routes/stations.py:185 app/routes/stations.py:241
+#: app/routes/stations.py:199 app/routes/stations.py:255
 #, python-format
 msgid "Updated %(prices)s live prices from %(matched)s forecourts"
 msgstr "%(prices)s élő ár frissítve %(matched)s töltőállomásról"
 
-#: app/routes/stations.py:190 app/routes/stations.py:246
+#: app/routes/stations.py:204 app/routes/stations.py:260
 msgid "Fuel price sources are unavailable. Saved prices have been kept."
 msgstr "Az üzemanyagárak forrásai nem érhetők el. A mentett árak megmaradtak."
 
-#: app/routes/stations.py:192
+#: app/routes/stations.py:206
 msgid ""
 "Some stations could not be matched because fuel price coverage is "
 "incomplete."
 msgstr "Néhány kutat nem sikerült azonosítani, mert az áradatok hiányosak."
 
-#: app/routes/stations.py:195
+#: app/routes/stations.py:209
 msgid ""
 "No unique forecourt match found. Check the station postcode, address and "
 "brand."
@@ -1478,25 +1479,25 @@ msgstr ""
 "Nem található egyértelműen egyező kút. Ellenőrizd az irányítószámot, a címet"
 " és a márkát."
 
-#: app/routes/stations.py:201
+#: app/routes/stations.py:215
 #, python-format
 msgid "Some retailer feeds could not be read: %(errors)s"
 msgstr "Néhány forgalmazói adatforrás nem volt olvasható: %(errors)s"
 
-#: app/routes/stations.py:212 app/routes/stations.py:228
+#: app/routes/stations.py:226 app/routes/stations.py:242
 msgid "UK fuel prices are not enabled. An admin can turn them on in Settings."
 msgstr ""
 "Az egyesült királyságbeli üzemanyagárak nincsenek engedélyezve. Egy "
 "rendszergazda bekapcsolhatja őket a Beállításokban."
 
-#: app/routes/stations.py:250
+#: app/routes/stations.py:264
 msgid ""
 "No CNE station found within 1 km. Check the station latitude and longitude."
 msgstr ""
 "1 km-en belül nem található CNE-állomás. Ellenőrizd az állomás szélességi és"
 " hosszúsági fokát."
 
-#: app/routes/stations.py:253
+#: app/routes/stations.py:267
 #: app/templates/auth/settings/_integrations.html:378
 #: app/templates/stations/form.html:66
 msgid "Give each station its latitude and longitude so it can be matched"
@@ -1504,23 +1505,23 @@ msgstr ""
 "Add meg minden állomás szélességi és hosszúsági fokát, hogy társítható "
 "legyen"
 
-#: app/routes/stations.py:257
+#: app/routes/stations.py:271
 #, python-format
 msgid "CNE prices could not be read: %(errors)s"
 msgstr "A CNE árak nem olvashatók be: %(errors)s"
 
-#: app/routes/stations.py:267 app/routes/stations.py:281
+#: app/routes/stations.py:281 app/routes/stations.py:295
 msgid ""
 "Chile fuel prices are not enabled. An admin can turn them on in Settings."
 msgstr ""
 "A chilei üzemanyagárak nincsenek bekapcsolva. Egy adminisztrátor "
 "bekapcsolhatja őket a Beállításokban."
 
-#: app/routes/stations.py:299
+#: app/routes/stations.py:313
 msgid "You can only delete your own price entries"
 msgstr "Csak a saját árbejegyzéseidet törölheted"
 
-#: app/routes/stations.py:306
+#: app/routes/stations.py:320
 msgid "Price entry deleted"
 msgstr "Árbejegyzés törölve"
 
@@ -1755,7 +1756,7 @@ msgstr ""
 
 #: app/services/account_deletion.py:16
 #: app/templates/auth/settings/_menu.html:5
-#: app/templates/auth/settings/_menu.html:9 app/templates/base.html:535
+#: app/templates/auth/settings/_menu.html:9 app/templates/base.html:540
 #: app/templates/partials/mobile_nav.html:22
 #: app/templates/vehicles/index.html:3 app/templates/vehicles/index.html:7
 #: app/templates/vehicles/index.html:12
@@ -1764,7 +1765,7 @@ msgstr "Járművek"
 
 #: app/services/account_deletion.py:19
 #: app/templates/auth/settings/_menu.html:7
-#: app/templates/auth/settings/_menu.html:11 app/templates/base.html:540
+#: app/templates/auth/settings/_menu.html:11 app/templates/base.html:545
 #: app/templates/import/csv_upload.html:19
 #: app/templates/partials/mobile_nav.html:27
 #: app/templates/search/index.html:89 app/templates/trips/index.html:4
@@ -1788,7 +1789,7 @@ msgstr "Töltések"
 
 #: app/services/account_deletion.py:22
 #: app/templates/auth/settings/_menu.html:6
-#: app/templates/auth/settings/_menu.html:10 app/templates/base.html:539
+#: app/templates/auth/settings/_menu.html:10 app/templates/base.html:544
 #: app/templates/partials/mobile_nav.html:26
 #: app/templates/reminders/index.html:4 app/templates/reminders/index.html:24
 msgid "Reminders"
@@ -1818,7 +1819,7 @@ msgstr "Ismétlődő kiadások"
 
 #: app/services/account_deletion.py:26
 #: app/templates/auth/settings/_menu.html:7
-#: app/templates/auth/settings/_menu.html:11 app/templates/base.html:543
+#: app/templates/auth/settings/_menu.html:11 app/templates/base.html:548
 #: app/templates/documents/index.html:4 app/templates/documents/index.html:11
 #: app/templates/partials/mobile_nav.html:30
 #: app/templates/search/index.html:73
@@ -1826,7 +1827,7 @@ msgid "Documents"
 msgstr "Dokumentumok"
 
 #: app/services/account_deletion.py:28
-#: app/templates/auth/settings/_menu.html:12 app/templates/base.html:546
+#: app/templates/auth/settings/_menu.html:12 app/templates/base.html:551
 #: app/templates/partials/mobile_nav.html:33 app/templates/tires/index.html:4
 #: app/templates/tires/index.html:10
 msgid "Tires"
@@ -1834,7 +1835,7 @@ msgstr "Gumiabroncsok"
 
 #: app/services/account_deletion.py:29
 #: app/templates/auth/settings/_menu.html:8
-#: app/templates/auth/settings/_menu.html:12 app/templates/base.html:547
+#: app/templates/auth/settings/_menu.html:12 app/templates/base.html:552
 #: app/templates/charging/form.html:143 app/templates/dashboard.html:261
 #: app/templates/expenses/form.html:166 app/templates/fuel/form.html:234
 #: app/templates/notes/index.html:4 app/templates/notes/index.html:11
@@ -1852,7 +1853,7 @@ msgstr "Jegyzetek"
 #: app/templates/allowance/index.html:11 app/templates/allowance/index.html:45
 #: app/templates/allowance/index.html:75
 #: app/templates/auth/settings/_menu.html:8
-#: app/templates/auth/settings/_menu.html:12 app/templates/base.html:545
+#: app/templates/auth/settings/_menu.html:12 app/templates/base.html:550
 #: app/templates/dashboard.html:294 app/templates/partials/mobile_nav.html:32
 #: app/templates/vehicles/view.html:224
 msgid "Mileage Allowance"
@@ -1860,25 +1861,25 @@ msgstr "Kilométerkeret"
 
 #: app/services/account_deletion.py:31
 #: app/templates/auth/settings/_menu.html:7
-#: app/templates/auth/settings/_menu.html:11 app/templates/base.html:544
+#: app/templates/auth/settings/_menu.html:11 app/templates/base.html:549
 #: app/templates/partials/mobile_nav.html:31
 #: app/templates/stations/index.html:4 app/templates/stations/index.html:9
 #: app/templates/stations/index.html:25
 msgid "Fuel Stations"
 msgstr "Állomások"
 
-#: app/services/account_deletion.py:32 app/templates/stations/index.html:42
+#: app/services/account_deletion.py:32 app/templates/stations/index.html:43
 #: app/templates/stations/prices.html:3 app/templates/stations/prices.html:30
 #: app/templates/stations/prices.html:36
 msgid "Price History"
 msgstr "Ár előzmény"
 
-#: app/services/oidc.py:125 app/services/oidc.py:176 app/services/oidc.py:222
+#: app/services/oidc.py:138 app/services/oidc.py:190
 msgid "The sign-in provider did not return a user id."
 msgstr ""
 "A bejelentkezési szolgáltató nem adott vissza felhasználói azonosítót."
 
-#: app/services/oidc.py:135
+#: app/services/oidc.py:149
 msgid ""
 "This sign-in is not connected to an account yet. Sign in with your password,"
 " then connect it under Settings."
@@ -1886,26 +1887,26 @@ msgstr ""
 "Ez a bejelentkezés még nincs fiókhoz kapcsolva. Jelentkezz be a "
 "jelszavaddal, majd kapcsold össze a Beállításokban."
 
-#: app/services/oidc.py:141 app/services/oidc.py:230
+#: app/services/oidc.py:155
 msgid "The sign-in provider did not return an email address."
 msgstr "A bejelentkezési szolgáltató nem adott vissza e-mail-címet."
 
-#: app/services/oidc.py:145 app/services/oidc.py:234
+#: app/services/oidc.py:159
 msgid "Your email address is not verified at the sign-in provider."
 msgstr "Az e-mail-címed nincs megerősítve a bejelentkezési szolgáltatónál."
 
-#: app/services/oidc.py:152 app/services/oidc.py:239
+#: app/services/oidc.py:166
 msgid "This account is linked to a different sign-in identity."
 msgstr "Ez a fiók egy másik bejelentkezési identitáshoz van kapcsolva."
 
-#: app/services/oidc.py:158 app/services/oidc.py:245
+#: app/services/oidc.py:172
 msgid ""
 "No account matches this email address. Ask an administrator to create one."
 msgstr ""
 "Egyetlen fiók sem tartozik ehhez az e-mail-címhez. Kérj meg egy "
 "rendszergazdát, hogy hozzon létre egyet."
 
-#: app/services/oidc.py:178
+#: app/services/oidc.py:193
 msgid "This sign-in is already connected to another account."
 msgstr "Ez a bejelentkezés már egy másik fiókhoz van kapcsolva."
 
@@ -2048,66 +2049,66 @@ msgid "Dismiss"
 msgstr "Bezárás"
 
 #: app/templates/auth/settings/_menu.html:7
-#: app/templates/auth/settings/_menu.html:12 app/templates/base.html:537
+#: app/templates/auth/settings/_menu.html:12 app/templates/base.html:542
 #: app/templates/partials/mobile_nav.html:24
 msgid "EV Charging"
 msgstr "E-töltés"
 
-#: app/templates/base.html:542 app/templates/partials/mobile_nav.html:29
+#: app/templates/base.html:547 app/templates/partials/mobile_nav.html:29
 #: app/templates/reminders/_reminder_row.html:25
 msgid "Recurring"
 msgstr "Ismétlődő"
 
-#: app/templates/base.html:571 app/templates/base.html:603
+#: app/templates/base.html:576 app/templates/base.html:608
 msgid "What's new"
 msgstr "Újdonságok"
 
-#: app/templates/base.html:575 app/templates/base.html:661
+#: app/templates/base.html:580 app/templates/base.html:666
 #: app/templates/partials/mobile_nav.html:128
 #: app/templates/search/index.html:4 app/templates/search/index.html:36
 #: app/templates/search/index.html:49
 msgid "Search"
 msgstr "Keresés"
 
-#: app/templates/base.html:578 app/templates/partials/mobile_nav.html:77
+#: app/templates/base.html:583 app/templates/partials/mobile_nav.html:77
 msgid "Main navigation"
 msgstr "Fő navigáció"
 
-#: app/templates/auth/settings/_menu.html:5 app/templates/base.html:579
+#: app/templates/auth/settings/_menu.html:5 app/templates/base.html:584
 #: app/templates/dashboard.html:4 app/templates/partials/mobile_nav.html:79
 msgid "Dashboard"
 msgstr "Kezdőlap"
 
-#: app/templates/base.html:585 app/templates/partials/mobile_nav.html:97
+#: app/templates/base.html:590 app/templates/partials/mobile_nav.html:97
 #: app/templates/partials/mobile_nav.html:118
 msgid "More"
 msgstr "Továbbiak"
 
-#: app/templates/auth/settings/_menu.html:5 app/templates/base.html:594
+#: app/templates/auth/settings/_menu.html:5 app/templates/base.html:599
 #: app/templates/fuel/quick.html:4 app/templates/fuel/quick.html:8
 #: app/templates/partials/mobile_nav.html:148
 msgid "Quick Fuel Entry"
 msgstr "Gyors tankolás rögzítés"
 
-#: app/templates/base.html:601
+#: app/templates/base.html:606
 msgid "Update available"
 msgstr "Frissítés érhető el"
 
-#: app/templates/base.html:604
+#: app/templates/base.html:609
 msgid "How to update"
 msgstr "A frissítés módja"
 
-#: app/templates/base.html:638 app/templates/partials/mobile_nav.html:125
+#: app/templates/base.html:643 app/templates/partials/mobile_nav.html:125
 msgid "Toggle dark mode"
 msgstr "Sötét mód váltása"
 
 #: app/templates/auth/settings.html:4 app/templates/auth/settings.html:24
 #: app/templates/auth/settings.html:27 app/templates/auth/settings.html:57
-#: app/templates/base.html:641 app/templates/partials/mobile_nav.html:131
+#: app/templates/base.html:646 app/templates/partials/mobile_nav.html:131
 msgid "Settings"
 msgstr "Beállítások"
 
-#: app/templates/base.html:644 app/templates/partials/mobile_nav.html:134
+#: app/templates/base.html:649 app/templates/partials/mobile_nav.html:134
 msgid "Logout"
 msgstr "Kijelentkezés"
 
@@ -2138,6 +2139,7 @@ msgid "This year"
 msgstr "Ez az év"
 
 #: app/templates/auth/settings/_units.html:77 app/templates/dashboard.html:28
+#: app/templates/timeline/index.html:27
 msgid "Period"
 msgstr "Pont"
 
@@ -2167,7 +2169,7 @@ msgid "Monthly Spending"
 msgstr "Havi költés"
 
 #: app/templates/dashboard.html:75 app/templates/dashboard.html:291
-#: app/templates/vehicles/view.html:221
+#: app/templates/timeline/index.html:23 app/templates/vehicles/view.html:221
 msgid "Other Expenses"
 msgstr "Egyéb kiadások"
 
@@ -2244,6 +2246,7 @@ msgid "Net cost per %(unit)s"
 msgstr "Nettó költség / %(unit)s"
 
 #: app/templates/dashboard.html:146 app/templates/dashboard.html:284
+#: app/templates/timeline/index.html:29
 msgid "All time"
 msgstr "A kezdetektől"
 
@@ -2299,7 +2302,7 @@ msgstr "Legutóbbi tevékenység"
 #: app/templates/fuel/index.html:130 app/templates/maintenance/form.html:107
 #: app/templates/maintenance/history.html:52 app/templates/notes/form.html:20
 #: app/templates/notes/index.html:33 app/templates/stations/prices.html:41
-#: app/templates/timeline/index.html:32 app/templates/tires/index.html:55
+#: app/templates/timeline/index.html:51 app/templates/tires/index.html:55
 #: app/templates/tires/index.html:73 app/templates/trips/form.html:46
 #: app/templates/trips/index.html:78 app/templates/trips/report.html:61
 #: app/templates/vehicles/view.html:489
@@ -2497,7 +2500,7 @@ msgstr "Szűrő"
 #: app/templates/fuel/index.html:145
 #: app/templates/import/backup_preview.html:41
 #: app/templates/maintenance/history.html:61
-#: app/templates/timeline/index.html:43 app/templates/trips/index.html:91
+#: app/templates/timeline/index.html:62 app/templates/trips/index.html:91
 #: app/templates/trips/report.html:85
 msgid "Total"
 msgstr "Összesen"
@@ -2520,7 +2523,7 @@ msgstr "Lehetőségek"
 #: app/templates/fuel/index.html:192 app/templates/maintenance/index.html:49
 #: app/templates/notes/index.html:77 app/templates/recurring/index.html:49
 #: app/templates/reminders/_reminder_row.html:50
-#: app/templates/stations/index.html:44 app/templates/tires/index.html:115
+#: app/templates/stations/index.html:45 app/templates/tires/index.html:115
 #: app/templates/trips/index.html:131
 #: app/templates/trips/templates_index.html:40
 #: app/templates/vehicles/parts.html:45 app/templates/vehicles/view.html:69
@@ -4715,7 +4718,7 @@ msgstr "kWh"
 #: app/templates/charging/_log.html:42 app/templates/expenses/form.html:124
 #: app/templates/expenses/index.html:109 app/templates/fuel/index.html:136
 #: app/templates/maintenance/history.html:54
-#: app/templates/timeline/index.html:35 app/templates/tires/form.html:61
+#: app/templates/timeline/index.html:54 app/templates/tires/form.html:61
 #: app/templates/tires/index.html:45 app/templates/vehicles/view.html:493
 msgid "Cost"
 msgstr "Költség"
@@ -5255,7 +5258,7 @@ msgstr "Fizetett áfa"
 msgid "Price/Unit"
 msgstr "Ár/mennyiség"
 
-#: app/templates/fuel/index.html:134
+#: app/templates/fuel/index.html:134 app/templates/timeline/index.html:23
 msgid "Consumption"
 msgstr "Fogyasztás"
 
@@ -6144,7 +6147,7 @@ msgid "Add a Station"
 msgstr "Állomás hozzáadása"
 
 #: app/templates/stations/cheapest.html:27
-#: app/templates/stations/index.html:37 app/templates/stations/prices.html:15
+#: app/templates/stations/index.html:38 app/templates/stations/prices.html:15
 msgid "No address"
 msgstr "Nincs cím"
 
@@ -6186,8 +6189,8 @@ msgstr "Márka"
 msgid "e.g., Shell, BP, Esso"
 msgstr "pl.: Shell, MOL, Auchan"
 
-#: app/templates/stations/form.html:31 app/templates/stations/index.html:30
-#: app/templates/stations/index.html:32
+#: app/templates/stations/form.html:31 app/templates/stations/index.html:31
+#: app/templates/stations/index.html:33
 msgid "Mark as favorite"
 msgstr "Kedvencnek jelölés"
 
@@ -6220,7 +6223,7 @@ msgid "e.g., Good prices, open 24h"
 msgstr "pl.: kedvező ár, 0-24 nyitva"
 
 #: app/templates/stations/form.html:73 app/templates/stations/index.html:21
-#: app/templates/stations/index.html:54
+#: app/templates/stations/index.html:55
 msgid "Add Station"
 msgstr "Állomás hozzáadása"
 
@@ -6248,16 +6251,16 @@ msgstr "Chilei árak frissítése"
 msgid "Fetch live prices from the CNE"
 msgstr "Aktuális árak lekérése a CNE-től"
 
-#: app/templates/stations/index.html:40
+#: app/templates/stations/index.html:41
 #, python-format
 msgid "Used %(count)dx"
 msgstr "%(count)dx használt"
 
-#: app/templates/stations/index.html:53
+#: app/templates/stations/index.html:54
 msgid "No fuel stations"
 msgstr "Nincsenek állomások"
 
-#: app/templates/stations/index.html:53
+#: app/templates/stations/index.html:54
 msgid "Save your favorite stations for quick access when logging fuel."
 msgstr ""
 "Mentsd el kedvenc állomásaidat, hogy tankolás rögzítésekor gyorsan elérd "
@@ -6286,24 +6289,36 @@ msgstr ""
 msgid "Timeline"
 msgstr "Idővonal"
 
-#: app/templates/timeline/index.html:19
+#: app/templates/timeline/index.html:20
 msgid "Service Timeline"
 msgstr "Szerviz idővonal"
 
-#: app/templates/timeline/index.html:19
+#: app/templates/timeline/index.html:20
 msgid "Complete history of fuel, expenses, and charging"
 msgstr "A tankolások, kiadások és töltések teljes előzménye."
 
-#: app/templates/timeline/index.html:22
+#: app/templates/timeline/index.html:26
+msgid "Consumption and work done"
+msgstr "Fogyasztás és elvégzett munkák"
+
+#: app/templates/timeline/index.html:28
+msgid "12 months"
+msgstr "12 hónap"
+
+#: app/templates/timeline/index.html:34
+msgid "Tap a point to see its details."
+msgstr "Koppints egy pontra a részletekért."
+
+#: app/templates/timeline/index.html:41
 msgid "Monthly Costs"
 msgstr "Havi költségek"
 
-#: app/templates/timeline/index.html:27 app/templates/timeline/index.html:33
-#: app/templates/timeline/index.html:80
+#: app/templates/timeline/index.html:46 app/templates/timeline/index.html:52
+#: app/templates/timeline/index.html:99
 msgid "Activity Timeline"
 msgstr "Tevékenység idővonal"
 
-#: app/templates/timeline/index.html:80 app/templates/vehicles/view.html:578
+#: app/templates/timeline/index.html:99 app/templates/vehicles/view.html:578
 msgid "No activity recorded for this vehicle yet."
 msgstr "Nincs még mentett esemény ehhez a járműhöz."
 

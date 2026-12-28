@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-16 12:51+0600\n"
+"POT-Creation-Date: 2026-12-28 00:32+0000\n"
 "PO-Revision-Date: 2026-08-03 16:49+0100\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: ar <LL@li.org>\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=0 && n%100<=2 ? 4 : 5);\n"
-"Generated-By: Babel 2.18.0\n"
+"Generated-By: Babel 2.19.0\n"
 
 #: app/models.py:60
 msgid "Editor"
@@ -45,17 +45,17 @@ msgstr ""
 msgid "Read-only. Can see the data but cannot change anything."
 msgstr "للقراءة فقط. يمكنه رؤية البيانات لكن لا يمكنه تغيير أي شيء."
 
-#: app/models.py:235 app/templates/auth/_user_list.html:15
+#: app/models.py:236 app/templates/auth/_user_list.html:15
 #: app/templates/auth/create_user.html:47 app/templates/auth/edit_user.html:31
 msgid "Administrator"
 msgstr "مسؤول"
 
-#: app/models.py:466 app/templates/bulk/_review.html:107
+#: app/models.py:467 app/templates/bulk/_review.html:107
 #: app/templates/maintenance/form.html:113
 msgid "Engine hours"
 msgstr "ساعات المحرك"
 
-#: app/models.py:467 app/templates/charging/_log.html:41
+#: app/models.py:468 app/templates/charging/_log.html:41
 #: app/templates/charging/form.html:101 app/templates/dashboard.html:184
 #: app/templates/dashboard.html:214 app/templates/expenses/form.html:71
 #: app/templates/fuel/_quick_form.html:33 app/templates/fuel/form.html:81
@@ -69,11 +69,11 @@ msgstr "ساعات المحرك"
 msgid "Odometer"
 msgstr "عداد المسافة"
 
-#: app/models.py:472 app/models.py:1754 app/templates/trips/form.html:153
+#: app/models.py:473 app/models.py:1755 app/templates/trips/form.html:153
 msgid "Hours"
 msgstr "الساعات"
 
-#: app/models.py:473 app/templates/allowance/form.html:36
+#: app/models.py:474 app/templates/allowance/form.html:36
 #: app/templates/allowance/index.html:52
 #: app/templates/auth/settings/_units.html:33 app/templates/trips/form.html:86
 #: app/templates/trips/form.html:153 app/templates/trips/index.html:82
@@ -81,497 +81,498 @@ msgstr "الساعات"
 msgid "Distance"
 msgstr "المسافة"
 
-#: app/models.py:1700
+#: app/models.py:1701
 msgid "Front Tire Size"
 msgstr "مقاس الإطار الأمامي"
 
-#: app/models.py:1701
+#: app/models.py:1702
 msgid "Rear Tire Size"
 msgstr "مقاس الإطار الخلفي"
 
-#: app/models.py:1702
+#: app/models.py:1703
 msgid "Wheel Size"
 msgstr "مقاس العجلة"
 
-#: app/models.py:1703
+#: app/models.py:1704
 msgid "Engine Oil Type"
 msgstr "نوع زيت المحرك"
 
-#: app/models.py:1704
+#: app/models.py:1705
 msgid "Oil Capacity"
 msgstr "سعة الزيت"
 
-#: app/models.py:1705
+#: app/models.py:1706
 msgid "Coolant Type"
 msgstr "نوع سائل التبريد"
 
-#: app/models.py:1706
+#: app/models.py:1707
 msgid "Front Wiper Size"
 msgstr "مقاس مساحة الزجاج الأمامية"
 
-#: app/models.py:1707
+#: app/models.py:1708
 msgid "Rear Wiper Size"
 msgstr "مقاس مساحة الزجاج الخلفية"
 
-#: app/models.py:1708
+#: app/models.py:1709
 msgid "Battery Type"
 msgstr "نوع البطارية"
 
-#: app/models.py:1709
+#: app/models.py:1710
 msgid "Spark Plug Type"
 msgstr "نوع شمعة الإشعال"
 
-#: app/models.py:1710
+#: app/models.py:1711
 msgid "Air Filter Part #"
 msgstr "رقم قطعة فلتر الهواء"
 
-#: app/models.py:1711
+#: app/models.py:1712
 msgid "Cabin Filter Part #"
 msgstr "رقم قطعة فلتر المقصورة"
 
-#: app/models.py:1712
+#: app/models.py:1713
 msgid "Front Brake Pads"
 msgstr "تيل الفرامل الأمامي"
 
-#: app/models.py:1713
+#: app/models.py:1714
 msgid "Rear Brake Pads"
 msgstr "تيل الفرامل الخلفي"
 
-#: app/models.py:1714 app/models.py:2620
+#: app/models.py:1715 app/models.py:2625
 msgid "Transmission Fluid"
 msgstr "زيت ناقل الحركة"
 
-#: app/models.py:1715 app/models.py:1862 app/models.py:1931
+#: app/models.py:1716 app/models.py:1863 app/models.py:1932
 #: app/templates/auth/settings/_units.html:62
 msgid "Custom"
 msgstr "مخصص"
 
-#: app/models.py:1720 app/routes/maintenance.py:100
+#: app/models.py:1721 app/routes/maintenance.py:100
 #: app/templates/auth/settings/_menu.html:6
-#: app/templates/auth/settings/_menu.html:10 app/templates/base.html:541
+#: app/templates/auth/settings/_menu.html:10 app/templates/base.html:546
 #: app/templates/partials/mobile_nav.html:28
+#: app/templates/timeline/index.html:23
 msgid "Maintenance"
 msgstr "الصيانة"
 
-#: app/models.py:1721
+#: app/models.py:1722 app/templates/timeline/index.html:23
 msgid "Repairs"
 msgstr "الإصلاحات"
 
-#: app/models.py:1722
+#: app/models.py:1723
 msgid "Inspection"
 msgstr "الفحص"
 
-#: app/models.py:1723
+#: app/models.py:1724
 msgid "Insurance"
 msgstr "التأمين"
 
-#: app/models.py:1724
+#: app/models.py:1725
 msgid "Loan Payment"
 msgstr "سداد القرض"
 
-#: app/models.py:1725 app/models.py:1853
+#: app/models.py:1726 app/models.py:1854
 msgid "Road Tax"
 msgstr "ضريبة الطريق"
 
-#: app/models.py:1726 app/templates/auth/settings/_users.html:8
+#: app/models.py:1727 app/templates/auth/settings/_users.html:8
 msgid "Registration"
 msgstr "التسجيل"
 
-#: app/models.py:1727
+#: app/models.py:1728
 msgid "Parking"
 msgstr "وقوف السيارات"
 
-#: app/models.py:1728
+#: app/models.py:1729
 msgid "Tolls"
 msgstr "الرسوم"
 
-#: app/models.py:1729
+#: app/models.py:1730
 msgid "Cleaning"
 msgstr "التنظيف"
 
-#: app/models.py:1730
+#: app/models.py:1731
 msgid "Accessories"
 msgstr "الإكسسوارات"
 
-#: app/models.py:1731 app/models.py:1748 app/models.py:1783 app/models.py:1899
-#: app/models.py:1909 app/models.py:1971 app/models.py:1979 app/models.py:2626
+#: app/models.py:1732 app/models.py:1749 app/models.py:1784 app/models.py:1900
+#: app/models.py:1910 app/models.py:1972 app/models.py:1980 app/models.py:2631
 msgid "Other"
 msgstr "أخرى"
 
-#: app/models.py:1736
+#: app/models.py:1737
 msgid "Car"
 msgstr "سيارة"
 
-#: app/models.py:1737
+#: app/models.py:1738
 msgid "Van"
 msgstr "فان"
 
-#: app/models.py:1738
+#: app/models.py:1739
 msgid "Motorbike"
 msgstr "دراجة نارية"
 
-#: app/models.py:1739
+#: app/models.py:1740
 msgid "Scooter"
 msgstr "سكوتر"
 
-#: app/models.py:1740
+#: app/models.py:1741
 msgid "Truck"
 msgstr "شاحنة"
 
-#: app/models.py:1741
+#: app/models.py:1742
 msgid "SUV"
 msgstr "سيارة دفع رباعي"
 
-#: app/models.py:1742
+#: app/models.py:1743
 msgid "Hatchback"
 msgstr "هاتشباك"
 
-#: app/models.py:1743
+#: app/models.py:1744
 msgid "Station Wagon / Estate"
 msgstr "ستيشن واغن"
 
-#: app/models.py:1744
+#: app/models.py:1745
 msgid "Pickup / Ute"
 msgstr "بيك أب"
 
-#: app/models.py:1745
+#: app/models.py:1746
 msgid "Tractor"
 msgstr "جرار"
 
-#: app/models.py:1746
+#: app/models.py:1747
 msgid "ATV/UTV"
 msgstr "دراجة رباعية"
 
-#: app/models.py:1747
+#: app/models.py:1748
 msgid "Boat"
 msgstr "قارب"
 
-#: app/models.py:1753
+#: app/models.py:1754
 msgid "Mileage (km/mi)"
 msgstr "المسافة المقطوعة (كم/ميل)"
 
-#: app/models.py:1759 app/templates/auth/settings/_units.html:35
+#: app/models.py:1760 app/templates/auth/settings/_units.html:35
 msgid "Kilometres (km)"
 msgstr "كيلومترات (كم)"
 
-#: app/models.py:1760 app/templates/auth/settings/_units.html:36
+#: app/models.py:1761 app/templates/auth/settings/_units.html:36
 msgid "Miles (mi)"
 msgstr "أميال (ميل)"
 
-#: app/models.py:1765
+#: app/models.py:1766
 msgid "Petrol/Gasoline"
 msgstr "بنزين"
 
-#: app/models.py:1770
+#: app/models.py:1771
 msgid "Mid-grade petrol"
 msgstr "بنزين متوسط الدرجة"
 
-#: app/models.py:1771
+#: app/models.py:1772
 msgid "Premium petrol (Octane)"
 msgstr "بنزين ممتاز (أوكتان)"
 
-#: app/models.py:1772
+#: app/models.py:1773
 msgid "Diesel"
 msgstr "ديزل"
 
-#: app/models.py:1773
+#: app/models.py:1774
 msgid "Electric"
 msgstr "كهربائي"
 
-#: app/models.py:1774
+#: app/models.py:1775
 msgid "Hybrid"
 msgstr "هجين"
 
-#: app/models.py:1775
+#: app/models.py:1776
 msgid "Plug-in Hybrid"
 msgstr "هجين قابل للشحن"
 
-#: app/models.py:1776
+#: app/models.py:1777
 msgid "LPG"
 msgstr "غاز البترول المسال"
 
-#: app/models.py:1777
+#: app/models.py:1778
 msgid "CNG"
 msgstr "غاز طبيعي مضغوط"
 
-#: app/models.py:1778
+#: app/models.py:1779
 msgid "Hydrogen"
 msgstr "هيدروجين"
 
-#: app/models.py:1779
+#: app/models.py:1780
 msgid "E85/Flex Fuel"
 msgstr "وقود مرن E85"
 
-#: app/models.py:1782
+#: app/models.py:1783
 msgid "AdBlue/DEF"
 msgstr "AdBlue/DEF"
 
-#: app/models.py:1850
+#: app/models.py:1851
 msgid "MOT/Inspection"
 msgstr "الفحص الفني"
 
-#: app/models.py:1851
+#: app/models.py:1852
 msgid "Service Due"
 msgstr "موعد الصيانة"
 
-#: app/models.py:1852
+#: app/models.py:1853
 msgid "Insurance Renewal"
 msgstr "تجديد التأمين"
 
-#: app/models.py:1854
+#: app/models.py:1855
 msgid "Registration Renewal"
 msgstr "تجديد التسجيل"
 
-#: app/models.py:1855 app/models.py:1963
+#: app/models.py:1856 app/models.py:1964
 msgid "Tax Token"
 msgstr "رمز الضريبة"
 
-#: app/models.py:1856 app/models.py:1964
+#: app/models.py:1857 app/models.py:1965
 msgid "Fitness Certificate"
 msgstr "شهادة اللياقة الفنية"
 
-#: app/models.py:1857 app/models.py:1965
+#: app/models.py:1858 app/models.py:1966
 msgid "Route Permit"
 msgstr "تصريح المسار"
 
-#: app/models.py:1858 app/models.py:1966
+#: app/models.py:1859 app/models.py:1967
 msgid "Driving Licence"
 msgstr "رخصة القيادة"
 
-#: app/models.py:1859
+#: app/models.py:1860
 msgid "Warranty Expiry"
 msgstr "انتهاء الضمان"
 
-#: app/models.py:1860
+#: app/models.py:1861
 msgid "Tire Change"
 msgstr "تغيير الإطارات"
 
-#: app/models.py:1861 app/models.py:1914
+#: app/models.py:1862 app/models.py:1915
 msgid "Oil Change"
 msgstr "تغيير الزيت"
 
-#: app/models.py:1885
+#: app/models.py:1886
 msgid "No Repeat"
 msgstr "بدون تكرار"
 
-#: app/models.py:1886
+#: app/models.py:1887
 msgid "Day(s)"
 msgstr "يوم/أيام"
 
-#: app/models.py:1887
+#: app/models.py:1888
 msgid "Week(s)"
 msgstr "أسبوع/أسابيع"
 
-#: app/models.py:1888
+#: app/models.py:1889
 msgid "Month(s)"
 msgstr "شهر/أشهر"
 
-#: app/models.py:1889
+#: app/models.py:1890
 msgid "Year(s)"
 msgstr "سنة/سنوات"
 
-#: app/models.py:1894
+#: app/models.py:1895
 msgid "Business"
 msgstr "عمل"
 
-#: app/models.py:1895
+#: app/models.py:1896
 msgid "Personal"
 msgstr "شخصي"
 
-#: app/models.py:1896
+#: app/models.py:1897
 msgid "Commute"
 msgstr "التنقل اليومي"
 
-#: app/models.py:1897
+#: app/models.py:1898
 msgid "Medical"
 msgstr "طبي"
 
-#: app/models.py:1898
+#: app/models.py:1899
 msgid "Charity"
 msgstr "خيري"
 
-#: app/models.py:1904
+#: app/models.py:1905
 msgid "Home Charging"
 msgstr "الشحن المنزلي"
 
-#: app/models.py:1905
+#: app/models.py:1906
 msgid "Level 1"
 msgstr "المستوى 1"
 
-#: app/models.py:1906
+#: app/models.py:1907
 msgid "Level 2"
 msgstr "المستوى 2"
 
-#: app/models.py:1907
+#: app/models.py:1908
 msgid "DC Fast Charge"
 msgstr "الشحن السريع بالتيار المستمر"
 
-#: app/models.py:1908
+#: app/models.py:1909
 msgid "Tesla Supercharger"
 msgstr "شاحن تسلا الفائق"
 
-#: app/models.py:1915 app/models.py:2612
+#: app/models.py:1916 app/models.py:2617
 msgid "Oil Filter"
 msgstr "فلتر الزيت"
 
-#: app/models.py:1916 app/models.py:2613
+#: app/models.py:1917 app/models.py:2618
 msgid "Air Filter"
 msgstr "فلتر الهواء"
 
-#: app/models.py:1917
+#: app/models.py:1918
 msgid "Cabin/Pollen Filter"
 msgstr "فلتر المقصورة"
 
-#: app/models.py:1918 app/models.py:2614
+#: app/models.py:1919 app/models.py:2619
 msgid "Fuel Filter"
 msgstr "فلتر الوقود"
 
-#: app/models.py:1919
+#: app/models.py:1920
 msgid "Spark Plugs"
 msgstr "شمعات الإشعال"
 
-#: app/models.py:1920
+#: app/models.py:1921
 msgid "Brake Pads"
 msgstr "تيل الفرامل"
 
-#: app/models.py:1921 app/models.py:2618
+#: app/models.py:1922 app/models.py:2623
 msgid "Brake Fluid"
 msgstr "زيت الفرامل"
 
-#: app/models.py:1922
+#: app/models.py:1923
 msgid "Coolant Flush"
 msgstr "تصريف سائل التبريد"
 
-#: app/models.py:1923
+#: app/models.py:1924
 msgid "Transmission Service"
 msgstr "صيانة ناقل الحركة"
 
-#: app/models.py:1924
+#: app/models.py:1925
 msgid "Timing Belt"
 msgstr "سير التوقيت"
 
-#: app/models.py:1925
+#: app/models.py:1926
 msgid "Serpentine Belt"
 msgstr "السير الحزامي"
 
-#: app/models.py:1926
+#: app/models.py:1927
 msgid "Tire Rotation"
 msgstr "تدوير الإطارات"
 
-#: app/models.py:1927
+#: app/models.py:1928
 msgid "Wheel Alignment"
 msgstr "ضبط زوايا العجلات"
 
-#: app/models.py:1928
+#: app/models.py:1929
 msgid "Battery Check/Replace"
 msgstr "فحص/استبدال البطارية"
 
-#: app/models.py:1929
+#: app/models.py:1930
 msgid "Wiper Blades"
 msgstr "ريش المساحات"
 
-#: app/models.py:1930
+#: app/models.py:1931
 msgid "Full Service"
 msgstr "صيانة شاملة"
 
-#: app/models.py:1935 app/models.py:2611
+#: app/models.py:1936 app/models.py:2616
 msgid "Engine Oil"
 msgstr "زيت المحرك"
 
-#: app/models.py:1936
+#: app/models.py:1937
 msgid "Servicing"
 msgstr "صيانة دورية"
 
-#: app/models.py:1937 app/services/account_deletion.py:27
+#: app/models.py:1938 app/services/account_deletion.py:27
 #: app/templates/vehicles/view.html:261
 msgid "Parts"
 msgstr "القطع"
 
-#: app/models.py:1960
+#: app/models.py:1961
 msgid "Insurance Policy"
 msgstr "وثيقة التأمين"
 
-#: app/models.py:1961
+#: app/models.py:1962
 msgid "Registration/V5C"
 msgstr "وثيقة التسجيل"
 
-#: app/models.py:1962
+#: app/models.py:1963
 msgid "MOT Certificate"
 msgstr "شهادة الفحص الفني"
 
-#: app/models.py:1967
+#: app/models.py:1968
 msgid "Service Record"
 msgstr "سجل الصيانة"
 
-#: app/models.py:1968
+#: app/models.py:1969
 msgid "Purchase Invoice"
 msgstr "فاتورة الشراء"
 
-#: app/models.py:1969
+#: app/models.py:1970
 msgid "Warranty Document"
 msgstr "وثيقة الضمان"
 
-#: app/models.py:1970
+#: app/models.py:1971
 msgid "Owner's Manual"
 msgstr "دليل المالك"
 
-#: app/models.py:1976
+#: app/models.py:1977
 msgid "Summer"
 msgstr "صيفية"
 
-#: app/models.py:1977
+#: app/models.py:1978
 msgid "Winter"
 msgstr "شتوية"
 
-#: app/models.py:1978
+#: app/models.py:1979
 msgid "All Season"
 msgstr "لكل الفصول"
 
-#: app/models.py:2615
+#: app/models.py:2620
 msgid "Cabin Filter"
 msgstr "فلتر المقصورة"
 
-#: app/models.py:2616
+#: app/models.py:2621
 msgid "Spark Plug"
 msgstr "شمعة الإشعال"
 
-#: app/models.py:2617
+#: app/models.py:2622
 msgid "Brake Pad"
 msgstr "تيل الفرامل"
 
-#: app/models.py:2619
+#: app/models.py:2624
 msgid "Coolant"
 msgstr "سائل التبريد"
 
-#: app/models.py:2621
+#: app/models.py:2626
 msgid "Battery"
 msgstr "البطارية"
 
-#: app/models.py:2622
+#: app/models.py:2627
 msgid "Tire"
 msgstr "الإطار"
 
-#: app/models.py:2623
+#: app/models.py:2628
 msgid "Belt"
 msgstr "السير"
 
-#: app/models.py:2624
+#: app/models.py:2629
 msgid "Wiper Blade"
 msgstr "ريشة المساحة"
 
-#: app/models.py:2625
+#: app/models.py:2630
 msgid "Light Bulb"
 msgstr "المصباح"
 
-#: app/models.py:2895 app/templates/tires/index.html:68
+#: app/models.py:2900 app/templates/tires/index.html:68
 msgid "All axles"
 msgstr "جميع المحاور"
 
-#: app/models.py:2895 app/templates/tires/index.html:69
+#: app/models.py:2900 app/templates/tires/index.html:69
 msgid "Front axle"
 msgstr "المحور الأمامي"
 
-#: app/models.py:2895 app/templates/tires/index.html:70
+#: app/models.py:2900 app/templates/tires/index.html:70
 msgid "Rear axle"
 msgstr "المحور الخلفي"
 
@@ -802,167 +803,167 @@ msgstr ""
 msgid "Restore failed: %(error)s"
 msgstr "فشلت الاستعادة: %(error)s"
 
-#: app/routes/auth.py:44
+#: app/routes/auth.py:45
 #, python-format
 msgid "Too many failed sign-in attempts. Try again in %(minutes)s minutes."
 msgstr "محاولات تسجيل دخول فاشلة كثيرة. حاول مرة أخرى بعد %(minutes)s دقيقة."
 
-#: app/routes/auth.py:63
+#: app/routes/auth.py:64
 msgid "Invalid username or password"
 msgstr "اسم المستخدم أو كلمة المرور غير صحيحة"
 
-#: app/routes/auth.py:97
+#: app/routes/auth.py:103
 #, python-format
 msgid "Disconnected from %(provider)s."
 msgstr "تم قطع الاتصال بـ %(provider)s."
 
-#: app/routes/auth.py:106
+#: app/routes/auth.py:112
 msgid "Single sign-on is not available right now."
 msgstr "تسجيل الدخول الموحّد غير متاح حاليًا."
 
-#: app/routes/auth.py:128
+#: app/routes/auth.py:138
 #, python-format
 msgid "Connected to %(provider)s."
 msgstr "تم الاتصال بـ %(provider)s."
 
-#: app/routes/auth.py:138
+#: app/routes/auth.py:148
 msgid "Single sign-on failed. Please try again."
 msgstr "فشل تسجيل الدخول الموحّد. يُرجى المحاولة مرة أخرى."
 
-#: app/routes/auth.py:190
+#: app/routes/auth.py:200
 msgid ""
 "Password reset by email is not available. Please contact an administrator."
 msgstr ""
 "إعادة تعيين كلمة المرور عبر البريد الإلكتروني غير متاحة. يرجى التواصل مع "
 "مسؤول النظام."
 
-#: app/routes/auth.py:219
+#: app/routes/auth.py:229
 msgid ""
 "If an account with that email exists, a password reset link has been sent."
 msgstr ""
 "إذا كان هناك حساب مرتبط بهذا البريد الإلكتروني، فقد تم إرسال رابط إعادة "
 "تعيين كلمة المرور."
 
-#: app/routes/auth.py:232
+#: app/routes/auth.py:242
 msgid "Invalid or expired reset link. Please request a new one."
 msgstr "رابط إعادة التعيين غير صالح أو منتهي الصلاحية. يرجى طلب رابط جديد."
 
-#: app/routes/auth.py:240 app/routes/auth.py:298 app/routes/auth.py:384
-#: app/routes/auth.py:839 app/routes/auth.py:886
+#: app/routes/auth.py:250 app/routes/auth.py:308 app/routes/auth.py:394
+#: app/routes/auth.py:849 app/routes/auth.py:896
 #: app/templates/partials/password_rules.html:33
 #: app/templates/partials/password_rules.html:48
 msgid "Passwords do not match"
 msgstr "كلمتا المرور غير متطابقتين"
 
-#: app/routes/auth.py:252
+#: app/routes/auth.py:262
 msgid "Your password has been reset. Please log in."
 msgstr "تمت إعادة تعيين كلمة المرور الخاصة بك. يرجى تسجيل الدخول."
 
-#: app/routes/auth.py:288
+#: app/routes/auth.py:298
 msgid "New account registration is currently disabled."
 msgstr "تسجيل الحسابات الجديدة معطل حالياً."
 
-#: app/routes/auth.py:308 app/routes/auth.py:821 app/routes/auth.py:897
+#: app/routes/auth.py:318 app/routes/auth.py:831 app/routes/auth.py:907
 msgid "Username already exists"
 msgstr "اسم المستخدم موجود بالفعل"
 
-#: app/routes/auth.py:312
+#: app/routes/auth.py:322
 msgid "Email already registered"
 msgstr "البريد الإلكتروني مسجل بالفعل"
 
-#: app/routes/auth.py:320
+#: app/routes/auth.py:330
 msgid "Registration successful! Please log in."
 msgstr "تم التسجيل بنجاح! يرجى تسجيل الدخول."
 
-#: app/routes/auth.py:330
+#: app/routes/auth.py:340
 msgid "You have been logged out."
 msgstr "تم تسجيل خروجك."
 
-#: app/routes/auth.py:375 app/routes/auth.py:830
+#: app/routes/auth.py:385 app/routes/auth.py:840
 msgid "Email already in use by another account"
 msgstr "البريد الإلكتروني مستخدم بالفعل من قبل حساب آخر"
 
-#: app/routes/auth.py:394
+#: app/routes/auth.py:404
 msgid "Settings updated successfully"
 msgstr "تم تحديث الإعدادات بنجاح"
 
-#: app/routes/auth.py:519
+#: app/routes/auth.py:529
 #, python-format
 msgid "Invalid webhook URL: %(error)s"
 msgstr "رابط webhook غير صالح: %(error)s"
 
-#: app/routes/auth.py:539
+#: app/routes/auth.py:549
 msgid "Notification preferences updated"
 msgstr "تم تحديث تفضيلات الإشعارات"
 
-#: app/routes/auth.py:555
+#: app/routes/auth.py:565
 msgid "Menu preferences updated"
 msgstr "تم تحديث تفضيلات القائمة"
 
-#: app/routes/auth.py:580
+#: app/routes/auth.py:590
 msgid "Notification settings updated"
 msgstr "تم تحديث إعدادات الإشعارات"
 
-#: app/routes/auth.py:604
+#: app/routes/auth.py:614
 msgid "Branding settings updated successfully"
 msgstr "تم تحديث إعدادات العلامة التجارية بنجاح"
 
-#: app/routes/auth.py:618
+#: app/routes/auth.py:628
 msgid "Logo removed successfully"
 msgstr "تمت إزالة الشعار بنجاح"
 
-#: app/routes/auth.py:631
+#: app/routes/auth.py:641
 msgid "DVLA settings updated"
 msgstr "تم تحديث إعدادات DVLA"
 
-#: app/routes/auth.py:646
+#: app/routes/auth.py:656
 msgid "UK fuel price settings updated"
 msgstr "تم تحديث إعدادات أسعار الوقود في المملكة المتحدة"
 
-#: app/routes/auth.py:669
+#: app/routes/auth.py:679
 msgid "CNE fuel price settings updated"
 msgstr "تم تحديث إعدادات أسعار CNE"
 
-#: app/routes/auth.py:682
+#: app/routes/auth.py:692
 msgid "Tessie settings updated"
 msgstr "تم تحديث إعدادات Tessie"
 
-#: app/routes/auth.py:697
+#: app/routes/auth.py:707
 msgid "Telegram bot disconnected"
 msgstr "تم فصل بوت تيليجرام"
 
-#: app/routes/auth.py:702
+#: app/routes/auth.py:712
 #, python-format
 msgid "Telegram rejected that token: %(error)s"
 msgstr "رفض تيليجرام هذا الرمز: %(error)s"
 
-#: app/routes/auth.py:708
+#: app/routes/auth.py:718
 #, python-format
 msgid "Telegram bot @%(username)s connected"
 msgstr "تم ربط بوت تيليجرام @%(username)s"
 
-#: app/routes/auth.py:719
+#: app/routes/auth.py:729
 msgid "The Telegram bot is not set up on this instance."
 msgstr "بوت تيليجرام غير مُعد على هذا الخادم."
 
-#: app/routes/auth.py:731
+#: app/routes/auth.py:741
 msgid "Telegram disconnected"
 msgstr "تم فصل تيليجرام"
 
-#: app/routes/auth.py:744 app/templates/auth/settings/_users.html:10
+#: app/routes/auth.py:754 app/templates/auth/settings/_users.html:10
 msgid "Registration settings updated"
 msgstr "تم تحديث إعدادات التسجيل"
 
-#: app/routes/auth.py:768
+#: app/routes/auth.py:778
 msgid "Cannot remove admin status from the last administrator."
 msgstr "لا يمكن إزالة صلاحية المسؤول من آخر مسؤول متبقٍ."
 
-#: app/routes/auth.py:773
+#: app/routes/auth.py:783
 #, python-format
 msgid "Admin status updated for %(username)s"
 msgstr "تم تحديث صلاحية المسؤول للمستخدم %(username)s"
 
-#: app/routes/auth.py:787
+#: app/routes/auth.py:797
 #, python-format
 msgid ""
 "%(username)s was not deleted, because the account still has records: "
@@ -971,29 +972,29 @@ msgstr ""
 "لم يُحذف المستخدم %(username)s لأن الحساب لا يزال يحتوي على سجلات: "
 "%(records)s. أزلها أولاً."
 
-#: app/routes/auth.py:795
+#: app/routes/auth.py:805
 #, python-format
 msgid "User %(username)s deleted"
 msgstr "تم حذف المستخدم %(username)s"
 
-#: app/routes/auth.py:814
+#: app/routes/auth.py:824
 msgid "Username is required, up to 64 characters"
 msgstr "اسم المستخدم مطلوب، بحد أقصى 64 حرفًا"
 
-#: app/routes/auth.py:858
+#: app/routes/auth.py:868
 #, python-format
 msgid "User %(username)s updated successfully"
 msgstr "تم تحديث المستخدم %(username)s بنجاح"
 
-#: app/routes/auth.py:881
+#: app/routes/auth.py:891
 msgid "Username, email, and password are required"
 msgstr "اسم المستخدم والبريد الإلكتروني وكلمة المرور مطلوبة"
 
-#: app/routes/auth.py:902
+#: app/routes/auth.py:912
 msgid "Email already in use"
 msgstr "البريد الإلكتروني مستخدم بالفعل"
 
-#: app/routes/auth.py:911
+#: app/routes/auth.py:921
 #, python-format
 msgid "User %(username)s created successfully"
 msgstr "تم إنشاء المستخدم %(username)s بنجاح"
@@ -1136,14 +1137,14 @@ msgstr "اسم القطعة"
 
 #: app/routes/expenses.py:512 app/services/account_deletion.py:18
 #: app/templates/auth/settings/_menu.html:6
-#: app/templates/auth/settings/_menu.html:9 app/templates/base.html:538
+#: app/templates/auth/settings/_menu.html:9 app/templates/base.html:543
 #: app/templates/expenses/index.html:6 app/templates/expenses/index.html:22
 #: app/templates/expenses/index.html:91 app/templates/expenses/index.html:100
 #: app/templates/expenses/index.html:244
 #: app/templates/import/csv_upload.html:18
 #: app/templates/partials/mobile_nav.html:25
-#: app/templates/search/index.html:55 app/templates/timeline/index.html:15
-#: app/templates/timeline/index.html:101 app/templates/vehicles/view.html:479
+#: app/templates/search/index.html:55 app/templates/timeline/index.html:16
+#: app/templates/timeline/index.html:120 app/templates/vehicles/view.html:479
 #: app/templates/vehicles/view.html:584
 msgid "Expenses"
 msgstr "المصروفات"
@@ -1225,7 +1226,7 @@ msgstr "تعبئة مفقودة (بيانات غير مكتملة)"
 
 #: app/routes/fuel.py:779 app/services/account_deletion.py:17
 #: app/templates/auth/settings/_menu.html:5
-#: app/templates/auth/settings/_menu.html:9 app/templates/base.html:536
+#: app/templates/auth/settings/_menu.html:9 app/templates/base.html:541
 #: app/templates/fuel/index.html:5 app/templates/fuel/index.html:21
 #: app/templates/fuel/index.html:123 app/templates/import/csv_upload.html:18
 #: app/templates/search/index.html:64 app/templates/vehicles/view.html:582
@@ -1262,40 +1263,40 @@ msgstr "سجلات الوقود المنقولة إلى %(vehicle)s: %(count)s"
 msgid "Fuel logs deleted: %(count)s"
 msgstr "سجلات الوقود المحذوفة: %(count)s"
 
-#: app/routes/main.py:146 app/routes/vehicles.py:248
-#: app/templates/base.html:595 app/templates/dashboard.html:73
+#: app/routes/main.py:225 app/routes/vehicles.py:248
+#: app/templates/base.html:600 app/templates/dashboard.html:73
 #: app/templates/dashboard.html:224 app/templates/partials/mobile_nav.html:23
-#: app/templates/timeline/index.html:15 app/templates/timeline/index.html:100
+#: app/templates/timeline/index.html:16 app/templates/timeline/index.html:119
 #: app/templates/trips/index.html:81 app/templates/vehicles/view.html:477
 #: app/templates/vehicles/view.html:504 app/templates/vehicles/view.html:506
 msgid "Fuel"
 msgstr "الوقود"
 
-#: app/routes/main.py:149 app/routes/vehicles.py:251
+#: app/routes/main.py:228 app/routes/vehicles.py:251
 #: app/templates/charging/_log.html:67 app/templates/dashboard.html:74
 #: app/templates/dashboard.html:225 app/templates/dashboard.html:317
-#: app/templates/timeline/index.html:15 app/templates/timeline/index.html:102
+#: app/templates/timeline/index.html:16 app/templates/timeline/index.html:121
 #: app/templates/vehicles/view.html:478 app/templates/vehicles/view.html:528
 #: app/templates/vehicles/view.html:530 app/templates/vehicles/view.html:583
 #: app/templates/vehicles/view.html:997
 msgid "Charging"
 msgstr "الشحن"
 
-#: app/routes/main.py:410
+#: app/routes/main.py:489
 #, python-format
 msgid "Fuel: %(volume).1f L"
 msgstr "الوقود: %(volume).1f L"
 
-#: app/routes/main.py:411 app/templates/search/index.html:66
+#: app/routes/main.py:490 app/templates/search/index.html:66
 msgid "Fuel Log"
 msgstr "سجل وقود"
 
-#: app/routes/main.py:435
+#: app/routes/main.py:514
 #, python-format
 msgid "Charging: %(kwh).1f kWh"
 msgstr "الشحن: %(kwh).1f kWh"
 
-#: app/routes/main.py:436 app/templates/search/index.html:100
+#: app/routes/main.py:515 app/templates/search/index.html:100
 msgid "Charging Session"
 msgstr "جلسة شحن"
 
@@ -1426,36 +1427,36 @@ msgstr "تم وضع علامة على التذكير كغير مكتمل"
 msgid "Reminder deleted"
 msgstr "تم حذف التذكير"
 
-#: app/routes/stations.py:57
+#: app/routes/stations.py:69
 #, python-format
 msgid "Station \"%(name)s\" added"
 msgstr "تمت إضافة المحطة \"%(name)s\""
 
-#: app/routes/stations.py:99
+#: app/routes/stations.py:113
 msgid "Station updated"
 msgstr "تم تحديث المحطة"
 
-#: app/routes/stations.py:127
+#: app/routes/stations.py:141
 #, python-format
 msgid "Station \"%(name)s\" deleted"
 msgstr "تم حذف المحطة \"%(name)s\""
 
-#: app/routes/stations.py:185 app/routes/stations.py:241
+#: app/routes/stations.py:199 app/routes/stations.py:255
 #, python-format
 msgid "Updated %(prices)s live prices from %(matched)s forecourts"
 msgstr "تم تحديث %(prices)s سعرًا مباشرًا من %(matched)s محطة"
 
-#: app/routes/stations.py:190 app/routes/stations.py:246
+#: app/routes/stations.py:204 app/routes/stations.py:260
 msgid "Fuel price sources are unavailable. Saved prices have been kept."
 msgstr "مصادر أسعار الوقود غير متاحة. تم الاحتفاظ بالأسعار المحفوظة."
 
-#: app/routes/stations.py:192
+#: app/routes/stations.py:206
 msgid ""
 "Some stations could not be matched because fuel price coverage is "
 "incomplete."
 msgstr "تعذرت مطابقة بعض المحطات لأن بيانات الأسعار غير مكتملة."
 
-#: app/routes/stations.py:195
+#: app/routes/stations.py:209
 msgid ""
 "No unique forecourt match found. Check the station postcode, address and "
 "brand."
@@ -1463,44 +1464,44 @@ msgstr ""
 "لم يتم العثور على محطة مطابقة بشكل فريد. تحقق من الرمز البريدي والعنوان "
 "والعلامة التجارية."
 
-#: app/routes/stations.py:201
+#: app/routes/stations.py:215
 #, python-format
 msgid "Some retailer feeds could not be read: %(errors)s"
 msgstr "تعذّرت قراءة بعض مصادر بيانات الموزعين: %(errors)s"
 
-#: app/routes/stations.py:212 app/routes/stations.py:228
+#: app/routes/stations.py:226 app/routes/stations.py:242
 msgid "UK fuel prices are not enabled. An admin can turn them on in Settings."
 msgstr ""
 "أسعار الوقود في المملكة المتحدة غير مفعّلة. يمكن للمسؤول تفعيلها من "
 "الإعدادات."
 
-#: app/routes/stations.py:250
+#: app/routes/stations.py:264
 msgid ""
 "No CNE station found within 1 km. Check the station latitude and longitude."
 msgstr ""
 "لم يتم العثور على محطة CNE ضمن 1 كم. تحقق من خط العرض وخط الطول للمحطة."
 
-#: app/routes/stations.py:253
+#: app/routes/stations.py:267
 #: app/templates/auth/settings/_integrations.html:378
 #: app/templates/stations/form.html:66
 msgid "Give each station its latitude and longitude so it can be matched"
 msgstr "أدخل خط العرض وخط الطول لكل محطة حتى تمكن مطابقتها"
 
-#: app/routes/stations.py:257
+#: app/routes/stations.py:271
 #, python-format
 msgid "CNE prices could not be read: %(errors)s"
 msgstr "تعذرت قراءة أسعار CNE: %(errors)s"
 
-#: app/routes/stations.py:267 app/routes/stations.py:281
+#: app/routes/stations.py:281 app/routes/stations.py:295
 msgid ""
 "Chile fuel prices are not enabled. An admin can turn them on in Settings."
 msgstr "أسعار الوقود في تشيلي غير مفعّلة. يمكن للمسؤول تفعيلها من الإعدادات."
 
-#: app/routes/stations.py:299
+#: app/routes/stations.py:313
 msgid "You can only delete your own price entries"
 msgstr "يمكنك فقط حذف إدخالات الأسعار الخاصة بك"
 
-#: app/routes/stations.py:306
+#: app/routes/stations.py:320
 msgid "Price entry deleted"
 msgstr "تم حذف إدخال السعر"
 
@@ -1734,7 +1735,7 @@ msgstr ""
 
 #: app/services/account_deletion.py:16
 #: app/templates/auth/settings/_menu.html:5
-#: app/templates/auth/settings/_menu.html:9 app/templates/base.html:535
+#: app/templates/auth/settings/_menu.html:9 app/templates/base.html:540
 #: app/templates/partials/mobile_nav.html:22
 #: app/templates/vehicles/index.html:3 app/templates/vehicles/index.html:7
 #: app/templates/vehicles/index.html:12
@@ -1743,7 +1744,7 @@ msgstr "المركبات"
 
 #: app/services/account_deletion.py:19
 #: app/templates/auth/settings/_menu.html:7
-#: app/templates/auth/settings/_menu.html:11 app/templates/base.html:540
+#: app/templates/auth/settings/_menu.html:11 app/templates/base.html:545
 #: app/templates/import/csv_upload.html:19
 #: app/templates/partials/mobile_nav.html:27
 #: app/templates/search/index.html:89 app/templates/trips/index.html:4
@@ -1767,7 +1768,7 @@ msgstr "جلسات الشحن"
 
 #: app/services/account_deletion.py:22
 #: app/templates/auth/settings/_menu.html:6
-#: app/templates/auth/settings/_menu.html:10 app/templates/base.html:539
+#: app/templates/auth/settings/_menu.html:10 app/templates/base.html:544
 #: app/templates/partials/mobile_nav.html:26
 #: app/templates/reminders/index.html:4 app/templates/reminders/index.html:24
 msgid "Reminders"
@@ -1797,7 +1798,7 @@ msgstr "المصروفات المتكررة"
 
 #: app/services/account_deletion.py:26
 #: app/templates/auth/settings/_menu.html:7
-#: app/templates/auth/settings/_menu.html:11 app/templates/base.html:543
+#: app/templates/auth/settings/_menu.html:11 app/templates/base.html:548
 #: app/templates/documents/index.html:4 app/templates/documents/index.html:11
 #: app/templates/partials/mobile_nav.html:30
 #: app/templates/search/index.html:73
@@ -1805,7 +1806,7 @@ msgid "Documents"
 msgstr "المستندات"
 
 #: app/services/account_deletion.py:28
-#: app/templates/auth/settings/_menu.html:12 app/templates/base.html:546
+#: app/templates/auth/settings/_menu.html:12 app/templates/base.html:551
 #: app/templates/partials/mobile_nav.html:33 app/templates/tires/index.html:4
 #: app/templates/tires/index.html:10
 msgid "Tires"
@@ -1813,7 +1814,7 @@ msgstr "الإطارات"
 
 #: app/services/account_deletion.py:29
 #: app/templates/auth/settings/_menu.html:8
-#: app/templates/auth/settings/_menu.html:12 app/templates/base.html:547
+#: app/templates/auth/settings/_menu.html:12 app/templates/base.html:552
 #: app/templates/charging/form.html:143 app/templates/dashboard.html:261
 #: app/templates/expenses/form.html:166 app/templates/fuel/form.html:234
 #: app/templates/notes/index.html:4 app/templates/notes/index.html:11
@@ -1831,7 +1832,7 @@ msgstr "الملاحظات"
 #: app/templates/allowance/index.html:11 app/templates/allowance/index.html:45
 #: app/templates/allowance/index.html:75
 #: app/templates/auth/settings/_menu.html:8
-#: app/templates/auth/settings/_menu.html:12 app/templates/base.html:545
+#: app/templates/auth/settings/_menu.html:12 app/templates/base.html:550
 #: app/templates/dashboard.html:294 app/templates/partials/mobile_nav.html:32
 #: app/templates/vehicles/view.html:224
 msgid "Mileage Allowance"
@@ -1839,24 +1840,24 @@ msgstr "بدل المسافة"
 
 #: app/services/account_deletion.py:31
 #: app/templates/auth/settings/_menu.html:7
-#: app/templates/auth/settings/_menu.html:11 app/templates/base.html:544
+#: app/templates/auth/settings/_menu.html:11 app/templates/base.html:549
 #: app/templates/partials/mobile_nav.html:31
 #: app/templates/stations/index.html:4 app/templates/stations/index.html:9
 #: app/templates/stations/index.html:25
 msgid "Fuel Stations"
 msgstr "محطات الوقود"
 
-#: app/services/account_deletion.py:32 app/templates/stations/index.html:42
+#: app/services/account_deletion.py:32 app/templates/stations/index.html:43
 #: app/templates/stations/prices.html:3 app/templates/stations/prices.html:30
 #: app/templates/stations/prices.html:36
 msgid "Price History"
 msgstr "سجل الأسعار"
 
-#: app/services/oidc.py:125 app/services/oidc.py:176 app/services/oidc.py:222
+#: app/services/oidc.py:138 app/services/oidc.py:190
 msgid "The sign-in provider did not return a user id."
 msgstr "لم يُرجع مزوّد تسجيل الدخول معرّف المستخدم."
 
-#: app/services/oidc.py:135
+#: app/services/oidc.py:149
 msgid ""
 "This sign-in is not connected to an account yet. Sign in with your password,"
 " then connect it under Settings."
@@ -1864,25 +1865,25 @@ msgstr ""
 "طريقة تسجيل الدخول هذه غير مرتبطة بأي حساب بعد. سجّل الدخول بكلمة المرور، ثم"
 " اربطها من الإعدادات."
 
-#: app/services/oidc.py:141 app/services/oidc.py:230
+#: app/services/oidc.py:155
 msgid "The sign-in provider did not return an email address."
 msgstr "لم يُرجع مزوّد تسجيل الدخول عنوان بريد إلكتروني."
 
-#: app/services/oidc.py:145 app/services/oidc.py:234
+#: app/services/oidc.py:159
 msgid "Your email address is not verified at the sign-in provider."
 msgstr "عنوان بريدك الإلكتروني غير موثّق لدى مزوّد تسجيل الدخول."
 
-#: app/services/oidc.py:152 app/services/oidc.py:239
+#: app/services/oidc.py:166
 msgid "This account is linked to a different sign-in identity."
 msgstr "هذا الحساب مرتبط بهوية تسجيل دخول مختلفة."
 
-#: app/services/oidc.py:158 app/services/oidc.py:245
+#: app/services/oidc.py:172
 msgid ""
 "No account matches this email address. Ask an administrator to create one."
 msgstr ""
 "لا يوجد حساب يطابق عنوان البريد الإلكتروني هذا. اطلب من المسؤول إنشاء حساب."
 
-#: app/services/oidc.py:178
+#: app/services/oidc.py:193
 msgid "This sign-in is already connected to another account."
 msgstr "طريقة تسجيل الدخول هذه مرتبطة بالفعل بحساب آخر."
 
@@ -2017,66 +2018,66 @@ msgid "Dismiss"
 msgstr "إغلاق"
 
 #: app/templates/auth/settings/_menu.html:7
-#: app/templates/auth/settings/_menu.html:12 app/templates/base.html:537
+#: app/templates/auth/settings/_menu.html:12 app/templates/base.html:542
 #: app/templates/partials/mobile_nav.html:24
 msgid "EV Charging"
 msgstr "شحن المركبات الكهربائية"
 
-#: app/templates/base.html:542 app/templates/partials/mobile_nav.html:29
+#: app/templates/base.html:547 app/templates/partials/mobile_nav.html:29
 #: app/templates/reminders/_reminder_row.html:25
 msgid "Recurring"
 msgstr "المتكررة"
 
-#: app/templates/base.html:571 app/templates/base.html:603
+#: app/templates/base.html:576 app/templates/base.html:608
 msgid "What's new"
 msgstr "ما الجديد"
 
-#: app/templates/base.html:575 app/templates/base.html:661
+#: app/templates/base.html:580 app/templates/base.html:666
 #: app/templates/partials/mobile_nav.html:128
 #: app/templates/search/index.html:4 app/templates/search/index.html:36
 #: app/templates/search/index.html:49
 msgid "Search"
 msgstr "بحث"
 
-#: app/templates/base.html:578 app/templates/partials/mobile_nav.html:77
+#: app/templates/base.html:583 app/templates/partials/mobile_nav.html:77
 msgid "Main navigation"
 msgstr "التنقل الرئيسي"
 
-#: app/templates/auth/settings/_menu.html:5 app/templates/base.html:579
+#: app/templates/auth/settings/_menu.html:5 app/templates/base.html:584
 #: app/templates/dashboard.html:4 app/templates/partials/mobile_nav.html:79
 msgid "Dashboard"
 msgstr "لوحة التحكم"
 
-#: app/templates/base.html:585 app/templates/partials/mobile_nav.html:97
+#: app/templates/base.html:590 app/templates/partials/mobile_nav.html:97
 #: app/templates/partials/mobile_nav.html:118
 msgid "More"
 msgstr "المزيد"
 
-#: app/templates/auth/settings/_menu.html:5 app/templates/base.html:594
+#: app/templates/auth/settings/_menu.html:5 app/templates/base.html:599
 #: app/templates/fuel/quick.html:4 app/templates/fuel/quick.html:8
 #: app/templates/partials/mobile_nav.html:148
 msgid "Quick Fuel Entry"
 msgstr "إدخال وقود سريع"
 
-#: app/templates/base.html:601
+#: app/templates/base.html:606
 msgid "Update available"
 msgstr "تحديث متاح"
 
-#: app/templates/base.html:604
+#: app/templates/base.html:609
 msgid "How to update"
 msgstr "كيفية التحديث"
 
-#: app/templates/base.html:638 app/templates/partials/mobile_nav.html:125
+#: app/templates/base.html:643 app/templates/partials/mobile_nav.html:125
 msgid "Toggle dark mode"
 msgstr "تبديل الوضع الداكن"
 
 #: app/templates/auth/settings.html:4 app/templates/auth/settings.html:24
 #: app/templates/auth/settings.html:27 app/templates/auth/settings.html:57
-#: app/templates/base.html:641 app/templates/partials/mobile_nav.html:131
+#: app/templates/base.html:646 app/templates/partials/mobile_nav.html:131
 msgid "Settings"
 msgstr "الإعدادات"
 
-#: app/templates/base.html:644 app/templates/partials/mobile_nav.html:134
+#: app/templates/base.html:649 app/templates/partials/mobile_nav.html:134
 msgid "Logout"
 msgstr "تسجيل الخروج"
 
@@ -2107,6 +2108,7 @@ msgid "This year"
 msgstr "هذا العام"
 
 #: app/templates/auth/settings/_units.html:77 app/templates/dashboard.html:28
+#: app/templates/timeline/index.html:27
 msgid "Period"
 msgstr "نقطة"
 
@@ -2136,7 +2138,7 @@ msgid "Monthly Spending"
 msgstr "الإنفاق الشهري"
 
 #: app/templates/dashboard.html:75 app/templates/dashboard.html:291
-#: app/templates/vehicles/view.html:221
+#: app/templates/timeline/index.html:23 app/templates/vehicles/view.html:221
 msgid "Other Expenses"
 msgstr "مصروفات أخرى"
 
@@ -2213,6 +2215,7 @@ msgid "Net cost per %(unit)s"
 msgstr "صافي التكلفة لكل %(unit)s"
 
 #: app/templates/dashboard.html:146 app/templates/dashboard.html:284
+#: app/templates/timeline/index.html:29
 msgid "All time"
 msgstr "منذ البداية"
 
@@ -2268,7 +2271,7 @@ msgstr "النشاط الأخير"
 #: app/templates/fuel/index.html:130 app/templates/maintenance/form.html:107
 #: app/templates/maintenance/history.html:52 app/templates/notes/form.html:20
 #: app/templates/notes/index.html:33 app/templates/stations/prices.html:41
-#: app/templates/timeline/index.html:32 app/templates/tires/index.html:55
+#: app/templates/timeline/index.html:51 app/templates/tires/index.html:55
 #: app/templates/tires/index.html:73 app/templates/trips/form.html:46
 #: app/templates/trips/index.html:78 app/templates/trips/report.html:61
 #: app/templates/vehicles/view.html:489
@@ -2461,7 +2464,7 @@ msgstr "تصفية"
 #: app/templates/fuel/index.html:145
 #: app/templates/import/backup_preview.html:41
 #: app/templates/maintenance/history.html:61
-#: app/templates/timeline/index.html:43 app/templates/trips/index.html:91
+#: app/templates/timeline/index.html:62 app/templates/trips/index.html:91
 #: app/templates/trips/report.html:85
 msgid "Total"
 msgstr "الإجمالي"
@@ -2484,7 +2487,7 @@ msgstr "الإجراءات"
 #: app/templates/fuel/index.html:192 app/templates/maintenance/index.html:49
 #: app/templates/notes/index.html:77 app/templates/recurring/index.html:49
 #: app/templates/reminders/_reminder_row.html:50
-#: app/templates/stations/index.html:44 app/templates/tires/index.html:115
+#: app/templates/stations/index.html:45 app/templates/tires/index.html:115
 #: app/templates/trips/index.html:131
 #: app/templates/trips/templates_index.html:40
 #: app/templates/vehicles/parts.html:45 app/templates/vehicles/view.html:69
@@ -4625,7 +4628,7 @@ msgstr "كيلوواط/ساعة"
 #: app/templates/charging/_log.html:42 app/templates/expenses/form.html:124
 #: app/templates/expenses/index.html:109 app/templates/fuel/index.html:136
 #: app/templates/maintenance/history.html:54
-#: app/templates/timeline/index.html:35 app/templates/tires/form.html:61
+#: app/templates/timeline/index.html:54 app/templates/tires/form.html:61
 #: app/templates/tires/index.html:45 app/templates/vehicles/view.html:493
 msgid "Cost"
 msgstr "التكلفة"
@@ -5157,7 +5160,7 @@ msgstr "الضريبة المدفوعة"
 msgid "Price/Unit"
 msgstr "السعر/الوحدة"
 
-#: app/templates/fuel/index.html:134
+#: app/templates/fuel/index.html:134 app/templates/timeline/index.html:23
 msgid "Consumption"
 msgstr "الاستهلاك"
 
@@ -6040,7 +6043,7 @@ msgid "Add a Station"
 msgstr "إضافة محطة"
 
 #: app/templates/stations/cheapest.html:27
-#: app/templates/stations/index.html:37 app/templates/stations/prices.html:15
+#: app/templates/stations/index.html:38 app/templates/stations/prices.html:15
 msgid "No address"
 msgstr "لا يوجد عنوان"
 
@@ -6080,8 +6083,8 @@ msgstr "العلامة التجارية"
 msgid "e.g., Shell, BP, Esso"
 msgstr "مثال: شل، بي بي، إيسو"
 
-#: app/templates/stations/form.html:31 app/templates/stations/index.html:30
-#: app/templates/stations/index.html:32
+#: app/templates/stations/form.html:31 app/templates/stations/index.html:31
+#: app/templates/stations/index.html:33
 msgid "Mark as favorite"
 msgstr "وضع علامة كمفضلة"
 
@@ -6114,7 +6117,7 @@ msgid "e.g., Good prices, open 24h"
 msgstr "مثال: أسعار جيدة، مفتوحة 24 ساعة"
 
 #: app/templates/stations/form.html:73 app/templates/stations/index.html:21
-#: app/templates/stations/index.html:54
+#: app/templates/stations/index.html:55
 msgid "Add Station"
 msgstr "إضافة محطة"
 
@@ -6142,16 +6145,16 @@ msgstr "تحديث أسعار تشيلي"
 msgid "Fetch live prices from the CNE"
 msgstr "جلب الأسعار الحالية من CNE"
 
-#: app/templates/stations/index.html:40
+#: app/templates/stations/index.html:41
 #, python-format
 msgid "Used %(count)dx"
 msgstr "استُخدمت %(count)dx"
 
-#: app/templates/stations/index.html:53
+#: app/templates/stations/index.html:54
 msgid "No fuel stations"
 msgstr "لا توجد محطات وقود"
 
-#: app/templates/stations/index.html:53
+#: app/templates/stations/index.html:54
 msgid "Save your favorite stations for quick access when logging fuel."
 msgstr "احفظ محطاتك المفضلة للوصول السريع عند تسجيل الوقود."
 
@@ -6176,24 +6179,36 @@ msgstr "يتم تسجيل الأسعار تلقائياً عند تسجيل ال
 msgid "Timeline"
 msgstr "الجدول الزمني"
 
-#: app/templates/timeline/index.html:19
+#: app/templates/timeline/index.html:20
 msgid "Service Timeline"
 msgstr "الجدول الزمني للصيانة"
 
-#: app/templates/timeline/index.html:19
+#: app/templates/timeline/index.html:20
 msgid "Complete history of fuel, expenses, and charging"
 msgstr "السجل الكامل للوقود والمصروفات والشحن"
 
-#: app/templates/timeline/index.html:22
+#: app/templates/timeline/index.html:26
+msgid "Consumption and work done"
+msgstr "الاستهلاك والأعمال المنجزة"
+
+#: app/templates/timeline/index.html:28
+msgid "12 months"
+msgstr "12 شهرًا"
+
+#: app/templates/timeline/index.html:34
+msgid "Tap a point to see its details."
+msgstr "اضغط على نقطة لعرض تفاصيلها."
+
+#: app/templates/timeline/index.html:41
 msgid "Monthly Costs"
 msgstr "التكاليف الشهرية"
 
-#: app/templates/timeline/index.html:27 app/templates/timeline/index.html:33
-#: app/templates/timeline/index.html:80
+#: app/templates/timeline/index.html:46 app/templates/timeline/index.html:52
+#: app/templates/timeline/index.html:99
 msgid "Activity Timeline"
 msgstr "الجدول الزمني للنشاط"
 
-#: app/templates/timeline/index.html:80 app/templates/vehicles/view.html:578
+#: app/templates/timeline/index.html:99 app/templates/vehicles/view.html:578
 msgid "No activity recorded for this vehicle yet."
 msgstr "لم يتم تسجيل أي نشاط لهذه المركبة بعد."
 

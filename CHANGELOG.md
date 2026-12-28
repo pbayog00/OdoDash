@@ -10,6 +10,10 @@ This file starts at 0.28.0. Notes for earlier releases are on the
 
 ## [Unreleased]
 
+### Added
+
+- The Timeline page opens with a combined chart: consumption as a line, with repairs and services placed on it and other expenses along the bottom. Tap a point, or use the arrow keys, to see its date, cost, reading and notes under the chart. Shows the last 12 months or all time.
+
 ## [0.59.0] - 2026-12-24
 
 ### Security

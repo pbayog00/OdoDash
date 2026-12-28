@@ -546,6 +546,7 @@ def timeline(vehicle_id):
         chart_data['charging'].append(round(split['charging'], 2))
 
     from app.routes.log_helpers import group_by_month
+    from app.services.vehicle_history import vehicle_history
     month_totals = {}
     for event in timeline_events:
         if event['date']:
@@ -555,5 +556,6 @@ def timeline(vehicle_id):
     return render_template('timeline/index.html',
                            vehicle=vehicle,
                            timeline_events=timeline_events,
+                           history=vehicle_history(vehicle, current_user),
                            groups=group_by_month(timeline_events, lambda e: e['date'], month_totals),
                            chart_data=chart_data)
