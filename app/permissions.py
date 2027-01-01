@@ -64,6 +64,22 @@ ENDPOINT_SCOPES = {
     'api.api_create_trip': 'trips',
     'api.api_update_trip': 'trips',
     'api.api_delete_trip': 'trips',
+    'api.api_create_maintenance': 'maintenance',
+    'api.api_update_maintenance': 'maintenance',
+    'api.api_delete_maintenance': 'maintenance',
+    'api.api_complete_maintenance': 'maintenance',
+    'api.api_create_reminders': 'reminders',
+    'api.api_update_reminders': 'reminders',
+    'api.api_delete_reminders': 'reminders',
+    'api.api_complete_reminder': 'reminders',
+    'api.api_uncomplete_reminder': 'reminders',
+    # The web pages manage parts under the vehicle, so they share its scope.
+    'api.api_create_parts': 'vehicles',
+    'api.api_update_parts': 'vehicles',
+    'api.api_delete_parts': 'vehicles',
+    'api.api_create_notes': 'notes',
+    'api.api_update_notes': 'notes',
+    'api.api_delete_notes': 'notes',
     'api.csv_import_preview': 'import',
     'api.csv_import_execute': 'import',
     'api.backup_restore_preview': 'import',
@@ -97,6 +113,9 @@ ACCOUNT_ENDPOINTS = {
     'api.generate_ha_token',
     'api.revoke_ha_token',
     'api.test_notification',
+    # An account's own keys for AI agents.
+    'agents.create',
+    'agents.revoke',
     # An account's own scheduled backups (#29).
     'backups.delete',
 }

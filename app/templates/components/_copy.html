@@ -1,0 +1,33 @@
+{#- Copy buttons: data-copy="<id>" copies that element's value or text. -#}
+<script>
+(function () {
+    'use strict';
+    var copied = {{ _('Copied to clipboard')|tojson }}, failed = {{ _('Something went wrong. Please try again.')|tojson }};
+    function toast(message, kind) { if (window.showToast) window.showToast(message, kind || 'success'); }
+    window.copyText = function (text) {
+        // navigator.clipboard only exists over HTTPS or localhost, and many
+        // self-hosted instances are reached over plain HTTP on the LAN.
+        if (navigator.clipboard && window.isSecureContext) {
+            navigator.clipboard.writeText(text).then(function () { toast(copied); }, function () { toast(failed, 'error'); });
+            return;
+        }
+        var area = document.createElement('textarea');
+        area.value = text;
+        area.setAttribute('readonly', '');
+        area.style.position = 'fixed';
+        area.style.opacity = '0';
+        document.body.appendChild(area);
+        area.select();
+        var ok = false;
+        try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+        document.body.removeChild(area);
+        if (ok) toast(copied); else toast(failed, 'error');
+    };
+    document.addEventListener('click', function (event) {
+        var btn = event.target.closest('[data-copy]');
+        if (!btn) return;
+        var el = document.getElementById(btn.dataset.copy);
+        if (el) window.copyText(el.value !== undefined && el.tagName !== 'CODE' ? el.value : el.textContent);
+    });
+})();
+</script>

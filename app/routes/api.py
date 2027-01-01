@@ -13,9 +13,9 @@ from datetime import datetime
 from flask import Blueprint, jsonify, request, send_from_directory, current_app, url_for, render_template, Response, flash, redirect, session
 from flask_login import login_required, current_user
 from app import db
-from app.permissions import authorises_by_key, refuse_unless_permitted, request_api_key
+from app.permissions import WRITE_METHODS, authorises_by_key, refuse_unless_permitted, request_api_key
 from app.models import (
-    User, Vehicle, VehicleSpec, FuelLog, Expense, EXPENSE_CATEGORIES,
+    AgentKey, User, Vehicle, VehicleSpec, FuelLog, Expense, EXPENSE_CATEGORIES,
     Reminder, MaintenanceSchedule, RecurringExpense, FuelStation,
     Document, Trip, ChargingSession, VehiclePart, FuelPriceHistory, Attachment,
     TRIP_PURPOSES, CHARGER_TYPES, fuel_type_label
@@ -45,12 +45,24 @@ bp = Blueprint('api', __name__, url_prefix='/api')
 @login_required
 def docs():
     """API Documentation page"""
-    return render_template('api/docs.html')
+    from app.routes.api_records import COMPLETION_FIELDS, RESOURCES
+    return render_template('api/docs.html', resources=RESOURCES.values(),
+                           completion_fields=COMPLETION_FIELDS)
 
 
 # =============================================================================
 # API Authentication
 # =============================================================================
+
+def _refuse_agent(agent_key):
+    """The refusal for this request if an AI agent's key does not cover it."""
+    if request.method in WRITE_METHODS and not agent_key.can_write:
+        return jsonify({'error': 'This key can only read', 'code': 'read_only_key'}), 403
+    if request.endpoint == 'api.api_delete_vehicle':
+        # It takes the whole history with it, so that is left to a person.
+        return jsonify({'error': 'An agent key cannot delete a vehicle', 'code': 'permission_denied'}), 403
+    return None
+
 
 def api_auth_required(f):
     """Decorator for API key authentication and the key account's role."""
@@ -61,15 +73,22 @@ def api_auth_required(f):
             return jsonify({'error': 'API key required', 'code': 'missing_api_key'}), 401
 
         user = User.get_by_api_key(api_key)
+        agent_key = None if user else AgentKey.find(api_key)
+        if agent_key:
+            user = agent_key.user
         if not user:
             return jsonify({'error': 'Invalid API key', 'code': 'invalid_api_key'}), 401
 
-        refusal = refuse_unless_permitted(user)
+        refusal = (agent_key and _refuse_agent(agent_key)) or refuse_unless_permitted(user)
         if refusal is not None:
             return refusal
 
         # Attach user to request context
         request.api_user = user
+        if agent_key:
+            # Plain values: app.services.agent_log reads them during a flush.
+            request.agent_key = {'user_id': user.id, 'name': agent_key.name}
+            agent_key.mark_used()
         return f(*args, **kwargs)
 
     return authorises_by_key(decorated_function)

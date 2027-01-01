@@ -73,12 +73,12 @@
 </div>
 </div>
 
+{% include 'components/_copy.html' %}
 <script>
 (function () {
     var root = document.querySelector('[data-settings]');
     var phone = window.matchMedia('(max-width: 1023px)');
     var T = {
-        copied: {{ _('Copied to clipboard')|tojson }},
         sending: {{ _('Sending...')|tojson }}, testing: {{ _('Testing...')|tojson }},
         failed: {{ _('Something went wrong. Please try again.')|tojson }},
         regenerate: {{ _('Are you sure you want to regenerate your API key? The current key will stop working immediately.')|tojson }},
@@ -145,31 +145,6 @@
         el.textContent = text;
         el.className = 'settings-status' + (state ? ' is-' + state : '');
     }
-    function copyText(text) {
-        // navigator.clipboard only exists over HTTPS or localhost, and many
-        // self-hosted instances are reached over plain HTTP on the LAN.
-        if (navigator.clipboard && window.isSecureContext) {
-            navigator.clipboard.writeText(text).then(function () { toast(T.copied); }, function () { toast(T.failed, 'error'); });
-            return;
-        }
-        var area = document.createElement('textarea');
-        area.value = text;
-        area.setAttribute('readonly', '');
-        area.style.position = 'fixed';
-        area.style.opacity = '0';
-        document.body.appendChild(area);
-        area.select();
-        var ok = false;
-        try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
-        document.body.removeChild(area);
-        if (ok) toast(T.copied); else toast(T.failed, 'error');
-    }
-    document.addEventListener('click', function (event) {
-        var btn = event.target.closest('[data-copy]');
-        if (!btn) return;
-        var el = document.getElementById(btn.dataset.copy);
-        if (el) copyText(el.value !== undefined && el.tagName !== 'CODE' ? el.value : el.textContent);
-    });
     window.copyHAConfig = function () { copyText(document.querySelector('#ha-yaml code').textContent); };
 
     // ---- Units: custom currency ----

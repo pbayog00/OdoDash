@@ -560,7 +560,7 @@ class TestDeleteUserRoute:
 
     def test_every_record_that_can_keep_an_account_has_a_name(self, app):
         tables = {table.name for table in db.metadata.tables.values()
-                  if table is not vehicle_users
+                  if table.name not in account_deletion.ACCOUNT_TABLES
                   and any(fk.column.table is User.__table__ for fk in table.foreign_keys)}
 
         assert tables == set(account_deletion.RECORD_LABELS)

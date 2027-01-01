@@ -5,6 +5,7 @@ from flask_login import login_required, current_user
 from flask_babel import gettext as _
 from app import db
 from app.utils import parse_decimal
+from app.services.maintenance_log import complete_schedule, record_completion
 from app.services.maintenance_reminders import close_open_reminders, sync_schedule
 from app.models import (
     Vehicle, MaintenanceSchedule, MaintenanceEvent, Expense, MAINTENANCE_TYPES,
@@ -37,26 +38,6 @@ def _maintenance_type_from_form(form):
     if group == 'parts':
         return form.get('maintenance_part_type') or 'custom'
     return form.get('maintenance_type') or 'custom'
-
-
-def _record_completion(schedule):
-    """Preserve a known last-performed snapshot without duplicating a repeated save."""
-    if schedule.last_performed_date is None and schedule.last_performed_odometer is None:
-        return
-    db.session.flush()
-    existing = schedule.events.filter_by(
-        performed_date=schedule.last_performed_date,
-        odometer=schedule.last_performed_odometer,
-    ).first()
-    if existing is None:
-        db.session.add(MaintenanceEvent(
-            vehicle_id=schedule.vehicle_id, user_id=current_user.id,
-            schedule_id=schedule.id, name=schedule.name,
-            maintenance_type=schedule.maintenance_type,
-            performed_date=schedule.last_performed_date,
-            odometer=schedule.last_performed_odometer,
-            notes=schedule.description,
-        ))
 
 
 @bp.route('/history')
@@ -201,7 +182,7 @@ def new():
             schedule.next_due_date = date.today() + relativedelta(months=schedule.interval_months)
 
         db.session.add(schedule)
-        _record_completion(schedule)
+        record_completion(schedule, current_user.id)
         db.session.flush()
         sync_schedule(schedule)
         db.session.commit()
@@ -233,7 +214,7 @@ def edit(schedule_id):
         return redirect(url_for('maintenance.index'))
 
     if request.method == 'POST':
-        _record_completion(schedule)
+        record_completion(schedule, current_user.id)
         schedule.name = request.form.get('name')
         schedule.maintenance_type = _maintenance_type_from_form(request.form)
         schedule.description = request.form.get('description')
@@ -254,7 +235,7 @@ def edit(schedule_id):
             schedule.last_performed_odometer = parse_decimal(request.form.get('last_performed_odometer'))
 
         schedule.calculate_next_due()
-        _record_completion(schedule)
+        record_completion(schedule, current_user.id)
         sync_schedule(schedule)
         db.session.commit()
 
@@ -281,9 +262,7 @@ def complete(schedule_id):
         flash(_('Access denied'), 'error')
         return redirect(url_for('maintenance.index'))
 
-    _record_completion(schedule)
-
-    # Update last performed — honouring a user-chosen completion date (#220)
+    # Honour a user-chosen completion date (#220)
     performed_date = date.today()
     if request.form.get('performed_date'):
         try:
@@ -292,38 +271,15 @@ def complete(schedule_id):
             ).date()
         except ValueError:
             pass
-    schedule.last_performed_date = performed_date
-    if request.form.get('odometer'):
-        schedule.last_performed_odometer = parse_decimal(request.form.get('odometer'))
-    else:
-        schedule.last_performed_odometer = schedule.vehicle.get_last_odometer()
 
-    # Calculate next due
-    schedule.calculate_next_due()
-
-    _record_completion(schedule)
-
-    # Create expense if requested
-    if request.form.get('create_expense') == 'on':
-        # The checkbox is an explicit request: zero-cost DIY jobs still get an
-        # expense entry so they appear in the vehicle's history (#271).
-        cost = parse_decimal(request.form.get('actual_cost') or schedule.estimated_cost or 0)
-        expense = Expense(
-            vehicle_id=schedule.vehicle_id,
-            user_id=current_user.id,
-            date=performed_date,
-            category='maintenance',
-            maintenance_group=maintenance_group_for_type(schedule.maintenance_type),
-            maintenance_part=(schedule.name if maintenance_group_for_type(schedule.maintenance_type) == 'parts' else None),
-            description=schedule.name,
-            cost=cost,
-            odometer=schedule.last_performed_odometer,
-            vendor=request.form.get('vendor'),
-            notes=f'From maintenance schedule: {schedule.name}'
-        )
-        db.session.add(expense)
-
-    sync_schedule(schedule)
+    complete_schedule(
+        schedule, current_user.id,
+        performed_date=performed_date,
+        odometer=parse_decimal(request.form.get('odometer')) if request.form.get('odometer') else None,
+        create_expense=request.form.get('create_expense') == 'on',
+        cost=parse_decimal(request.form.get('actual_cost') or schedule.estimated_cost or 0),
+        vendor=request.form.get('vendor'),
+    )
     db.session.commit()
     flash(_('Maintenance "%(name)s" marked as completed') % {'name': schedule.name}, 'success')
     return redirect(url_for('maintenance.index'))
@@ -340,7 +296,7 @@ def delete(schedule_id):
         flash(_('Access denied'), 'error')
         return redirect(url_for('maintenance.index'))
 
-    _record_completion(schedule)
+    record_completion(schedule, current_user.id)
     name = schedule.name
     close_open_reminders(schedule)
     db.session.delete(schedule)

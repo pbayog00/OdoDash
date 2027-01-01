@@ -6,6 +6,7 @@
 {% block extra_scripts %}
 <!-- Chart.js - Needed for timeline charts -->
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js" defer></script>
+<script src="{{ url_for('static', filename='js/history-chart.js') }}" defer></script>
 {% endblock %}
 
 {% block content %}
@@ -17,6 +18,24 @@
 
 {{ back_link(vehicle.name, url_for('vehicles.view', vehicle_id=vehicle.id)) }}
 {{ page_header(_('Service Timeline'), subtitle=_('Complete history of fuel, expenses, and charging')) }}
+
+{% if history.consumption or history.events %}
+{%- set history_labels = {'consumption': _('Consumption'), 'repairs': _('Repairs'), 'maintenance': _('Maintenance'), 'other': _('Other Expenses')} -%}
+<section class="ds-card" aria-labelledby="history-chart-title" data-history-chart>
+    <div class="ds-card__header history-head">
+        <h2 class="ds-card__title" id="history-chart-title">{{ _('Consumption and work done') }}</h2>
+        <div class="ds-segmented" role="group" aria-label="{{ _('Period') }}">
+            <button type="button" class="ds-segmented__item" data-history-months="12" aria-pressed="true">{{ _('12 months') }}</button>
+            <button type="button" class="ds-segmented__item" data-history-months="0" aria-pressed="false">{{ _('All time') }}</button>
+        </div>
+    </div>
+    <div class="ds-card__body">
+        <div class="price-chart history-chart"><canvas tabindex="0" role="img" aria-labelledby="history-chart-title" aria-describedby="history-chart-detail"></canvas></div>
+        <div class="history-detail" id="history-chart-detail" data-history-detail aria-live="polite">{{ _('Tap a point to see its details.') }}</div>
+    </div>
+    <script type="application/json">{{ dict(history, labels=history_labels)|tojson }}</script>
+</section>
+{% endif %}
 
 <section class="ds-card" aria-labelledby="cost-chart-title">
     <div class="ds-card__header"><h2 class="ds-card__title" id="cost-chart-title">{{ _('Monthly Costs') }}</h2></div>

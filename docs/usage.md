@@ -191,6 +191,37 @@ Export → Scheduled Backups**: daily or weekly, keeping the newest 1 to 30 copi
 
 Imports from Hammond and Fuelly live in the same place.
 
+### Moving from May
+
+1. In May, export a full backup (ZIP). In OdoDash, restore it under Import &
+   Restore.
+2. The ZIP leaves some things out: notes, mileage allowances, trip templates and
+   engine-hour intervals. Others are in it but have no place of their own here.
+   Bring them over from May's data folder (the one with `may.db`). Stop May
+   first, then look at what would be added:
+
+   ```bash
+   docker cp /path/to/may-data ododash:/tmp/may-data
+   docker exec ododash flask import-may /tmp/may-data --user <username> --dry-run
+   ```
+
+   Run it again without `--dry-run` to add it. It never changes May's data, and
+   running it twice adds nothing twice.
+
+| In May | Here |
+| --- | --- |
+| Notes, mileage allowances, trip templates, engine-hour intervals | The same |
+| Odometer readings | Notes with the reading |
+| Fuel grade, discount amount, foreign currency | Notes of the fill-up |
+| Charging: end date, partial, missed | Notes of the session |
+| Tread depths and limits | Notes of the tire set |
+| Garage and custodian names | Notes of the vehicle |
+
+Garage members and their access do not come over; share the vehicles again. An
+odometer reading kept as a note does not count towards reminders by distance:
+the next fill-up does. The command reads SQLite, which May uses by default, not
+PostgreSQL.
+
 ## Good to know
 
 From v0.44.0, leave the fuel odometer field blank when the reading was not

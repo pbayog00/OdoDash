@@ -12,6 +12,10 @@ This file starts at 0.28.0. Notes for earlier releases are on the
 
 ### Added
 
+- The Timeline page opens with a combined chart: consumption as a line, with repairs and services placed on it and other expenses along the bottom. Tap a point, or use the arrow keys, to see its date, cost, reading and notes under the chart. Shows the last 12 months or all time.
+- AI agents can connect over MCP at `/mcp`: they can read the whole logbook and, with a read and write key, add, edit, complete and delete records. Each agent gets its own key under Settings → API → AI agents, and everything it changes is listed there with the values before and after. An agent key also works on API v1. See [the setup](docs/integrations.md#ai-agents-mcp).
+- API v1 covers maintenance schedules, reminders, parts and notes, can complete maintenance and reminders, and has a summary and a combined history for each vehicle.
+- `flask import-may` adds what May's backup leaves out (notes, mileage allowances, trip templates, engine-hour intervals) and keeps May's details that have no field here as notes. See [Moving from May](docs/usage.md#moving-from-may).
 - Tags on fuel logs, to record what a fill-up was for: Vacation, Business, Yosemite 2026, or any name you choose, several per fill-up (#88). Type them comma-separated on the fuel form or tap one already used on your vehicles; the fuel list shows them beside each fill-up. On a shared vehicle everyone sees the same tags, and anyone who can edit the fill-up can change them. Full backups include tags, and a restore brings them back. New tables `tags` and `fuel_log_tags`; `tags` is not fuel-specific, so other records can be tagged later.
 
 ### Changed
