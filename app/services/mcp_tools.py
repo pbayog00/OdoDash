@@ -14,6 +14,7 @@ from app.models import (
     CHARGER_TYPES, EXPENSE_CATEGORIES, FUEL_TYPES, MAINTENANCE_GROUPS,
     MAINTENANCE_PART_TYPES, TRIP_PURPOSES,
 )
+from app.routes.api_attachments import ATTACHMENT_FIELDS
 from app.routes.api_records import (
     COMPLETION_FIELDS, Field, MAX_LIMIT, RESOURCES, ApiError, Resource, choice, day,
     flag, number, text,
@@ -103,6 +104,8 @@ INSTRUCTIONS = (
     'everything that happened to it. '
     'Dates are YYYY-MM-DD. Odometer readings, volumes and money are in the units that '
     'get_vehicle_summary reports, so convert before adding a record in another unit. '
+    'Receipts and invoices belong to an expense. Files do not travel over MCP: send them over '
+    'HTTP to this server with the same key, as list_attachments explains. '
     'Every change is written down under the name of the key in use.'
 )
 
@@ -182,6 +185,13 @@ def _update(arguments):
     return 'PATCH', f'/api/v1/{kind}/{_id(arguments, "record_id")}', changes
 
 
+def _update_attachment(arguments):
+    path = f'/api/v1/attachments/{_id(arguments, "attachment_id")}'
+    if not arguments:
+        raise ApiError('Give a name, a description or both')
+    return 'PATCH', path, arguments
+
+
 def _add_tool(resource, title):
     def request(arguments):
         path = _vehicle_path(arguments, f'/{resource.name}')
@@ -199,6 +209,7 @@ def _add_tool(resource, title):
 
 _VEHICLE = {'type': 'integer', 'description': 'Vehicle id, from list_vehicles'}
 _RECORD = {'type': 'integer', 'description': 'Record id, from list_records or the tool that added it'}
+_ATTACHMENT = {'type': 'integer', 'description': 'Attachment id, from list_attachments'}
 _RECORD_TYPE = {'type': 'string', 'enum': _TYPES, 'description': 'Kind of record'}
 
 _ADD_HELP = {
@@ -233,7 +244,8 @@ TOOLS = {tool.name: tool for tool in (
          required=['vehicle_id']),
     Tool('list_records', 'List records',
          'The full records of one kind for a vehicle, with their ids. The answer has the total, '
-         'so ask again with a higher offset to get the rest.',
+         'so ask again with a higher offset to get the rest. '
+         'An expense has attachment_count, the number of files it has.',
          {'vehicle_id': _VEHICLE, 'record_type': _RECORD_TYPE,
           'limit': {'type': 'integer', 'minimum': 1, 'maximum': MAX_LIMIT,
                     'description': 'How many to return. 100 if left out'},
@@ -244,6 +256,26 @@ TOOLS = {tool.name: tool for tool in (
         ('fuel', 'Add fill-up'), ('expenses', 'Add expense'), ('charging', 'Add charging session'),
         ('trips', 'Add trip'), ('maintenance', 'Add maintenance schedule'),
         ('reminders', 'Add reminder'), ('parts', 'Add part'), ('notes', 'Add note'))),
+    Tool('list_attachments', 'List attachments',
+         'The receipts and invoices of an expense: name, type, size in bytes and description, not '
+         'the files themselves. Each one has a file_url on this server to GET the file or PUT a new '
+         'one. To attach files, POST multipart/form-data to /api/v1/expenses/{expense_id}/attachments '
+         'with one or more "file" parts and, if you like, a "description". Send the same '
+         'Authorization header as for MCP. png, jpg, jpeg, gif, webp and pdf are accepted.',
+         {'expense_id': {'type': 'integer', 'description': 'Expense id, from list_records or add_expense'}},
+         lambda a: ('GET', f'/api/v1/expenses/{_id(a, "expense_id")}/attachments', None),
+         required=['expense_id']),
+    Tool('update_attachment', 'Edit an attachment',
+         'Change the name or the description shown for a file. The file itself stays as it is.',
+         {'attachment_id': _ATTACHMENT,
+          **{name: field.schema for name, field in ATTACHMENT_FIELDS.items()}},
+         _update_attachment, required=['attachment_id'],
+         writes=True, destructive=True, idempotent=True),
+    Tool('delete_attachment', 'Delete an attachment',
+         'Delete a file from its expense for good. Confirm with the user first.',
+         {'attachment_id': _ATTACHMENT},
+         lambda a: ('DELETE', f'/api/v1/attachments/{_id(a, "attachment_id")}', None),
+         required=['attachment_id'], writes=True, destructive=True),
     Tool('complete_maintenance', 'Complete maintenance',
          "Record that a maintenance schedule's work was done. This starts its next cycle, and with a "
          'cost it also logs the expense.',

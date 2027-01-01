@@ -196,9 +196,10 @@ def test_a_read_only_key_gets_only_tools_that_read(rpc, tool, make_key, sample_v
     key = make_key(can_write=False)
     full = rpc('tools/list')['result']['tools']
     reading = rpc('tools/list', key=key)['result']['tools']
-    assert len(full) == 16
+    assert len(full) == 19
     assert [t['name'] for t in reading] == [
-        'list_vehicles', 'get_vehicle_summary', 'get_vehicle_history', 'list_records']
+        'list_vehicles', 'get_vehicle_summary', 'get_vehicle_history', 'list_records',
+        'list_attachments']
     assert all(t['annotations']['readOnlyHint'] for t in reading)
     # Calling one anyway is refused too.
     assert tool('add_note', ok=False, key=key, vehicle_id=sample_vehicle.id, content='x')['code'] == 'read_only_key'

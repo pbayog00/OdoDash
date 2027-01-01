@@ -1,9 +1,6 @@
-import os
-import uuid
 from datetime import date, datetime
 from flask import Blueprint, render_template, redirect, url_for, flash, request, current_app
 from flask_login import login_required, current_user
-from werkzeug.utils import secure_filename
 from flask_babel import gettext as _, lazy_gettext as _l
 from sqlalchemy import extract, func
 from app import db
@@ -13,8 +10,8 @@ from app.models import (Vehicle, Expense, Attachment, MaintenanceSchedule, Remin
 from app.routes.reminders import complete_reminder
 from app.services.maintenance_reminders import sync_schedule
 from app.routes.log_helpers import move_to_posted_vehicle
-from app.security import get_safe_redirect_url
-from app.services.uploads import remove_unused_upload
+from app.security import get_safe_redirect_url, validate_file_upload
+from app.services.uploads import extension_of, remove_unused_upload, store_upload
 from app.services.record_deletion import delete_expense, delete_expenses
 from app.services.bulk_changes import edit_expenses
 from app.routes import bulk as bulk_actions
@@ -22,10 +19,6 @@ from app.routes import bulk as bulk_actions
 bp = Blueprint('expenses', __name__, url_prefix='/expenses')
 
 ALLOWED_EXTENSIONS = {'png', 'jpg', 'jpeg', 'gif', 'webp', 'pdf'}
-
-
-def allowed_file(filename):
-    return '.' in filename and filename.rsplit('.', 1)[1].lower() in ALLOWED_EXTENSIONS
 
 
 def parse_optional_float(value):
@@ -36,31 +29,36 @@ def parse_optional_float(value):
     return parse_decimal(value)
 
 
-def _save_attachments(expense, files):
+def _save_attachments(expense, files, descriptions=(), written=None):
     """Save uploaded receipts against an expense (#234).
 
-    Accepts any number of files, ignores empty file inputs, and returns the
-    names of the files skipped because of a disallowed extension so the
-    caller can tell the user rather than dropping them silently.
+    Accepts any number of files and ignores empty file inputs. Returns the new
+    attachments, and the names of the files skipped because their type is not
+    allowed or their content is something else, so the caller can tell the user
+    rather than dropping them silently. ``written`` is for ``store_upload``.
     """
-    skipped = []
-    for file in files:
+    saved, skipped = [], []
+    for position, file in enumerate(files):
         if not file or not file.filename:
             continue
-        if not allowed_file(file.filename):
+        if not validate_file_upload(file, ALLOWED_EXTENSIONS)[0]:
             skipped.append(file.filename)
             continue
 
-        filename = f"{uuid.uuid4().hex}_{secure_filename(file.filename)}"
-        file.save(os.path.join(current_app.config['UPLOAD_FOLDER'], filename))
-
-        db.session.add(Attachment(
+        filename, size = store_upload(current_app.config['UPLOAD_FOLDER'], file, written)
+        extension = extension_of(file.filename)
+        stem = file.filename[:-len(extension) - 1]
+        attachment = Attachment(
             filename=filename,
-            original_filename=file.filename,
-            file_type=file.filename.rsplit('.', 1)[1].lower(),
-            expense_id=expense.id
-        ))
-    return skipped
+            original_filename=f'{stem[:254 - len(extension)]}.{extension}',
+            file_type=extension,
+            file_size=size,
+            description=descriptions[position] if position < len(descriptions) else None,
+            expense=expense,
+        )
+        db.session.add(attachment)
+        saved.append(attachment)
+    return saved, skipped
 
 
 def _flash_skipped_attachments(skipped):
@@ -334,7 +332,7 @@ def new():
         db.session.commit()
 
         # Handle attachment uploads (one or more)
-        skipped = _save_attachments(expense, request.files.getlist('attachment'))
+        _saved, skipped = _save_attachments(expense, request.files.getlist('attachment'))
         db.session.commit()
         _flash_skipped_attachments(skipped)
 
@@ -406,7 +404,7 @@ def edit(expense_id):
         move_to_posted_vehicle(expense, vehicles)
 
         # Handle attachment uploads (one or more)
-        skipped = _save_attachments(expense, request.files.getlist('attachment'))
+        _saved, skipped = _save_attachments(expense, request.files.getlist('attachment'))
 
         db.session.commit()
         _flash_skipped_attachments(skipped)

@@ -6,10 +6,11 @@ from app import db
 from app.models import Attachment, Expense, Vehicle, EXPENSE_CATEGORIES
 
 
-def _upload(filename, content=b'fake-image-bytes'):
-    """Build a file tuple for a multipart POST."""
-    return (io.BytesIO(content), filename)
+CONTENT = {'pdf': b'%PDF-1.4 test', 'jpg': b'\xff\xd8\xff\xe0 test', 'png': b'\x89PNG\r\n\x1a\n test'}
 
+
+def _upload(name):
+    return (io.BytesIO(CONTENT.get(name.rsplit('.', 1)[1], b'test data')), name)
 
 class TestExpenseIndex:
     def test_index_requires_auth(self, client):
@@ -221,6 +222,15 @@ class TestExpenseAttachments:
         assert len(attachments) == 1
         assert attachments[0].original_filename == 'single.pdf'
         assert attachments[0].file_type == 'pdf'
+        assert attachments[0].file_size == len(CONTENT['pdf'])
+
+    def test_content_that_is_something_else_is_skipped(self, auth_client, sample_expense):
+        resp = auth_client.post(f'/expenses/{sample_expense.id}/edit', data={
+            'date': '2024-01-20', 'category': 'maintenance', 'description': 'Oil change',
+            'cost': '75.00', 'attachment': (io.BytesIO(b'<html></html>'), 'page.pdf'),
+        }, content_type='multipart/form-data', follow_redirects=True)
+        assert b'page.pdf' in resp.data
+        assert sample_expense.attachments.count() == 0
 
     def test_disallowed_extension_is_skipped_and_reported(self, auth_client, sample_vehicle):
         resp = auth_client.post('/expenses/new', data={

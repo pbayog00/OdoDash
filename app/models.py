@@ -1671,8 +1671,11 @@ class Expense(db.Model):
     attachments = db.relationship('Attachment', backref='expense', lazy='dynamic',
                                   cascade='all, delete-orphan')
 
-    def to_dict(self):
-        """Serialize expense to dictionary for API"""
+    def to_dict(self, attachment_count=None):
+        """Serialize expense to dictionary for API
+
+        A list passes the number of attachments, to save a query for each.
+        """
         return {
             'id': self.id,
             'vehicle_id': self.vehicle_id,
@@ -1685,6 +1688,8 @@ class Expense(db.Model):
             'odometer': self.odometer,
             'vendor': self.vendor,
             'notes': self.notes,
+            'attachment_count': (self.attachments.count() if attachment_count is None
+                                 else attachment_count),
             'created_at': self.created_at.isoformat() if self.created_at else None
         }
 
@@ -1704,6 +1709,19 @@ class Attachment(db.Model):
 
     description = db.Column(db.String(200))
     created_at = db.Column(db.DateTime, default=utcnow)
+
+    def to_dict(self):
+        """Serialize the attachment of an expense for the API"""
+        return {
+            'id': self.id,
+            'expense_id': self.expense_id,
+            'name': self.original_filename,
+            'description': self.description,
+            'file_type': self.file_type,
+            'file_size': self.file_size,
+            'file_url': f'/api/v1/attachments/{self.id}/file',
+            'created_at': self.created_at.isoformat() if self.created_at else None
+        }
 
 
 class VehicleSpec(db.Model):

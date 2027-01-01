@@ -11,14 +11,14 @@ from flask import has_request_context, request
 from sqlalchemy import event, inspect
 
 from app import db
-from app.models import AgentChange, Vehicle
+from app.models import AgentChange, Attachment, Vehicle
 from app.utils import utcnow
 
 # Bookkeeping that says nothing about what the agent did.
 SKIPPED_FIELDS = {'id', 'user_id', 'owner_id', 'vehicle_id', 'created_at', 'updated_at'}
 
 # Where a record keeps the words a person knows it by, best first.
-LABEL_FIELDS = ('title', 'name', 'description', 'content', 'station', 'purpose', 'location')
+LABEL_FIELDS = ('title', 'name', 'original_filename', 'description', 'content', 'station', 'purpose', 'location')
 
 
 def _plain(value, column):
@@ -38,6 +38,16 @@ def _label(record):
         if value:
             return str(value)[:200]
     return None
+
+
+def _vehicle_id(record):
+    if isinstance(record, Vehicle):
+        return record.id
+    if isinstance(record, Attachment) and record.vehicle_id is None:
+        # A receipt knows its vehicle only through the record it belongs to.
+        parent = record.expense or record.fuel_log
+        return parent.vehicle_id if parent else None
+    return record.vehicle_id
 
 
 def _changes(record, action):
@@ -75,14 +85,13 @@ def _note_agent_changes(session, flush_context):
             changes = _changes(record, action)
             if action == 'update' and not changes:
                 continue
-            is_vehicle = isinstance(record, Vehicle)
             rows.append({
                 'user_id': key['user_id'],
                 'key_name': key['name'],
                 'action': action,
                 'record_type': record.__tablename__,
                 'record_id': record.id,
-                'vehicle_id': record.id if is_vehicle else record.vehicle_id,
+                'vehicle_id': _vehicle_id(record),
                 'label': _label(record),
                 'changes': json.dumps(changes, ensure_ascii=False),
                 'created_at': utcnow(),

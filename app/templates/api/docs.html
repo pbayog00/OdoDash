@@ -447,7 +447,7 @@
             </div>
 
             <!-- Get/Update/Delete Expense -->
-            <div>
+            <div class="api-endpoint">
                 <div class="api-endpoint__body">
                     <div class="api-endpoint__line">
                         <span class="api-method api-method--get">GET</span>
@@ -455,7 +455,66 @@
                         <span class="api-method api-method--delete">DELETE</span>
                         <code class="api-path">/expenses/{id}</code>
                     </div>
-                    <p class="api-p">Get, update, or delete a specific expense</p>
+                    <p class="api-p">Get, update, or delete a specific expense. <code>attachment_count</code> is the number of files it has.</p>
+                </div>
+            </div>
+
+            <!-- Expense attachments -->
+            <div class="api-endpoint">
+                <div class="api-endpoint__body">
+                    <div class="api-endpoint__line">
+                        <span class="api-method api-method--get">GET</span>
+                        <code class="api-path">/expenses/{id}/attachments</code>
+                    </div>
+                    <p class="api-p">List the files attached to an expense: <code>id</code>, <code>name</code>, <code>description</code>, <code>file_type</code>, <code>file_size</code> in bytes and <code>file_url</code>.</p>
+                </div>
+            </div>
+
+            <div class="api-endpoint">
+                <div class="api-endpoint__body">
+                    <div class="api-endpoint__line">
+                        <span class="api-method api-method--post">POST</span>
+                        <code class="api-path">/expenses/{id}/attachments</code>
+                    </div>
+                    <p class="api-p">Attach files, sent as <code>multipart/form-data</code> in one or more <code>file</code> parts. <code>description</code> is optional: send one for all the files, or one for each in the same order. Accepts png, jpg, jpeg, gif, webp and pdf, and checks the content too. If one file is refused, none is saved.</p>
+
+                    <h4 class="api-h4">Example</h4>
+                    <div class="api-code">
+<pre><code>curl -H "Authorization: Bearer YOUR_API_KEY" \
+  -F "file=@invoice.pdf" -F "description=Clutch" \
+  {{ request.host_url }}api/v1/expenses/42/attachments</code></pre>
+                    </div>
+                </div>
+            </div>
+
+            <div class="api-endpoint">
+                <div class="api-endpoint__body">
+                    <div class="api-endpoint__line">
+                        <span class="api-method api-method--put">PATCH</span>
+                        <code class="api-path">/attachments/{id}</code>
+                    </div>
+                    <p class="api-p">Change the <code>name</code> or <code>description</code> shown for a file, sent as JSON. The name always ends in the extension of the real file type.</p>
+                </div>
+            </div>
+
+            <div class="api-endpoint">
+                <div class="api-endpoint__body">
+                    <div class="api-endpoint__line">
+                        <span class="api-method api-method--get">GET</span>
+                        <span class="api-method api-method--put">PUT</span>
+                        <code class="api-path">/attachments/{id}/file</code>
+                    </div>
+                    <p class="api-p">Download the file, or put another in its place with one <code>file</code> part. The attachment keeps its id, name and description.</p>
+                </div>
+            </div>
+
+            <div>
+                <div class="api-endpoint__body">
+                    <div class="api-endpoint__line">
+                        <span class="api-method api-method--delete">DELETE</span>
+                        <code class="api-path">/attachments/{id}</code>
+                    </div>
+                    <p class="api-p">Delete the attachment, and its file unless another record uses it</p>
                 </div>
             </div>
         </div>
