@@ -33,9 +33,15 @@ Track every fill-up with:
 - Each fuel is measured on its own: consumption figures, averages and the consumption trend chart count only the logs of that fuel type, so an AdBlue refill on a diesel never lands in the diesel L/100km. Logs recorded before the fuel type selector existed count as the vehicle's own fuel type.
 - "AdBlue/DEF" is available as a vehicle's secondary fuel type, for the fluid a diesel tracks alongside its fuel. It is an exhaust additive rather than a fuel, so it is not offered as a vehicle's own fuel type and counts as no tailpipe CO2.
 - The fuel log list shows the fuel type of each entry
+- Tags for what a fill-up was for, such as Vacation, Business or Yosemite 2026, several per fill-up. Type them on the fuel form separated by commas, or tap one already in use on your vehicles. A tag belongs to the fill-up rather than to whoever added it: everyone who can see the vehicle sees the same tags, and anyone who can edit the fill-up can change them. "vacation" and "Vacation" are the same tag, shown the way it was first written. Full backups include tags; the CSV and JSON exports and the API do not yet.
 - Optional sales tax paid on the fill-up (VAT, GST/HST/PST, or whatever applies where you are), entered as the amount shown on the receipt and treated as part of the total cost rather than added to it. Where more than one tax applies, enter the sum. The fuel log list totals it by calendar year, each fill-up's tax is shown under its cost, and the figures appear in the vehicle PDF report, the CSV and JSON exports and the API. Quick entry mode does not ask for it, so a fill-up logged that way records no tax and the yearly total will be short by that amount; edit the log afterwards to add it.
 
 Saving a fuel log returns you to the fuel log list, unless you started from a vehicle page, in which case you go back to that vehicle. Deleting one does the same: from the fuel log list you stay on the list, from a vehicle page you return to that vehicle. Notes behave the same way.
+
+#### Log an AdBlue refill
+
+1. Edit your diesel vehicle. Keep **Fuel Type** set to **Diesel**, set **Secondary Fuel Type** to **AdBlue/DEF**, and save.
+2. Go to **Fuel Logs → Add Fuel Log** and choose the vehicle. Select **AdBlue/DEF** under **Fuel Type**, enter the AdBlue amount and cost, and save the refill.
 
 #### Dual-fuel vehicles (petrol + LPG)
 Give the vehicle a secondary fuel type and each fill-up gets a **Fuel Type**
@@ -142,10 +148,15 @@ Save your favorite stations:
 ## Notifications
 Configure your preferred notification method:
 - **Email**: SMTP server configuration (admin)
-- **ntfy**: Free push notifications via ntfy.sh or self-hosted. A server on your home network (for example `http://192.168.1.20`) works; `localhost` and link-local addresses are refused
+- **ntfy**: Free push notifications via ntfy.sh or a self-hosted server. Access tokens require HTTPS
 - **Pushover**: iOS/Android push notifications
-- **Gotify**: Your own Gotify server. Enter its address and an application token. A server on your home network may use `http://`; anywhere else the address must be `https://`, because the token is sent with every message
+- **Gotify**: Your own Gotify server. Enter its address and an application token. Private LAN destinations may use plain HTTP. Shared CGNAT addresses (100.64.0.0/10) and public addresses require HTTPS
 - **Webhook**: HTTP POST for Home Assistant, Discord, Slack, etc. The address must be a public one: private and local addresses are refused
+
+Only administrators can send ntfy or Gotify notifications to private network
+destinations. Loopback and link-local destinations are blocked for all accounts.
+ntfy, Gotify, webhook, and Pushover notifications connect directly to their
+destination.
 
 ## Scheduled Backups
 An administrator can have backups made automatically under **Settings → Import /

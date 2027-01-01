@@ -16,6 +16,23 @@ This file starts at 0.28.0. Notes for earlier releases are on the
 - AI agents can connect over MCP at `/mcp`: they can read the whole logbook and, with a read and write key, add, edit, complete and delete records. Each agent gets its own key under Settings → API → AI agents, and everything it changes is listed there with the values before and after. An agent key also works on API v1. See [the setup](docs/integrations.md#ai-agents-mcp).
 - API v1 covers maintenance schedules, reminders, parts and notes, can complete maintenance and reminders, and has a summary and a combined history for each vehicle.
 - `flask import-may` adds what May's backup leaves out (notes, mileage allowances, trip templates, engine-hour intervals) and keeps May's details that have no field here as notes. See [Moving from May](docs/usage.md#moving-from-may).
+- Tags on fuel logs, to record what a fill-up was for: Vacation, Business, Yosemite 2026, or any name you choose, several per fill-up (#88). Type them comma-separated on the fuel form or tap one already used on your vehicles; the fuel list shows them beside each fill-up. On a shared vehicle everyone sees the same tags, and anyone who can edit the fill-up can change them. Full backups include tags, and a restore brings them back. New tables `tags` and `fuel_log_tags`; `tags` is not fuel-specific, so other records can be tagged later.
+
+### Changed
+
+- The vehicle form now shows **Tank Capacity** in your account's volume unit (`L`, `gal`, or `US gal`), switches to **Battery Capacity (kWh)** for electric vehicles, offers **Secondary Tank Capacity** when both fuel selectors use liquid/gaseous fuels (such as Petrol + Mid-grade petrol, Petrol + LPG, or Diesel + AdBlue), offers **Secondary Battery Capacity (kWh)** when both fuel selectors are electric/hybrid (e.g. a hybrid or EV carrying an auxiliary power station), places each capacity input beneath its matching fuel selector, and offers both tank and battery capacity for hybrids and plug-in hybrids. **Run the database migration on upgrade**: it adds `secondary_tank_capacity` and `secondary_battery_capacity` to vehicles.
+
+### Fixed
+
+- The fuel log form calculates a missing volume from the unit price and total cost, including any per-unit discount.
+- Annual Mileage uses odometer readings from fuel logs, trips, charging sessions, and expenses through today (#94).
+
+## [0.59.1] - 2026-12-28
+
+### Security
+
+- Fixed server-side request forgery (SSRF) in HTTP notifications. Connections use verified destination addresses on every request and redirect. Only admins can send ntfy or Gotify notifications to private network addresses. Gotify requires HTTPS on shared CGNAT addresses. Reported by @ucsurf.
+- Fixed an open redirect after password and single sign-on logins. Invalid or external return addresses now lead to the user's configured start page. Reported by @dutchteaa.
 
 ## [0.59.0] - 2026-12-24
 

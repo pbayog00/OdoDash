@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-28 00:50+0000\n"
+"POT-Creation-Date: 2027-01-01 12:25+0000\n"
 "PO-Revision-Date: 2026-02-17 20:56+0000\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: sv <LL@li.org>\n"
@@ -18,43 +18,43 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "Generated-By: Babel 2.19.0\n"
 
-#: app/models.py:62
+#: app/models.py:63
 msgid "Editor"
 msgstr "Redigerare"
 
-#: app/models.py:63
+#: app/models.py:64
 msgid "Contributor"
 msgstr "Bidragsgivare"
 
-#: app/models.py:64
+#: app/models.py:65
 msgid "Viewer"
 msgstr "Läsare"
 
-#: app/models.py:68
+#: app/models.py:69
 msgid "Full access to the vehicles and data this account can see."
 msgstr "Full åtkomst till fordonen och data som det här kontot kan se."
 
-#: app/models.py:69
+#: app/models.py:70
 msgid ""
 "Can record fuel fill-ups and charging sessions. Everything else is read-"
 "only."
 msgstr "Kan registrera tankningar och laddningar. Allt annat är skrivskyddat."
 
-#: app/models.py:70
+#: app/models.py:71
 msgid "Read-only. Can see the data but cannot change anything."
 msgstr "Skrivskyddad. Kan se data men inte ändra något."
 
-#: app/models.py:238 app/templates/auth/_user_list.html:15
+#: app/models.py:246 app/templates/auth/_user_list.html:15
 #: app/templates/auth/create_user.html:47 app/templates/auth/edit_user.html:31
 msgid "Administrator"
 msgstr "Administratör"
 
-#: app/models.py:545 app/templates/bulk/_review.html:107
+#: app/models.py:555 app/templates/bulk/_review.html:107
 #: app/templates/maintenance/form.html:113
 msgid "Engine hours"
 msgstr "Motortimmar"
 
-#: app/models.py:546 app/templates/charging/_log.html:41
+#: app/models.py:556 app/templates/charging/_log.html:41
 #: app/templates/charging/form.html:101 app/templates/dashboard.html:184
 #: app/templates/dashboard.html:214 app/templates/expenses/form.html:71
 #: app/templates/fuel/_quick_form.html:33 app/templates/fuel/form.html:81
@@ -68,11 +68,11 @@ msgstr "Motortimmar"
 msgid "Odometer"
 msgstr "Mätarställning"
 
-#: app/models.py:551 app/models.py:1837 app/templates/trips/form.html:153
+#: app/models.py:561 app/models.py:1948 app/templates/trips/form.html:153
 msgid "Hours"
 msgstr "Timmar"
 
-#: app/models.py:552 app/templates/allowance/form.html:36
+#: app/models.py:562 app/templates/allowance/form.html:36
 #: app/templates/allowance/index.html:52
 #: app/templates/auth/settings/_units.html:33 app/templates/trips/form.html:86
 #: app/templates/trips/form.html:153 app/templates/trips/index.html:82
@@ -80,72 +80,72 @@ msgstr "Timmar"
 msgid "Distance"
 msgstr "Avstånd"
 
-#: app/models.py:1783
+#: app/models.py:1894
 msgid "Front Tire Size"
 msgstr "Däckstorlek fram"
 
-#: app/models.py:1784
+#: app/models.py:1895
 msgid "Rear Tire Size"
 msgstr "Däckstorlek bak"
 
-#: app/models.py:1785
+#: app/models.py:1896
 msgid "Wheel Size"
 msgstr "Hjulstorlek"
 
-#: app/models.py:1786
+#: app/models.py:1897
 msgid "Engine Oil Type"
 msgstr "Motoroljetyp"
 
-#: app/models.py:1787
+#: app/models.py:1898
 msgid "Oil Capacity"
 msgstr "Oljevolym"
 
-#: app/models.py:1788
+#: app/models.py:1899
 msgid "Coolant Type"
 msgstr "Kylvätsketyp"
 
-#: app/models.py:1789
+#: app/models.py:1900
 msgid "Front Wiper Size"
 msgstr "Torkarbladsstorlek fram"
 
-#: app/models.py:1790
+#: app/models.py:1901
 msgid "Rear Wiper Size"
 msgstr "Torkarbladsstorlek bak"
 
-#: app/models.py:1791
+#: app/models.py:1902
 msgid "Battery Type"
 msgstr "Batterityp"
 
-#: app/models.py:1792
+#: app/models.py:1903
 msgid "Spark Plug Type"
 msgstr "Tändstiftstyp"
 
-#: app/models.py:1793
+#: app/models.py:1904
 msgid "Air Filter Part #"
 msgstr "Luftfilter artikelnr"
 
-#: app/models.py:1794
+#: app/models.py:1905
 msgid "Cabin Filter Part #"
 msgstr "Kupéfilter artikelnr"
 
-#: app/models.py:1795
+#: app/models.py:1906
 msgid "Front Brake Pads"
 msgstr "Bromsbelägg fram"
 
-#: app/models.py:1796
+#: app/models.py:1907
 msgid "Rear Brake Pads"
 msgstr "Bromsbelägg bak"
 
-#: app/models.py:1797 app/models.py:2734
+#: app/models.py:1908 app/models.py:2849
 msgid "Transmission Fluid"
 msgstr "Växellådsolja"
 
-#: app/models.py:1798 app/models.py:1945 app/models.py:2014
+#: app/models.py:1909 app/models.py:2056 app/models.py:2125
 #: app/templates/auth/settings/_units.html:62
 msgid "Custom"
 msgstr "Anpassad"
 
-#: app/models.py:1803 app/routes/maintenance.py:81
+#: app/models.py:1914 app/routes/maintenance.py:81
 #: app/templates/auth/settings/_menu.html:6
 #: app/templates/auth/settings/_menu.html:10 app/templates/base.html:546
 #: app/templates/partials/mobile_nav.html:28
@@ -153,425 +153,425 @@ msgstr "Anpassad"
 msgid "Maintenance"
 msgstr "Underhåll"
 
-#: app/models.py:1804 app/templates/timeline/index.html:23
+#: app/models.py:1915 app/templates/timeline/index.html:23
 msgid "Repairs"
 msgstr "Reparationer"
 
-#: app/models.py:1805
+#: app/models.py:1916
 msgid "Inspection"
 msgstr "Besiktning"
 
-#: app/models.py:1806
+#: app/models.py:1917
 msgid "Insurance"
 msgstr "Försäkring"
 
-#: app/models.py:1807
+#: app/models.py:1918
 msgid "Loan Payment"
 msgstr "Lånebetalning"
 
-#: app/models.py:1808 app/models.py:1936
+#: app/models.py:1919 app/models.py:2047
 msgid "Road Tax"
 msgstr "Fordonsskatt"
 
-#: app/models.py:1809 app/templates/auth/settings/_users.html:8
+#: app/models.py:1920 app/templates/auth/settings/_users.html:8
 msgid "Registration"
 msgstr "Registrering"
 
-#: app/models.py:1810
+#: app/models.py:1921
 msgid "Parking"
 msgstr "Parkering"
 
-#: app/models.py:1811
+#: app/models.py:1922
 msgid "Tolls"
 msgstr "Vägtullar"
 
-#: app/models.py:1812
+#: app/models.py:1923
 msgid "Cleaning"
 msgstr "Rengöring"
 
-#: app/models.py:1813
+#: app/models.py:1924
 msgid "Accessories"
 msgstr "Tillbehör"
 
-#: app/models.py:1814 app/models.py:1831 app/models.py:1866 app/models.py:1982
-#: app/models.py:1992 app/models.py:2054 app/models.py:2062 app/models.py:2740
+#: app/models.py:1925 app/models.py:1942 app/models.py:1977 app/models.py:2093
+#: app/models.py:2103 app/models.py:2165 app/models.py:2173 app/models.py:2855
 msgid "Other"
 msgstr "Övrigt"
 
-#: app/models.py:1819
+#: app/models.py:1930
 msgid "Car"
 msgstr "Bil"
 
-#: app/models.py:1820
+#: app/models.py:1931
 msgid "Van"
 msgstr "Skåpbil"
 
-#: app/models.py:1821
+#: app/models.py:1932
 msgid "Motorbike"
 msgstr "Motorcykel"
 
-#: app/models.py:1822
+#: app/models.py:1933
 msgid "Scooter"
 msgstr "Skoter"
 
-#: app/models.py:1823
+#: app/models.py:1934
 msgid "Truck"
 msgstr "Lastbil"
 
-#: app/models.py:1824
+#: app/models.py:1935
 msgid "SUV"
 msgstr "SUV"
 
-#: app/models.py:1825
+#: app/models.py:1936
 msgid "Hatchback"
 msgstr "Halvkombi"
 
-#: app/models.py:1826
+#: app/models.py:1937
 msgid "Station Wagon / Estate"
 msgstr "Kombi"
 
-#: app/models.py:1827
+#: app/models.py:1938
 msgid "Pickup / Ute"
 msgstr "Pickup"
 
-#: app/models.py:1828
+#: app/models.py:1939
 msgid "Tractor"
 msgstr "Traktor"
 
-#: app/models.py:1829
+#: app/models.py:1940
 msgid "ATV/UTV"
 msgstr "ATV/UTV"
 
-#: app/models.py:1830
+#: app/models.py:1941
 msgid "Boat"
 msgstr "Båt"
 
-#: app/models.py:1836
+#: app/models.py:1947
 msgid "Mileage (km/mi)"
 msgstr "Körsträcka (km/mi)"
 
-#: app/models.py:1842 app/templates/auth/settings/_units.html:35
+#: app/models.py:1953 app/templates/auth/settings/_units.html:35
 msgid "Kilometres (km)"
 msgstr "Kilometer (km)"
 
-#: app/models.py:1843 app/templates/auth/settings/_units.html:36
+#: app/models.py:1954 app/templates/auth/settings/_units.html:36
 msgid "Miles (mi)"
 msgstr "Miles (mi)"
 
-#: app/models.py:1848
+#: app/models.py:1959
 msgid "Petrol/Gasoline"
 msgstr "Bensin"
 
-#: app/models.py:1853
+#: app/models.py:1964
 msgid "Mid-grade petrol"
 msgstr "Mellanklassbensin"
 
-#: app/models.py:1854
+#: app/models.py:1965
 msgid "Premium petrol (Octane)"
 msgstr "Premiumbensin (oktan)"
 
-#: app/models.py:1855
+#: app/models.py:1966
 msgid "Diesel"
 msgstr "Diesel"
 
-#: app/models.py:1856
+#: app/models.py:1967
 msgid "Electric"
 msgstr "El"
 
-#: app/models.py:1857
+#: app/models.py:1968
 msgid "Hybrid"
 msgstr "Hybrid"
 
-#: app/models.py:1858
+#: app/models.py:1969
 msgid "Plug-in Hybrid"
 msgstr "Laddhybrid"
 
-#: app/models.py:1859
+#: app/models.py:1970
 msgid "LPG"
 msgstr "LPG"
 
-#: app/models.py:1860
+#: app/models.py:1971
 msgid "CNG"
 msgstr "CNG"
 
-#: app/models.py:1861
+#: app/models.py:1972
 msgid "Hydrogen"
 msgstr "Vätgas"
 
-#: app/models.py:1862
+#: app/models.py:1973
 msgid "E85/Flex Fuel"
 msgstr "E85/flexbränsle"
 
-#: app/models.py:1865
+#: app/models.py:1976
 msgid "AdBlue/DEF"
 msgstr "AdBlue/DEF"
 
-#: app/models.py:1933
+#: app/models.py:2044
 msgid "MOT/Inspection"
 msgstr "MOT/besiktning"
 
-#: app/models.py:1934
+#: app/models.py:2045
 msgid "Service Due"
 msgstr "Service förfaller"
 
-#: app/models.py:1935
+#: app/models.py:2046
 msgid "Insurance Renewal"
 msgstr "Förnyelse av försäkring"
 
-#: app/models.py:1937
+#: app/models.py:2048
 msgid "Registration Renewal"
 msgstr "Förnyelse av registrering"
 
-#: app/models.py:1938 app/models.py:2046
+#: app/models.py:2049 app/models.py:2157
 msgid "Tax Token"
 msgstr "Skattebevis"
 
-#: app/models.py:1939 app/models.py:2047
+#: app/models.py:2050 app/models.py:2158
 msgid "Fitness Certificate"
 msgstr "Lämplighetsintyg"
 
-#: app/models.py:1940 app/models.py:2048
+#: app/models.py:2051 app/models.py:2159
 msgid "Route Permit"
 msgstr "Ruttillstånd"
 
-#: app/models.py:1941 app/models.py:2049
+#: app/models.py:2052 app/models.py:2160
 msgid "Driving Licence"
 msgstr "Körkort"
 
-#: app/models.py:1942
+#: app/models.py:2053
 msgid "Warranty Expiry"
 msgstr "Garanti går ut"
 
-#: app/models.py:1943
+#: app/models.py:2054
 msgid "Tire Change"
 msgstr "Däckbyte"
 
-#: app/models.py:1944 app/models.py:1997
+#: app/models.py:2055 app/models.py:2108
 msgid "Oil Change"
 msgstr "Oljebyte"
 
-#: app/models.py:1968
+#: app/models.py:2079
 msgid "No Repeat"
 msgstr "Ingen upprepning"
 
-#: app/models.py:1969
+#: app/models.py:2080
 msgid "Day(s)"
 msgstr "Dag(ar)"
 
-#: app/models.py:1970
+#: app/models.py:2081
 msgid "Week(s)"
 msgstr "Vecka(or)"
 
-#: app/models.py:1971
+#: app/models.py:2082
 msgid "Month(s)"
 msgstr "Månad(er)"
 
-#: app/models.py:1972
+#: app/models.py:2083
 msgid "Year(s)"
 msgstr "År"
 
-#: app/models.py:1977
+#: app/models.py:2088
 msgid "Business"
 msgstr "Tjänst"
 
-#: app/models.py:1978
+#: app/models.py:2089
 msgid "Personal"
 msgstr "Privat"
 
-#: app/models.py:1979
+#: app/models.py:2090
 msgid "Commute"
 msgstr "Pendling"
 
-#: app/models.py:1980
+#: app/models.py:2091
 msgid "Medical"
 msgstr "Sjukvård"
 
-#: app/models.py:1981
+#: app/models.py:2092
 msgid "Charity"
 msgstr "Välgörenhet"
 
-#: app/models.py:1987
+#: app/models.py:2098
 msgid "Home Charging"
 msgstr "Hemmaladdning"
 
-#: app/models.py:1988
+#: app/models.py:2099
 msgid "Level 1"
 msgstr "Nivå 1"
 
-#: app/models.py:1989
+#: app/models.py:2100
 msgid "Level 2"
 msgstr "Nivå 2"
 
-#: app/models.py:1990
+#: app/models.py:2101
 msgid "DC Fast Charge"
 msgstr "DC-snabbladdning"
 
-#: app/models.py:1991
+#: app/models.py:2102
 msgid "Tesla Supercharger"
 msgstr "Tesla Supercharger"
 
-#: app/models.py:1998 app/models.py:2726
+#: app/models.py:2109 app/models.py:2841
 msgid "Oil Filter"
 msgstr "Oljefilter"
 
-#: app/models.py:1999 app/models.py:2727
+#: app/models.py:2110 app/models.py:2842
 msgid "Air Filter"
 msgstr "Luftfilter"
 
-#: app/models.py:2000
+#: app/models.py:2111
 msgid "Cabin/Pollen Filter"
 msgstr "Kupé-/pollenfilter"
 
-#: app/models.py:2001 app/models.py:2728
+#: app/models.py:2112 app/models.py:2843
 msgid "Fuel Filter"
 msgstr "Bränslefilter"
 
-#: app/models.py:2002
+#: app/models.py:2113
 msgid "Spark Plugs"
 msgstr "Tändstift"
 
-#: app/models.py:2003
+#: app/models.py:2114
 msgid "Brake Pads"
 msgstr "Bromsbelägg"
 
-#: app/models.py:2004 app/models.py:2732
+#: app/models.py:2115 app/models.py:2847
 msgid "Brake Fluid"
 msgstr "Bromsvätska"
 
-#: app/models.py:2005
+#: app/models.py:2116
 msgid "Coolant Flush"
 msgstr "Byte av kylvätska"
 
-#: app/models.py:2006
+#: app/models.py:2117
 msgid "Transmission Service"
 msgstr "Växellådsservice"
 
-#: app/models.py:2007
+#: app/models.py:2118
 msgid "Timing Belt"
 msgstr "Kamrem"
 
-#: app/models.py:2008
+#: app/models.py:2119
 msgid "Serpentine Belt"
 msgstr "Multirem"
 
-#: app/models.py:2009
+#: app/models.py:2120
 msgid "Tire Rotation"
 msgstr "Däckrotation"
 
-#: app/models.py:2010
+#: app/models.py:2121
 msgid "Wheel Alignment"
 msgstr "Hjulinställning"
 
-#: app/models.py:2011
+#: app/models.py:2122
 msgid "Battery Check/Replace"
 msgstr "Batterikontroll/-byte"
 
-#: app/models.py:2012
+#: app/models.py:2123
 msgid "Wiper Blades"
 msgstr "Torkarblad"
 
-#: app/models.py:2013
+#: app/models.py:2124
 msgid "Full Service"
 msgstr "Fullservice"
 
-#: app/models.py:2018 app/models.py:2725
+#: app/models.py:2129 app/models.py:2840
 msgid "Engine Oil"
 msgstr "Motorolja"
 
-#: app/models.py:2019
+#: app/models.py:2130
 msgid "Servicing"
 msgstr "Service"
 
-#: app/models.py:2020 app/services/account_deletion.py:27
+#: app/models.py:2131 app/services/account_deletion.py:27
 #: app/templates/vehicles/view.html:261
 msgid "Parts"
 msgstr "Delar"
 
-#: app/models.py:2043
+#: app/models.py:2154
 msgid "Insurance Policy"
 msgstr "Försäkringsbrev"
 
-#: app/models.py:2044
+#: app/models.py:2155
 msgid "Registration/V5C"
 msgstr "Registreringsbevis/V5C"
 
-#: app/models.py:2045
+#: app/models.py:2156
 msgid "MOT Certificate"
 msgstr "MOT-certifikat"
 
-#: app/models.py:2050
+#: app/models.py:2161
 msgid "Service Record"
 msgstr "Serviceprotokoll"
 
-#: app/models.py:2051
+#: app/models.py:2162
 msgid "Purchase Invoice"
 msgstr "Inköpsfaktura"
 
-#: app/models.py:2052
+#: app/models.py:2163
 msgid "Warranty Document"
 msgstr "Garantidokument"
 
-#: app/models.py:2053
+#: app/models.py:2164
 msgid "Owner's Manual"
 msgstr "Instruktionsbok"
 
-#: app/models.py:2059
+#: app/models.py:2170
 msgid "Summer"
 msgstr "Sommar"
 
-#: app/models.py:2060
+#: app/models.py:2171
 msgid "Winter"
 msgstr "Vinter"
 
-#: app/models.py:2061
+#: app/models.py:2172
 msgid "All Season"
 msgstr "Året runt"
 
-#: app/models.py:2729
+#: app/models.py:2844
 msgid "Cabin Filter"
 msgstr "Kupéfilter"
 
-#: app/models.py:2730
+#: app/models.py:2845
 msgid "Spark Plug"
 msgstr "Tändstift"
 
-#: app/models.py:2731
+#: app/models.py:2846
 msgid "Brake Pad"
 msgstr "Bromsbelägg"
 
-#: app/models.py:2733
+#: app/models.py:2848
 msgid "Coolant"
 msgstr "Kylvätska"
 
-#: app/models.py:2735
+#: app/models.py:2850
 msgid "Battery"
 msgstr "Batteri"
 
-#: app/models.py:2736
+#: app/models.py:2851
 msgid "Tire"
 msgstr "Däck"
 
-#: app/models.py:2737
+#: app/models.py:2852
 msgid "Belt"
 msgstr "Rem"
 
-#: app/models.py:2738
+#: app/models.py:2853
 msgid "Wiper Blade"
 msgstr "Torkarblad"
 
-#: app/models.py:2739
+#: app/models.py:2854
 msgid "Light Bulb"
 msgstr "Glödlampa"
 
-#: app/models.py:3009 app/templates/tires/index.html:68
+#: app/models.py:3124 app/templates/tires/index.html:68
 msgid "All axles"
 msgstr "Alla axlar"
 
-#: app/models.py:3009 app/templates/tires/index.html:69
+#: app/models.py:3124 app/templates/tires/index.html:69
 msgid "Front axle"
 msgstr "Framaxel"
 
-#: app/models.py:3009 app/templates/tires/index.html:70
+#: app/models.py:3124 app/templates/tires/index.html:70
 msgid "Rear axle"
 msgstr "Bakaxel"
 
@@ -579,23 +579,23 @@ msgstr "Bakaxel"
 msgid "Your account does not have permission to change this data."
 msgstr "Ditt konto har inte behörighet att ändra dessa data."
 
-#: app/security.py:104
+#: app/security.py:90
 msgid "Password is required"
 msgstr "Lösenord krävs"
 
-#: app/security.py:107
+#: app/security.py:93
 msgid "Password must be at least 8 characters long"
 msgstr "Lösenordet måste vara minst 8 tecken långt"
 
-#: app/security.py:110
+#: app/security.py:96
 msgid "Password must contain at least one uppercase letter"
 msgstr "Lösenordet måste innehålla minst en versal"
 
-#: app/security.py:113
+#: app/security.py:99
 msgid "Password must contain at least one lowercase letter"
 msgstr "Lösenordet måste innehålla minst en gemen"
 
-#: app/security.py:116
+#: app/security.py:102
 msgid "Password must contain at least one digit"
 msgstr "Lösenordet måste innehålla minst en siffra"
 
@@ -612,7 +612,7 @@ msgid "Key revoked"
 msgstr "Nyckeln har återkallats"
 
 #: app/routes/allowance.py:62 app/routes/expenses.py:281
-#: app/routes/fuel.py:264 app/routes/fuel.py:645 app/routes/notes.py:44
+#: app/routes/fuel.py:271 app/routes/fuel.py:670 app/routes/notes.py:44
 #: app/routes/reminders.py:77 app/routes/tires.py:77 app/routes/trips.py:97
 #: app/templates/fuel/_quick_no_vehicle.html:3
 msgid "Please add a vehicle first"
@@ -625,9 +625,9 @@ msgstr "Lägg till ett fordon först"
 #: app/routes/documents.py:168 app/routes/documents.py:208
 #: app/routes/expenses.py:290 app/routes/expenses.py:381
 #: app/routes/expenses.py:438 app/routes/expenses.py:462
-#: app/routes/expenses.py:467 app/routes/fuel.py:273 app/routes/fuel.py:420
-#: app/routes/fuel.py:576 app/routes/fuel.py:602 app/routes/fuel.py:607
-#: app/routes/fuel.py:657 app/routes/fuel.py:658 app/routes/maintenance.py:213
+#: app/routes/expenses.py:467 app/routes/fuel.py:280 app/routes/fuel.py:434
+#: app/routes/fuel.py:601 app/routes/fuel.py:627 app/routes/fuel.py:632
+#: app/routes/fuel.py:682 app/routes/fuel.py:683 app/routes/maintenance.py:213
 #: app/routes/maintenance.py:262 app/routes/maintenance.py:296
 #: app/routes/notes.py:53 app/routes/notes.py:100 app/routes/notes.py:141
 #: app/routes/reminders.py:85 app/routes/reminders.py:144
@@ -637,15 +637,15 @@ msgstr "Lägg till ett fordon först"
 #: app/routes/tires.py:227 app/routes/tires.py:259 app/routes/tires.py:274
 #: app/routes/trips.py:105 app/routes/trips.py:182 app/routes/trips.py:227
 #: app/routes/trips.py:260 app/routes/trips.py:292 app/routes/trips.py:303
-#: app/routes/trips.py:332 app/routes/vehicles.py:162
-#: app/routes/vehicles.py:327 app/routes/vehicles.py:431
-#: app/routes/vehicles.py:458 app/routes/vehicles.py:509
-#: app/routes/vehicles.py:514 app/routes/vehicles.py:546
-#: app/routes/vehicles.py:551 app/routes/vehicles.py:579
-#: app/routes/vehicles.py:610 app/routes/vehicles.py:629
-#: app/routes/vehicles.py:645 app/routes/vehicles.py:736
-#: app/routes/vehicles.py:816 app/routes/vehicles.py:845
-#: app/routes/vehicles.py:883 app/routes/vehicles.py:921
+#: app/routes/trips.py:332 app/routes/vehicles.py:265
+#: app/routes/vehicles.py:430 app/routes/vehicles.py:549
+#: app/routes/vehicles.py:576 app/routes/vehicles.py:627
+#: app/routes/vehicles.py:632 app/routes/vehicles.py:664
+#: app/routes/vehicles.py:669 app/routes/vehicles.py:697
+#: app/routes/vehicles.py:728 app/routes/vehicles.py:747
+#: app/routes/vehicles.py:763 app/routes/vehicles.py:854
+#: app/routes/vehicles.py:936 app/routes/vehicles.py:965
+#: app/routes/vehicles.py:1003 app/routes/vehicles.py:1041
 msgid "Access denied"
 msgstr "Åtkomst nekad"
 
@@ -667,21 +667,21 @@ msgstr "Milersättning uppdaterad"
 msgid "Mileage allowance deleted successfully"
 msgstr "Milersättning borttagen"
 
-#: app/routes/api.py:2455 app/routes/api.py:2669 app/routes/api.py:2871
+#: app/routes/api.py:2492 app/routes/api.py:2706 app/routes/api.py:2908
 msgid "No file uploaded"
 msgstr "Ingen fil uppladdad"
 
-#: app/routes/api.py:2460 app/routes/api.py:2674 app/routes/api.py:2844
-#: app/routes/api.py:2876 app/routes/documents.py:70
+#: app/routes/api.py:2497 app/routes/api.py:2711 app/routes/api.py:2881
+#: app/routes/api.py:2913 app/routes/documents.py:70
 #: app/routes/documents.py:75
 msgid "No file selected"
 msgstr "Ingen fil vald"
 
-#: app/routes/api.py:2482
+#: app/routes/api.py:2519
 msgid "The uploaded file is not a valid SQLite database."
 msgstr "Den uppladdade filen är inte en giltig SQLite-databas."
 
-#: app/routes/api.py:2487
+#: app/routes/api.py:2524
 msgid ""
 "This does not appear to be a Hammond database — no vehicles, fillups, or "
 "expenses tables found."
@@ -689,7 +689,7 @@ msgstr ""
 "Detta verkar inte vara en Hammond-databas — inga tabeller för fordon, "
 "tankningar eller utgifter hittades."
 
-#: app/routes/api.py:2637
+#: app/routes/api.py:2674
 #, python-format
 msgid ""
 "Hammond import complete: %(vehicles)s vehicles, %(fuel_logs)s fuel logs, "
@@ -698,7 +698,7 @@ msgstr ""
 "Hammond-import slutförd: %(vehicles)s fordon, %(fuel_logs)s tankloggar, "
 "%(expenses)s utgifter importerade."
 
-#: app/routes/api.py:2639
+#: app/routes/api.py:2676
 #, python-format
 msgid ""
 "(%(total_skipped)s records skipped due to errors — check server logs for "
@@ -707,7 +707,7 @@ msgstr ""
 "(%(total_skipped)s poster hoppades över på grund av fel — kontrollera "
 "serverloggarna för detaljer.)"
 
-#: app/routes/api.py:2646
+#: app/routes/api.py:2683
 #, python-format
 msgid ""
 "Import failed due to a database error. Check that the file is a valid "
@@ -716,20 +716,20 @@ msgstr ""
 "Importen misslyckades på grund av ett databasfel. Kontrollera att filen är "
 "en giltig Hammond-databas. Fel: %(error)s"
 
-#: app/routes/api.py:2651 app/routes/api.py:2796 app/routes/api.py:2855
-#: app/routes/api.py:2859 app/routes/api.py:2995 app/routes/api.py:3567
+#: app/routes/api.py:2688 app/routes/api.py:2833 app/routes/api.py:2892
+#: app/routes/api.py:2896 app/routes/api.py:3032 app/routes/api.py:3604
 #, python-format
 msgid "Import failed: %(error)s"
 msgstr "Import misslyckades: %(error)s"
 
-#: app/routes/api.py:2792
+#: app/routes/api.py:2829
 #, python-format
 msgid ""
 "Clarkson import complete: %(vehicles)s vehicles, %(fuel_logs)s fuel logs"
 msgstr ""
 "Clarkson-import slutförd: %(vehicles)s fordon, %(fuel_logs)s tankloggar"
 
-#: app/routes/api.py:2849
+#: app/routes/api.py:2886
 #, python-format
 msgid ""
 "aCar import complete: %(vehicles)s new vehicles, %(fuel)s fuel logs, "
@@ -740,70 +740,70 @@ msgstr ""
 "%(services)s servicetillfällen, %(expenses)s utgifter, %(parts)s delar, "
 "%(reminders)s påminnelser (%(skipped)s hoppades över)"
 
-#: app/routes/api.py:2991
+#: app/routes/api.py:3028
 #, python-format
 msgid ""
 "Fuelly import complete: %(vehicles)s new vehicles, %(fuel_logs)s fuel logs"
 msgstr ""
 "Fuelly-import slutförd: %(vehicles)s nya fordon, %(fuel_logs)s tankloggar"
 
-#: app/routes/api.py:3403
+#: app/routes/api.py:3440
 msgid "Please add a vehicle before importing data."
 msgstr "Lägg till ett fordon innan du importerar data."
 
-#: app/routes/api.py:3416
+#: app/routes/api.py:3453
 msgid "Invalid data type selected."
 msgstr "Ogiltig datatyp vald."
 
-#: app/routes/api.py:3421 app/routes/api.py:3506
+#: app/routes/api.py:3458 app/routes/api.py:3543
 msgid "Vehicle not found."
 msgstr "Fordon hittades inte."
 
-#: app/routes/api.py:3425
+#: app/routes/api.py:3462
 msgid "No CSV file uploaded."
 msgstr "Ingen CSV-fil uppladdad."
 
-#: app/routes/api.py:3444
+#: app/routes/api.py:3481
 msgid "CSV file has no column headers."
 msgstr "CSV-filen har inga kolumnrubriker."
 
-#: app/routes/api.py:3486
+#: app/routes/api.py:3523
 #, python-format
 msgid "Failed to parse CSV file: %(error)s"
 msgstr "Kunde inte tolka CSV-filen: %(error)s"
 
-#: app/routes/api.py:3501
+#: app/routes/api.py:3538
 msgid "Invalid data type."
 msgstr "Ogiltig datatyp."
 
-#: app/routes/api.py:3510
+#: app/routes/api.py:3547
 msgid "CSV file expired. Please upload again."
 msgstr "CSV-filen har gått ut. Ladda upp den igen."
 
-#: app/routes/api.py:3552
+#: app/routes/api.py:3589
 #, python-format
 msgid "CSV import complete: %(count)s %(label)s imported."
 msgstr "CSV-import slutförd: %(count)s %(label)s importerade."
 
-#: app/routes/api.py:3555
+#: app/routes/api.py:3592
 #, python-format
 msgid "%(count)s duplicate(s) skipped."
 msgstr "%(count)s dubbletter hoppades över."
 
-#: app/routes/api.py:3602
+#: app/routes/api.py:3639
 msgid "No backup file uploaded."
 msgstr "Ingen säkerhetskopia har laddats upp."
 
-#: app/routes/api.py:3625
+#: app/routes/api.py:3662
 #, python-format
 msgid "Could not read that backup: %(error)s"
 msgstr "Kunde inte läsa säkerhetskopian: %(error)s"
 
-#: app/routes/api.py:3644
+#: app/routes/api.py:3681
 msgid "The uploaded backup has expired. Please upload it again."
 msgstr "Den uppladdade säkerhetskopian har gått ut. Ladda upp den igen."
 
-#: app/routes/api.py:3657
+#: app/routes/api.py:3694
 #, python-format
 msgid ""
 "Backup restored: %(added)s records added, %(skipped)s already present and "
@@ -812,7 +812,7 @@ msgstr ""
 "Säkerhetskopia återställd: %(added)s poster tillagda, %(skipped)s fanns "
 "redan och lämnades orörda."
 
-#: app/routes/api.py:3665
+#: app/routes/api.py:3702
 #, python-format
 msgid "Restore failed: %(error)s"
 msgstr "Återställningen misslyckades: %(error)s"
@@ -1100,7 +1100,7 @@ msgstr "Dokument uppdaterat"
 msgid "Document \"%(title)s\" deleted"
 msgstr "Dokument \"%(title)s\" borttaget"
 
-#: app/routes/expenses.py:68 app/routes/vehicles.py:490
+#: app/routes/expenses.py:68 app/routes/vehicles.py:608
 #, python-format
 msgid ""
 "These files were not saved because the file type is not supported: %(names)s"
@@ -1123,7 +1123,7 @@ msgstr "Utgift uppdaterad"
 msgid "Expense deleted successfully"
 msgstr "Utgift borttagen"
 
-#: app/routes/expenses.py:474 app/routes/fuel.py:614
+#: app/routes/expenses.py:474 app/routes/fuel.py:639
 msgid "Attachment deleted"
 msgstr "Bilaga borttagen"
 
@@ -1200,54 +1200,54 @@ msgstr "Utgifter flyttade till %(vehicle)s: %(count)s"
 msgid "Expenses deleted: %(count)s"
 msgstr "Borttagna utgifter: %(count)s"
 
-#: app/routes/fuel.py:390
+#: app/routes/fuel.py:403
 msgid "Fuel log added successfully"
 msgstr "Tanklogg tillagd"
 
-#: app/routes/fuel.py:549
+#: app/routes/fuel.py:573
 msgid "Fuel log updated successfully"
 msgstr "Tanklogg uppdaterad"
 
-#: app/routes/fuel.py:581
+#: app/routes/fuel.py:606
 msgid "Fuel log deleted successfully"
 msgstr "Tanklogg borttagen"
 
-#: app/routes/fuel.py:716 app/routes/fuel.py:719
+#: app/routes/fuel.py:741 app/routes/fuel.py:744
 msgid "Fuel log added!"
 msgstr "Tanklogg tillagd!"
 
-#: app/routes/fuel.py:763 app/routes/fuel.py:770 app/routes/fuel.py:772
+#: app/routes/fuel.py:788 app/routes/fuel.py:795 app/routes/fuel.py:797
 #: app/templates/agents/index.html:8
 msgid "Yes"
 msgstr "Ja"
 
-#: app/routes/fuel.py:763 app/routes/fuel.py:770 app/routes/fuel.py:772
+#: app/routes/fuel.py:788 app/routes/fuel.py:795 app/routes/fuel.py:797
 #: app/templates/agents/index.html:8
 msgid "No"
 msgstr "Nej"
 
-#: app/routes/fuel.py:765 app/templates/fuel/_quick_form.html:75
-#: app/templates/fuel/_quick_form.html:87 app/templates/fuel/form.html:139
-#: app/templates/fuel/form.html:162 app/templates/fuel/index.html:39
+#: app/routes/fuel.py:790 app/templates/fuel/_quick_form.html:75
+#: app/templates/fuel/_quick_form.html:87 app/templates/fuel/form.html:140
+#: app/templates/fuel/form.html:163 app/templates/fuel/index.html:39
 #: app/templates/fuel/index.html:131
 msgid "Station"
 msgstr "Station"
 
-#: app/routes/fuel.py:767 app/templates/fuel/form.html:172
+#: app/routes/fuel.py:792 app/templates/fuel/form.html:173
 #: app/templates/stations/prices.html:42 app/templates/vehicles/form.html:88
 msgid "Fuel Type"
 msgstr "Bränsletyp"
 
-#: app/routes/fuel.py:769 app/templates/fuel/_quick_form.html:71
+#: app/routes/fuel.py:794 app/templates/fuel/_quick_form.html:71
 #: app/templates/vehicles/view.html:170
 msgid "Full tank"
 msgstr "Full tank"
 
-#: app/routes/fuel.py:771 app/templates/fuel/form.html:230
+#: app/routes/fuel.py:796 app/templates/fuel/form.html:250
 msgid "Missed fill-up (incomplete data)"
 msgstr "Missad tankning (ofullständiga uppgifter)"
 
-#: app/routes/fuel.py:779 app/services/account_deletion.py:17
+#: app/routes/fuel.py:804 app/services/account_deletion.py:17
 #: app/templates/auth/settings/_menu.html:5
 #: app/templates/auth/settings/_menu.html:9 app/templates/base.html:541
 #: app/templates/fuel/index.html:5 app/templates/fuel/index.html:21
@@ -1256,37 +1256,37 @@ msgstr "Missad tankning (ofullständiga uppgifter)"
 msgid "Fuel Logs"
 msgstr "Tankloggar"
 
-#: app/routes/fuel.py:788
+#: app/routes/fuel.py:813
 #, python-format
 msgid "Edit fuel logs (%(count)s)"
 msgstr "Redigera tankningar (%(count)s)"
 
-#: app/routes/fuel.py:789
+#: app/routes/fuel.py:814
 #, python-format
 msgid "Move fuel logs (%(count)s)"
 msgstr "Flytta tankningar (%(count)s)"
 
-#: app/routes/fuel.py:790
+#: app/routes/fuel.py:815
 #, python-format
 msgid "Delete fuel logs (%(count)s)"
 msgstr "Ta bort tankningar (%(count)s)"
 
-#: app/routes/fuel.py:791
+#: app/routes/fuel.py:816
 #, python-format
 msgid "Fuel logs updated: %(count)s"
 msgstr "Uppdaterade tankningar: %(count)s"
 
-#: app/routes/fuel.py:792
+#: app/routes/fuel.py:817
 #, python-format
 msgid "Fuel logs moved to %(vehicle)s: %(count)s"
 msgstr "Tankningar flyttade till %(vehicle)s: %(count)s"
 
-#: app/routes/fuel.py:793
+#: app/routes/fuel.py:818
 #, python-format
 msgid "Fuel logs deleted: %(count)s"
 msgstr "Borttagna tankningar: %(count)s"
 
-#: app/routes/main.py:225 app/routes/vehicles.py:248
+#: app/routes/main.py:225 app/routes/vehicles.py:351
 #: app/templates/base.html:600 app/templates/dashboard.html:73
 #: app/templates/dashboard.html:224 app/templates/partials/mobile_nav.html:23
 #: app/templates/timeline/index.html:16 app/templates/timeline/index.html:119
@@ -1295,7 +1295,7 @@ msgstr "Borttagna tankningar: %(count)s"
 msgid "Fuel"
 msgstr "Bränsle"
 
-#: app/routes/main.py:228 app/routes/vehicles.py:251
+#: app/routes/main.py:228 app/routes/vehicles.py:354
 #: app/templates/charging/_log.html:67 app/templates/dashboard.html:74
 #: app/templates/dashboard.html:225 app/templates/dashboard.html:317
 #: app/templates/timeline/index.html:16 app/templates/timeline/index.html:121
@@ -1629,17 +1629,21 @@ msgstr "Mall uppdaterad"
 msgid "Template deleted"
 msgstr "Mall borttagen"
 
-#: app/routes/vehicles.py:83 app/routes/vehicles.py:335
+#: app/routes/vehicles.py:171 app/routes/vehicles.py:438
 msgid "Starting odometer must be a nonnegative number."
 msgstr ""
 "Mätarställningen vid start måste vara ett tal som är noll eller större."
 
-#: app/routes/vehicles.py:139
+#: app/routes/vehicles.py:181 app/routes/vehicles.py:473
+msgid "Capacity values must be nonnegative numbers."
+msgstr "Kapacitetsvärden måste vara tal som är noll eller större."
+
+#: app/routes/vehicles.py:240
 #, python-format
 msgid "Vehicle \"%(name)s\" added successfully"
 msgstr "Fordon \"%(name)s\" tillagt"
 
-#: app/routes/vehicles.py:347
+#: app/routes/vehicles.py:450
 msgid ""
 "Tracking unit cannot be changed once readings have been logged for this "
 "vehicle. Existing readings were kept as they are."
@@ -1647,85 +1651,85 @@ msgstr ""
 "Enheten för uppföljning kan inte ändras när avläsningar har registrerats för"
 " det här fordonet. Befintliga avläsningar behölls som de var."
 
-#: app/routes/vehicles.py:407
+#: app/routes/vehicles.py:523
 msgid "Vehicle updated successfully"
 msgstr "Fordon uppdaterat"
 
-#: app/routes/vehicles.py:442
+#: app/routes/vehicles.py:560
 msgid "Vehicle deleted successfully"
 msgstr "Fordon borttaget"
 
-#: app/routes/vehicles.py:493
+#: app/routes/vehicles.py:611
 msgid "Photo added"
 msgstr "Foto tillagt"
 
-#: app/routes/vehicles.py:495
+#: app/routes/vehicles.py:613
 #, python-format
 msgid "%(count)s photos added"
 msgstr "%(count)s foton tillagda"
 
-#: app/routes/vehicles.py:497
+#: app/routes/vehicles.py:615
 msgid "No photos were selected"
 msgstr "Inga foton valdes"
 
-#: app/routes/vehicles.py:535
+#: app/routes/vehicles.py:653
 msgid "Main photo updated"
 msgstr "Huvudfoto uppdaterat"
 
-#: app/routes/vehicles.py:568
+#: app/routes/vehicles.py:686
 msgid "Photo deleted"
 msgstr "Foto borttaget"
 
-#: app/routes/vehicles.py:587
+#: app/routes/vehicles.py:705
 msgid "User not found"
 msgstr "Användare hittades inte"
 
-#: app/routes/vehicles.py:589
+#: app/routes/vehicles.py:707
 msgid "You are already the owner"
 msgstr "Du är redan ägaren"
 
-#: app/routes/vehicles.py:591
+#: app/routes/vehicles.py:709
 msgid "Vehicle already shared with this user"
 msgstr "Fordonet är redan delat med denna användare"
 
-#: app/routes/vehicles.py:595
+#: app/routes/vehicles.py:713
 #, python-format
 msgid "Vehicle shared with %(username)s"
 msgstr "Fordon delat med %(username)s"
 
-#: app/routes/vehicles.py:617
+#: app/routes/vehicles.py:735
 #, python-format
 msgid "Sharing removed for %(username)s"
 msgstr "Delning borttagen för %(username)s"
 
-#: app/routes/vehicles.py:634
+#: app/routes/vehicles.py:752
 #, python-format
 msgid "Vehicle \"%(name)s\" has been archived"
 msgstr "Fordon \"%(name)s\" har arkiverats"
 
-#: app/routes/vehicles.py:650
+#: app/routes/vehicles.py:768
 #, python-format
 msgid "Vehicle \"%(name)s\" has been restored"
 msgstr "Fordon \"%(name)s\" har återställts"
 
-#: app/routes/vehicles.py:742
+#: app/routes/vehicles.py:860
 msgid "PDF generation is not available. Please install weasyprint."
 msgstr "PDF-generering är inte tillgänglig. Installera weasyprint."
 
-#: app/routes/vehicles.py:865
+#: app/routes/vehicles.py:985
 #, python-format
 msgid "Part \"%(name)s\" added successfully"
 msgstr "Del \"%(name)s\" tillagd"
 
-#: app/routes/vehicles.py:888 app/routes/vehicles.py:926
+#: app/routes/vehicles.py:1008 app/routes/vehicles.py:1046
 msgid "Part not found"
 msgstr "Del hittades inte"
 
-#: app/routes/vehicles.py:903
+#: app/routes/vehicles.py:1023
 msgid "Part updated successfully"
 msgstr "Del uppdaterad"
 
-#: app/routes/vehicles.py:932
+#: app/routes/vehicles.py:1052
 msgid "Part deleted successfully"
 msgstr "Del borttagen"
 
@@ -1851,13 +1855,13 @@ msgstr "Däck"
 #: app/templates/auth/settings/_menu.html:8
 #: app/templates/auth/settings/_menu.html:12 app/templates/base.html:552
 #: app/templates/charging/form.html:143 app/templates/dashboard.html:261
-#: app/templates/expenses/form.html:166 app/templates/fuel/form.html:234
+#: app/templates/expenses/form.html:166 app/templates/fuel/form.html:254
 #: app/templates/notes/index.html:4 app/templates/notes/index.html:11
 #: app/templates/notes/index.html:28 app/templates/partials/mobile_nav.html:34
 #: app/templates/search/index.html:81 app/templates/stations/form.html:68
 #: app/templates/tires/form.html:71 app/templates/trips/form.html:130
 #: app/templates/trips/template_form.html:58
-#: app/templates/vehicles/form.html:192
+#: app/templates/vehicles/form.html:220
 #: app/templates/vehicles/part_form.html:66
 #: app/templates/vehicles/view.html:628
 msgid "Notes"
@@ -1921,6 +1925,16 @@ msgstr ""
 #: app/services/oidc.py:193
 msgid "This sign-in is already connected to another account."
 msgstr "Den här inloggningen är redan kopplad till ett annat konto."
+
+#: app/services/tags.py:66
+#, python-format
+msgid "A tag can be up to %(count)s characters long."
+msgstr "En tagg får vara högst %(count)s tecken lång."
+
+#: app/services/tags.py:71
+#, python-format
+msgid "A record can have up to %(count)s tags."
+msgstr "En post kan ha högst %(count)s taggar."
 
 #: app/services/telegram_bot.py:134
 msgid ""
@@ -2378,7 +2392,7 @@ msgid "Add Note"
 msgstr "Lägg till anteckning"
 
 #: app/templates/charging/form.html:80 app/templates/dashboard.html:286
-#: app/templates/fuel/_quick_form.html:62 app/templates/fuel/form.html:126
+#: app/templates/fuel/_quick_form.html:62 app/templates/fuel/form.html:127
 #: app/templates/maintenance/history.html:44
 #: app/templates/vehicles/index.html:76
 msgid "Total Cost"
@@ -2606,12 +2620,12 @@ msgstr ""
 #: app/templates/allowance/form.html:63 app/templates/auth/edit_user.html:55
 #: app/templates/auth/settings/_units.html:88
 #: app/templates/charging/form.html:148 app/templates/documents/form.html:82
-#: app/templates/expenses/form.html:195 app/templates/fuel/form.html:267
+#: app/templates/expenses/form.html:195 app/templates/fuel/form.html:287
 #: app/templates/maintenance/form.html:154 app/templates/notes/form.html:51
 #: app/templates/recurring/form.html:123 app/templates/stations/form.html:73
 #: app/templates/tires/form.html:82 app/templates/trips/form.html:135
 #: app/templates/trips/template_form.html:63
-#: app/templates/vehicles/form.html:242
+#: app/templates/vehicles/form.html:270
 #: app/templates/vehicles/part_form.html:71
 msgid "Save Changes"
 msgstr "Spara ändringar"
@@ -2665,11 +2679,11 @@ msgstr "Åtgärder"
 #: app/templates/allowance/index.html:88 app/templates/auth/_user_list.html:21
 #: app/templates/bulk/_select.html:44 app/templates/charging/_log.html:84
 #: app/templates/documents/view.html:11 app/templates/expenses/index.html:164
-#: app/templates/fuel/index.html:192 app/templates/maintenance/index.html:49
+#: app/templates/fuel/index.html:193 app/templates/maintenance/index.html:49
 #: app/templates/notes/index.html:77 app/templates/recurring/index.html:49
 #: app/templates/reminders/_reminder_row.html:50
 #: app/templates/stations/index.html:45 app/templates/tires/index.html:115
-#: app/templates/trips/index.html:131
+#: app/templates/trips/index.html:132
 #: app/templates/trips/templates_index.html:40
 #: app/templates/vehicles/parts.html:45 app/templates/vehicles/view.html:69
 #: app/templates/vehicles/view.html:193 app/templates/vehicles/view.html:345
@@ -2686,11 +2700,11 @@ msgstr "Radera denna ersättningspost?"
 #: app/templates/auth/settings/_backups.html:44
 #: app/templates/bulk/_select.html:48 app/templates/components/forms.html:56
 #: app/templates/expenses/form.html:176 app/templates/expenses/index.html:169
-#: app/templates/fuel/form.html:247 app/templates/fuel/index.html:197
+#: app/templates/fuel/form.html:267 app/templates/fuel/index.html:198
 #: app/templates/notes/index.html:82
 #: app/templates/reminders/_reminder_row.html:55
 #: app/templates/tires/index.html:105 app/templates/tires/index.html:119
-#: app/templates/trips/index.html:136
+#: app/templates/trips/index.html:137
 #: app/templates/trips/templates_index.html:44
 #: app/templates/vehicles/form.html:17 app/templates/vehicles/parts.html:49
 #: app/templates/vehicles/view.html:522 app/templates/vehicles/view.html:543
@@ -3445,8 +3459,12 @@ msgid "Export as JSON"
 msgstr "Exportera som JSON"
 
 #: app/templates/auth/settings/_data.html:28
-msgid "Download a complete backup of your data in JSON format"
-msgstr "Ladda ner en fullständig säkerhetskopia av dina data i JSON-format"
+msgid ""
+"Download your data in JSON format. To keep fuel-log tags, use the Full "
+"Backup ZIP."
+msgstr ""
+"Ladda ner dina data i JSON-format. Använd ZIP-filen med den fullständiga "
+"säkerhetskopian för att behålla taggarna på tankningarna."
 
 #: app/templates/auth/settings/_data.html:30
 msgid "Download JSON"
@@ -3941,7 +3959,7 @@ msgid "Save DVLA Settings"
 msgstr "Spara DVLA-inställningar"
 
 #: app/templates/auth/settings/_integrations.html:302
-#: app/templates/vehicles/form.html:167
+#: app/templates/vehicles/form.html:195
 msgid "Tessie Integration"
 msgstr "Tessie-integrering"
 
@@ -4720,7 +4738,7 @@ msgid "Selected records"
 msgstr "Valda poster"
 
 #: app/templates/bulk/_review.html:164 app/templates/components/forms.html:60
-#: app/templates/expenses/form.html:194 app/templates/fuel/form.html:266
+#: app/templates/expenses/form.html:194 app/templates/fuel/form.html:286
 #: app/templates/import/backup_preview.html:75
 #: app/templates/import/csv_mapping.html:95
 #: app/templates/maintenance/index.html:94
@@ -4888,7 +4906,7 @@ msgid "Odometer is automatically tracked via Tessie for this vehicle."
 msgstr "Mätarställningen spåras automatiskt via Tessie för detta fordon."
 
 #: app/templates/charging/form.html:122 app/templates/fuel/_quick_form.html:78
-#: app/templates/fuel/form.html:151
+#: app/templates/fuel/form.html:152
 msgid "Select station or enter manually..."
 msgstr "Välj station eller ange manuellt..."
 
@@ -5100,8 +5118,8 @@ msgstr "— ingen —"
 msgid "Optional — records the schedule as performed on the expense date"
 msgstr "Valfritt — registrerar underhållet som utfört på utgiftens datum"
 
-#: app/templates/expenses/form.html:161 app/templates/fuel/form.html:198
-#: app/templates/vehicles/form.html:192
+#: app/templates/expenses/form.html:161 app/templates/fuel/form.html:218
+#: app/templates/vehicles/form.html:220
 msgid "More details"
 msgstr "Fler detaljer"
 
@@ -5113,7 +5131,7 @@ msgstr "Anteckningar och kvitton"
 msgid "Receipts / Attachments"
 msgstr "Kvitton / bilagor"
 
-#: app/templates/expenses/form.html:178 app/templates/fuel/form.html:249
+#: app/templates/expenses/form.html:178 app/templates/fuel/form.html:269
 msgid "Delete this attachment?"
 msgstr "Radera denna bilaga?"
 
@@ -5156,10 +5174,10 @@ msgid "All Parts"
 msgstr "Alla delar"
 
 #: app/templates/expenses/index.html:76 app/templates/expenses/index.html:205
-#: app/templates/fuel/index.html:56 app/templates/fuel/index.html:216
+#: app/templates/fuel/index.html:56 app/templates/fuel/index.html:217
 #: app/templates/maintenance/history.html:36
 #: app/templates/reminders/index.html:49 app/templates/reminders/index.html:61
-#: app/templates/trips/index.html:51 app/templates/trips/index.html:153
+#: app/templates/trips/index.html:51 app/templates/trips/index.html:154
 msgid "Clear filters"
 msgstr "Rensa filter"
 
@@ -5213,7 +5231,7 @@ msgstr "Senaste"
 msgid "From Tessie"
 msgstr "Från Tessie"
 
-#: app/templates/fuel/_quick_form.html:53 app/templates/fuel/form.html:115
+#: app/templates/fuel/_quick_form.html:53 app/templates/fuel/form.html:116
 #: app/templates/vehicles/view.html:953
 msgid "Price per"
 msgstr "Pris per"
@@ -5233,7 +5251,7 @@ msgid "Save & Add Another"
 msgstr "Spara och lägg till en till"
 
 #: app/templates/fuel/_quick_no_vehicle.html:3
-#: app/templates/vehicles/form.html:5 app/templates/vehicles/form.html:242
+#: app/templates/vehicles/form.html:5 app/templates/vehicles/form.html:270
 #: app/templates/vehicles/index.html:15 app/templates/vehicles/index.html:85
 msgid "Add Vehicle"
 msgstr "Lägg till fordon"
@@ -5243,8 +5261,8 @@ msgid "Edit Fuel Log"
 msgstr "Redigera tanklogg"
 
 #: app/templates/fuel/form.html:4 app/templates/fuel/form.html:38
-#: app/templates/fuel/form.html:267 app/templates/fuel/index.html:24
-#: app/templates/fuel/index.html:221 app/templates/partials/mobile_nav.html:59
+#: app/templates/fuel/form.html:287 app/templates/fuel/index.html:24
+#: app/templates/fuel/index.html:222 app/templates/partials/mobile_nav.html:59
 #: app/templates/vehicles/view.html:72 app/templates/vehicles/view.html:576
 msgid "Add Fuel Log"
 msgstr "Lägg till tanklogg"
@@ -5253,12 +5271,12 @@ msgstr "Lägg till tanklogg"
 msgid "Back to fuel logs"
 msgstr "Tillbaka till tankloggar"
 
-#: app/templates/fuel/form.html:91 app/templates/fuel/form.html:274
+#: app/templates/fuel/form.html:91 app/templates/fuel/form.html:294
 #: app/templates/trips/form.html:74 app/templates/trips/form.html:150
 msgid "Last engine hours"
 msgstr "Senaste motortimmar"
 
-#: app/templates/fuel/form.html:91 app/templates/fuel/form.html:273
+#: app/templates/fuel/form.html:91 app/templates/fuel/form.html:293
 #: app/templates/trips/form.html:74 app/templates/trips/form.html:150
 msgid "Last odometer"
 msgstr "Senaste mätarställning"
@@ -5271,23 +5289,23 @@ msgstr ""
 "Lämna tomt om mätarställningen inte registrerades. Ange 0 för att bekräfta "
 "en verklig nollställning."
 
-#: app/templates/fuel/form.html:164
+#: app/templates/fuel/form.html:165
 msgid "e.g., Shell, BP"
 msgstr "t.ex. Shell, BP"
 
-#: app/templates/fuel/form.html:167
+#: app/templates/fuel/form.html:168
 msgid "Add saved stations"
 msgstr "Lägg till sparade stationer"
 
-#: app/templates/fuel/form.html:167
+#: app/templates/fuel/form.html:168
 msgid "for quick selection and price tracking"
 msgstr "för snabbval och prisspårning"
 
-#: app/templates/fuel/form.html:177
+#: app/templates/fuel/form.html:178
 msgid "Distance on this fuel"
 msgstr "Sträcka på detta bränsle"
 
-#: app/templates/fuel/form.html:184
+#: app/templates/fuel/form.html:185
 msgid ""
 "Distance run on this fuel since your last fill-up of it. The odometer can’t "
 "tell the fuels apart, so consumption for a dual-fuel vehicle needs this."
@@ -5296,27 +5314,39 @@ msgstr ""
 "Mätaren kan inte skilja bränslena åt, så förbrukningen för ett "
 "tvåbränslefordon behöver detta."
 
-#: app/templates/fuel/form.html:191
+#: app/templates/fuel/form.html:192
 msgid "Full tank fill-up"
 msgstr "Full tankning"
 
-#: app/templates/fuel/form.html:198
+#: app/templates/fuel/form.html:200 app/templates/fuel/form.html:205
+msgid "Tags"
+msgstr "Taggar"
+
+#: app/templates/fuel/form.html:202
+msgid "e.g. Vacation, Business"
+msgstr "t.ex. Semester, Jobb"
+
+#: app/templates/fuel/form.html:211
+msgid "What the fill-up was for. Separate tags with commas."
+msgstr "Vad tankningen var till. Skilj taggar åt med kommatecken."
+
+#: app/templates/fuel/form.html:218
 msgid "Discount, sales tax, notes and receipt"
 msgstr "Rabatt, moms, anteckningar och kvitto"
 
-#: app/templates/fuel/form.html:204
+#: app/templates/fuel/form.html:224
 msgid "Discount per"
 msgstr "Rabatt per"
 
-#: app/templates/fuel/form.html:212
+#: app/templates/fuel/form.html:232
 msgid "Optional loyalty discount, subtracted from the price per unit."
 msgstr "Valfri lojalitetsrabatt som dras av från priset per enhet."
 
-#: app/templates/fuel/form.html:215
+#: app/templates/fuel/form.html:235
 msgid "Sales Tax"
 msgstr "Moms"
 
-#: app/templates/fuel/form.html:223
+#: app/templates/fuel/form.html:243
 msgid ""
 "Optional. Sales tax shown on the receipt, already included in the total "
 "cost. Add the amounts together where more than one tax applies."
@@ -5324,7 +5354,7 @@ msgstr ""
 "Valfritt. Moms som anges på kvittot, redan inkluderad i totalkostnaden. Lägg"
 " ihop beloppen om flera skatter tillkommer."
 
-#: app/templates/fuel/form.html:239
+#: app/templates/fuel/form.html:259
 msgid "Receipt / Attachment"
 msgstr "Kvitto/bilaga"
 
@@ -5376,24 +5406,24 @@ msgstr "Delvis"
 msgid "Missed"
 msgstr "Missad"
 
-#: app/templates/fuel/index.html:187
+#: app/templates/fuel/index.html:188
 #, python-format
 msgid "incl. tax %(amount)s"
 msgstr "inkl. moms %(amount)s"
 
-#: app/templates/fuel/index.html:194 app/templates/vehicles/view.html:519
+#: app/templates/fuel/index.html:195 app/templates/vehicles/view.html:519
 msgid "Delete this fuel log?"
 msgstr "Radera denna tanklogg?"
 
-#: app/templates/fuel/index.html:216 app/templates/fuel/index.html:220
+#: app/templates/fuel/index.html:217 app/templates/fuel/index.html:221
 msgid "No fuel logs"
 msgstr "Inga tankloggar"
 
-#: app/templates/fuel/index.html:216
+#: app/templates/fuel/index.html:217
 msgid "No fuel logs match these filters."
 msgstr "Inga tankningar matchar dessa filter."
 
-#: app/templates/fuel/index.html:220
+#: app/templates/fuel/index.html:221
 msgid "Start tracking your fuel fill-ups."
 msgstr "Börja spåra dina tankningar."
 
@@ -6481,7 +6511,7 @@ msgstr "Total sträcka på denna sats"
 msgid "Purchased"
 msgstr "Inköpt"
 
-#: app/templates/tires/index.html:46 app/templates/vehicles/form.html:153
+#: app/templates/tires/index.html:46 app/templates/vehicles/form.html:181
 msgid "Status"
 msgstr "Status"
 
@@ -6621,23 +6651,23 @@ msgstr "Alla syften"
 msgid "Business Distance"
 msgstr "Tjänstesträcka"
 
-#: app/templates/trips/index.html:133
+#: app/templates/trips/index.html:134
 msgid "Delete this trip?"
 msgstr "Ta bort den här resan?"
 
-#: app/templates/trips/index.html:153 app/templates/trips/index.html:157
+#: app/templates/trips/index.html:154 app/templates/trips/index.html:158
 msgid "No trips logged"
 msgstr "Inga resor registrerade"
 
-#: app/templates/trips/index.html:153
+#: app/templates/trips/index.html:154
 msgid "No trips match these filters."
 msgstr "Inga resor matchar de här filtren."
 
-#: app/templates/trips/index.html:157
+#: app/templates/trips/index.html:158
 msgid "Start logging your trips for mileage tracking and tax deductions."
 msgstr "Börja registrera dina resor för kilometerspårning och skatteavdrag."
 
-#: app/templates/trips/index.html:158
+#: app/templates/trips/index.html:159
 msgid "Log Your First Trip"
 msgstr "Registrera din första resa"
 
@@ -6822,31 +6852,63 @@ msgstr ""
 "Valfritt. Används för fordon med en sekundär vätska att spåra, t.ex. AdBlue "
 "tillsammans med diesel."
 
-#: app/templates/vehicles/form.html:106
-msgid "Tank Capacity (L)"
-msgstr "Tankvolym (L)"
+#: app/templates/vehicles/form.html:110
+msgid "Tank Capacity"
+msgstr "Tankvolym"
 
-#: app/templates/vehicles/form.html:108
+#: app/templates/vehicles/form.html:110
 msgid "e.g., 50"
 msgstr "t.ex. 50"
 
+#: app/templates/vehicles/form.html:110
+msgid "e.g., 15"
+msgstr "t.ex. 15"
+
+#: app/templates/vehicles/form.html:111
+msgid "Secondary Tank Capacity"
+msgstr "Sekundär tankvolym"
+
+#: app/templates/vehicles/form.html:111
+msgid "e.g., 40"
+msgstr "t.ex. 40"
+
+#: app/templates/vehicles/form.html:111
+msgid "e.g., 10"
+msgstr "t.ex. 10"
+
 #: app/templates/vehicles/form.html:112
+msgid "Battery Capacity"
+msgstr "Batterikapacitet"
+
+#: app/templates/vehicles/form.html:112
+msgid "e.g., 72.8"
+msgstr "t.ex. 72,8"
+
+#: app/templates/vehicles/form.html:113
+msgid "Secondary Battery Capacity"
+msgstr "Sekundär batterikapacitet"
+
+#: app/templates/vehicles/form.html:113
+msgid "e.g., 2.0"
+msgstr "t.ex. 2,0"
+
+#: app/templates/vehicles/form.html:140
 msgid "Tracking Unit"
 msgstr "Spårningsenhet"
 
-#: app/templates/vehicles/form.html:122
+#: app/templates/vehicles/form.html:150
 msgid "Use \"Hours\" for tractors, ATVs, boats, etc."
 msgstr "Använd \"Timmar\" för traktorer, fyrhjulingar, båtar med mera."
 
-#: app/templates/vehicles/form.html:125
+#: app/templates/vehicles/form.html:153
 msgid "Odometer Unit"
 msgstr "Mätarenhet"
 
-#: app/templates/vehicles/form.html:127
+#: app/templates/vehicles/form.html:155
 msgid "Use account default"
 msgstr "Använd kontots standard"
 
-#: app/templates/vehicles/form.html:130
+#: app/templates/vehicles/form.html:158
 msgid ""
 "Override the odometer unit for this vehicle. Useful when you have vehicles "
 "with different odometer units."
@@ -6854,11 +6916,11 @@ msgstr ""
 "Åsidosätt mätarenheten för detta fordon. Praktiskt när du har fordon med "
 "olika mätarenheter."
 
-#: app/templates/vehicles/form.html:132
+#: app/templates/vehicles/form.html:160
 msgid "Starting odometer"
 msgstr "Mätarställning vid start"
 
-#: app/templates/vehicles/form.html:132
+#: app/templates/vehicles/form.html:160
 msgid ""
 "Optional reading when cost tracking began, in the vehicle’s odometer unit or"
 " engine hours."
@@ -6866,22 +6928,22 @@ msgstr ""
 "Valfri mätarställning när kostnadsuppföljningen började, i fordonets "
 "vägmätarenhet eller i motortimmar."
 
-#: app/templates/vehicles/form.html:142
+#: app/templates/vehicles/form.html:170
 msgid "Vehicle Image"
 msgstr "Fordonsbild"
 
-#: app/templates/vehicles/form.html:156
+#: app/templates/vehicles/form.html:184
 msgid "Active (show in lists and calculations)"
 msgstr "Aktiv (visas i listor och beräkningar)"
 
-#: app/templates/vehicles/form.html:160
+#: app/templates/vehicles/form.html:188
 msgid ""
 "Shared — all users on this instance can view and log against this vehicle"
 msgstr ""
 "Delad — alla användare på denna instans kan se och registrera mot detta "
 "fordon"
 
-#: app/templates/vehicles/form.html:168
+#: app/templates/vehicles/form.html:196
 msgid ""
 "Link this vehicle to Tessie for automatic odometer and battery tracking. "
 "When enabled, manual odometer entry will be disabled."
@@ -6890,47 +6952,47 @@ msgstr ""
 " batteri. När det är aktiverat inaktiveras manuell inmatning av "
 "mätarställning."
 
-#: app/templates/vehicles/form.html:170
+#: app/templates/vehicles/form.html:198
 msgid "Tessie VIN"
 msgstr "Tessie VIN"
 
-#: app/templates/vehicles/form.html:173
+#: app/templates/vehicles/form.html:201
 msgid "Enter Tesla VIN or select from list"
 msgstr "Ange Tesla-VIN eller välj från listan"
 
-#: app/templates/vehicles/form.html:174
+#: app/templates/vehicles/form.html:202
 msgid "Lookup"
 msgstr "Sök"
 
-#: app/templates/vehicles/form.html:181
+#: app/templates/vehicles/form.html:209
 msgid "Enable Tessie tracking (disables manual odometer entry)"
 msgstr ""
 "Aktivera Tessie-spårning (inaktiverar manuell inmatning av mätarställning)"
 
-#: app/templates/vehicles/form.html:184
+#: app/templates/vehicles/form.html:212
 msgid "Tessie tracking is active for this vehicle"
 msgstr "Tessie-spårning är aktiv för detta fordon"
 
-#: app/templates/vehicles/form.html:192 app/templates/vehicles/form.html:197
+#: app/templates/vehicles/form.html:220 app/templates/vehicles/form.html:225
 #: app/templates/vehicles/view.html:619
 msgid "Specifications"
 msgstr "Specifikationer"
 
-#: app/templates/vehicles/form.html:192 app/templates/vehicles/form.html:207
+#: app/templates/vehicles/form.html:220 app/templates/vehicles/form.html:235
 msgid "Annual Mileage Tracking"
 msgstr "Spårning av årlig körsträcka"
 
-#: app/templates/vehicles/form.html:198
+#: app/templates/vehicles/form.html:226
 msgid "Add technical details like tire sizes, oil type, wiper sizes, etc."
 msgstr ""
 "Lägg till tekniska detaljer som däckstorlekar, oljetyp, torkarbladsstorlekar"
 " med mera."
 
-#: app/templates/vehicles/form.html:202
+#: app/templates/vehicles/form.html:230
 msgid "Add Specification"
 msgstr "Lägg till specifikation"
 
-#: app/templates/vehicles/form.html:208
+#: app/templates/vehicles/form.html:236
 msgid ""
 "Set a yearly distance limit to track progress — useful for leasing contracts"
 " or insurance policies."
@@ -6938,59 +7000,59 @@ msgstr ""
 "Ange en årlig avståndsgräns för att följa framstegen — praktiskt för "
 "leasingavtal eller försäkringar."
 
-#: app/templates/vehicles/form.html:212
+#: app/templates/vehicles/form.html:240
 msgid "Annual Limit"
 msgstr "Årlig gräns"
 
-#: app/templates/vehicles/form.html:215
+#: app/templates/vehicles/form.html:243
 msgid "e.g. 25000"
 msgstr "t.ex. 25000"
 
-#: app/templates/vehicles/form.html:220
+#: app/templates/vehicles/form.html:248
 msgid "Period Start Date"
 msgstr "Periodens startdatum"
 
-#: app/templates/vehicles/form.html:223
+#: app/templates/vehicles/form.html:251
 msgid "e.g. the date your lease or insurance starts"
 msgstr "t.ex. det datum då din leasing eller försäkring börjar"
 
-#: app/templates/vehicles/form.html:224
+#: app/templates/vehicles/form.html:252
 msgid "Tracking resets on this date each year."
 msgstr "Spårningen återställs på detta datum varje år."
 
-#: app/templates/vehicles/form.html:229
+#: app/templates/vehicles/form.html:257
 msgid "Default Trip Type"
 msgstr "Standardresetyp"
 
-#: app/templates/vehicles/form.html:233
+#: app/templates/vehicles/form.html:261
 msgid "Pre-selected when logging a new trip for this vehicle"
 msgstr "Förvald när du loggar en ny resa för detta fordon"
 
-#: app/templates/vehicles/form.html:236
+#: app/templates/vehicles/form.html:264
 msgid "General Notes"
 msgstr "Allmänna anteckningar"
 
-#: app/templates/vehicles/form.html:237
+#: app/templates/vehicles/form.html:265
 msgid "Any additional notes about this vehicle..."
 msgstr "Eventuella ytterligare anteckningar om detta fordon …"
 
-#: app/templates/vehicles/form.html:282
+#: app/templates/vehicles/form.html:400
 msgid "Loading vehicles from Tessie..."
 msgstr "Hämtar fordon från Tessie …"
 
-#: app/templates/vehicles/form.html:282
+#: app/templates/vehicles/form.html:400
 msgid "No vehicles found in your Tessie account"
 msgstr "Inga fordon hittades i ditt Tessie-konto"
 
-#: app/templates/vehicles/form.html:283
+#: app/templates/vehicles/form.html:401
 msgid "Failed to fetch vehicles"
 msgstr "Det gick inte att hämta fordon"
 
-#: app/templates/vehicles/form.html:283
+#: app/templates/vehicles/form.html:401
 msgid "Error connecting to server"
 msgstr "Fel vid anslutning till servern"
 
-#: app/templates/vehicles/form.html:284
+#: app/templates/vehicles/form.html:402
 msgid "Unnamed Vehicle"
 msgstr "Namnlöst fordon"
 

@@ -1,7 +1,7 @@
 """add agent_keys and agent_changes
 
 Revision ID: e6f7a8b9c0d2
-Revises: d5e6f7a8b9c1
+Revises: a7b8c9d0e1f4
 Create Date: 2026-12-28
 
 """
@@ -10,7 +10,7 @@ import sqlalchemy as sa
 
 
 revision = 'e6f7a8b9c0d2'
-down_revision = 'd5e6f7a8b9c1'
+down_revision = 'a7b8c9d0e1f4'
 branch_labels = None
 depends_on = None
 
