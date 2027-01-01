@@ -88,9 +88,11 @@ What an agent can do:
 
 - **Read:** vehicles, a summary of each (odometer, consumption, costs, what is
   due), the combined history, and every fill-up, charging session, expense,
-  trip, maintenance schedule, reminder, part and note.
+  trip, maintenance schedule, reminder, part and note, and the list of files
+  attached to an expense.
 - **Write:** add any of those records, edit or delete one, and complete
-  maintenance or a reminder. It cannot add, change or delete a vehicle through
+  maintenance or a reminder. It can also rename, describe and delete the files
+  of an expense. It cannot add, change or delete a vehicle through
   MCP, and no agent key can delete a vehicle through the REST API.
 
 A key acts as your account: it sees the vehicles you see, and your
@@ -98,6 +100,30 @@ A key acts as your account: it sees the vehicles you see, and your
 agent adds, edits or deletes is listed under **What agents changed** with the
 values before and after, so a mistake can be put right by hand. Revoking a key
 leaves that list in place.
+
+### Attaching receipts and invoices
+
+Files never travel over MCP. An agent that can run commands, such as Claude
+Code, sends them to API v1 with the same read and write key:
+
+```bash
+curl -H "Authorization: Bearer $ODODASH_KEY" \
+  -F "file=@invoice.pdf" -F "description=Clutch replacement" \
+  https://your-ododash/api/v1/expenses/42/attachments
+```
+
+| Request | What it does |
+|---|---|
+| `GET /api/v1/expenses/{id}/attachments` | list the files of an expense |
+| `POST /api/v1/expenses/{id}/attachments` | attach one or more files (`file` parts, optional `description`) |
+| `GET /api/v1/attachments/{id}/file` | download a file |
+| `PATCH /api/v1/attachments/{id}` | change its `name` or `description` (JSON) |
+| `PUT /api/v1/attachments/{id}/file` | put another file in its place |
+| `DELETE /api/v1/attachments/{id}` | delete it |
+
+Accepts png, jpg, jpeg, gif, webp and pdf. The content has to match the
+extension, and if one file of a request is refused, none is saved. A request
+can be up to 300 MB (5 MB in demo mode); a reverse proxy may allow less.
 
 The server speaks MCP 2026-07-28 and the handshake versions from 2025-03-26 on.
 

@@ -12,7 +12,7 @@ from functools import wraps
 from datetime import datetime
 from flask import Blueprint, jsonify, request, send_from_directory, current_app, url_for, render_template, Response, flash, redirect, session
 from flask_login import login_required, current_user
-from app import db
+from app import db, login_manager
 from app.permissions import WRITE_METHODS, authorises_by_key, refuse_unless_permitted, request_api_key
 from app.models import (
     AgentKey, User, Vehicle, VehicleSpec, FuelLog, Expense, EXPENSE_CATEGORIES,
@@ -24,7 +24,9 @@ from app.services.acar_import import AcarImportError, import_acar, parse_upload
 from app.services.backup_export import build_full_backup
 from app.services.record_deletion import delete_expense, delete_fuel_log
 from app.services.tessie import TessieService
-from app.services.uploads import INLINE_EXTENSIONS, SCRIPTLESS_EXTENSIONS, extension_of
+from app.services.uploads import (
+    INLINE_EXTENSIONS, SCRIPTLESS_EXTENSIONS, extension_of, is_branding_upload, may_read_upload
+)
 from app.services.backup_restore import (
     BackupError, SECTION_LABELS, describe_backup, read_backup, restore_backup
 )
@@ -64,6 +66,13 @@ def _refuse_agent(agent_key):
     return None
 
 
+def _key_account(api_key):
+    """``(user, agent_key)`` for a key: an account's own, or one of its agents'."""
+    user = User.get_by_api_key(api_key)
+    agent_key = None if user else AgentKey.find(api_key)
+    return (agent_key.user if agent_key else user), agent_key
+
+
 def api_auth_required(f):
     """Decorator for API key authentication and the key account's role."""
     @wraps(f)
@@ -72,10 +81,7 @@ def api_auth_required(f):
         if not api_key:
             return jsonify({'error': 'API key required', 'code': 'missing_api_key'}), 401
 
-        user = User.get_by_api_key(api_key)
-        agent_key = None if user else AgentKey.find(api_key)
-        if agent_key:
-            user = agent_key.user
+        user, agent_key = _key_account(api_key)
         if not user:
             return jsonify({'error': 'Invalid API key', 'code': 'invalid_api_key'}), 401
 
@@ -311,12 +317,31 @@ def process_reminders():
 
 @bp.route('/uploads/<filename>')
 def uploaded_file(filename):
-    """Serve uploaded files (public for branding assets like logo)"""
+    """Serve an uploaded file to those who can see a vehicle it belongs to
+
+    Takes a signed-in session or an API key. Only the logo and the favicon are
+    public, because the login page shows them.
+    """
+    public = is_branding_upload(filename)
+    if not public:
+        api_key = request_api_key()
+        user = _key_account(api_key)[0] if api_key else current_user
+        if not user or not user.is_authenticated:
+            if not api_key and 'text/html' in request.headers.get('Accept', ''):
+                # Someone opened a receipt after their session ended.
+                return login_manager.unauthorized()
+            return jsonify({'error': 'Sign in or send an API key', 'code': 'unauthorized'}), 401
+        if not may_read_upload(filename, user):
+            return jsonify({'error': 'File not found or access denied', 'code': 'not_found'}), 404
+
     extension = extension_of(filename)
     response = send_from_directory(current_app.config['UPLOAD_FOLDER'], filename,
                                    as_attachment=extension not in INLINE_EXTENSIONS)
     if extension not in SCRIPTLESS_EXTENSIONS:
         response.headers['Content-Security-Policy'] = 'sandbox'
+    if not public:
+        # Not for a cache that other people share.
+        response.cache_control.private = True
     return response
 
 
@@ -808,9 +833,13 @@ def api_list_expenses(vehicle_id):
 
     total = query.count()
     expenses = query.offset(offset).limit(limit).all()
+    attachment_counts = dict(
+        db.session.query(Attachment.expense_id, db.func.count(Attachment.id))
+        .filter(Attachment.expense_id.in_([exp.id for exp in expenses]))
+        .group_by(Attachment.expense_id).all())
 
     return jsonify({
-        'expenses': [exp.to_dict() for exp in expenses],
+        'expenses': [exp.to_dict(attachment_counts.get(exp.id, 0)) for exp in expenses],
         'count': len(expenses),
         'total': total,
         'limit': limit,

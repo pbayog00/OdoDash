@@ -1,6 +1,6 @@
 """Page to give AI agents their own keys and see what each one changed."""
 from flask import Blueprint, flash, make_response, redirect, render_template, request, url_for
-from flask_babel import gettext as _
+from flask_babel import gettext as _, lazy_gettext as _l
 from flask_login import current_user, login_required
 
 from app import db
@@ -12,6 +12,8 @@ bp = Blueprint('agents', __name__, url_prefix='/agents')
 CHANGES_PER_PAGE = 50
 MAX_KEYS = 20
 
+LOG_LABELS = {**RECORD_LABELS, 'attachments': _l('Receipts / Attachments')}
+
 
 def _page(new_key=None):
     pagination = AgentChange.query.filter_by(user_id=current_user.id).order_by(
@@ -21,7 +23,7 @@ def _page(new_key=None):
         'agents/index.html', new_key=new_key, pagination=pagination,
         keys=current_user.agent_keys.order_by(AgentKey.id).all(),
         vehicle_names={v.id: v.name for v in current_user.get_all_vehicles()},
-        record_labels=RECORD_LABELS,
+        record_labels=LOG_LABELS,
         mcp_url=request.host_url + 'mcp')
 
 

@@ -562,7 +562,7 @@ def create_app(config_class=Config):
         fmt = formats.get(style, formats['default'])
         return value.strftime(fmt)
 
-    from app.routes import api_records  # noqa: F401 - adds its routes to api.bp
+    from app.routes import api_attachments, api_records  # noqa: F401 - add their routes to api.bp
     from app.routes import main, auth, vehicles, fuel, expenses, api, reminders, maintenance, documents, stations, recurring, homeassistant, calendar, trips, charging, notes, allowance, search, tires, design, backups, agents, mcp
     from app.services import agent_log  # noqa: F401 - notes what AI agents change
     app.register_blueprint(main.bp)

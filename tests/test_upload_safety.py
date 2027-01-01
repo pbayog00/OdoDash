@@ -8,7 +8,7 @@ from datetime import date
 import pytest
 
 from app import db
-from app.models import AppSettings, Attachment, Document, FuelLog, User, Vehicle
+from app.models import AgentKey, AppSettings, Attachment, Document, FuelLog, User, Vehicle
 from app.services.backup_restore import read_backup, restore_backup
 from app.services.uploads import remove_unused_upload
 
@@ -226,22 +226,98 @@ class TestRemoval:
 
 
 class TestServing:
-    def _get(self, client, uploads, name):
-        (uploads / name).write_bytes(b'body')
-        response = client.get(f'/api/uploads/{name}')
-        assert response.status_code == 200
-        disposition = response.headers.get('Content-Disposition', '')
-        return disposition.startswith('attachment'), response.headers.get(
-            'Content-Security-Policy')
+    @pytest.fixture
+    def get(self, auth_client, sample_vehicle, uploads):
+        def get(name):
+            _existing_document(sample_vehicle, uploads, name)
+            response = auth_client.get(f'/api/uploads/{name}')
+            assert response.status_code == 200
+            disposition = response.headers.get('Content-Disposition', '')
+            return disposition.startswith('attachment'), response.headers.get(
+                'Content-Security-Policy')
+        return get
 
     @pytest.mark.parametrize('name', ['a.png', 'a.JPG', 'a.pdf'])
-    def test_pictures_and_pdfs_open_in_the_browser(self, client, uploads, name):
-        assert self._get(client, uploads, name) == (False, None)
+    def test_pictures_and_pdfs_open_in_the_browser(self, get, name):
+        assert get(name) == (False, None)
 
     @pytest.mark.parametrize('name', [
         'a.html', 'a.HTML', 'a.xml', 'a.js', 'a.txt', 'a.docx', 'noextension'])
-    def test_everything_else_downloads_sandboxed(self, client, uploads, name):
-        assert self._get(client, uploads, name) == (True, 'sandbox')
+    def test_everything_else_downloads_sandboxed(self, get, name):
+        assert get(name) == (True, 'sandbox')
 
-    def test_the_svg_logo_shows_but_cannot_run_script(self, client, uploads):
-        assert self._get(client, uploads, 'logo.svg') == (False, 'sandbox')
+    @pytest.mark.parametrize('key', ['logo_filename', 'favicon_filename'])
+    def test_the_svg_logo_shows_to_everyone_but_cannot_run_script(self, client, uploads, key):
+        (uploads / 'logo.svg').write_bytes(b'<svg/>')
+        AppSettings.set(key, 'logo.svg')
+        response = client.get('/api/uploads/logo.svg')
+        assert (response.status_code, response.headers['Content-Security-Policy']) == (200, 'sandbox')
+        assert not response.headers.get('Content-Disposition', '').startswith('attachment')
+
+
+class TestWhoMayRead:
+    """Every kind of file but the branding needs a session or key that sees the vehicle."""
+
+    KINDS = ['photo', 'document', 'gallery', 'expense', 'fuel']
+
+    @pytest.fixture
+    def stored(self, uploads, sample_vehicle, sample_expense, sample_fuel_log):
+        def store(kind, name='secret.pdf'):
+            (uploads / name).write_bytes(b'%PDF secret')
+            if kind == 'photo':
+                sample_vehicle.image_filename = name
+            elif kind == 'document':
+                _existing_document(sample_vehicle, uploads, name)
+            else:
+                owner = {'gallery': {'vehicle_id': sample_vehicle.id},
+                         'expense': {'expense_id': sample_expense.id},
+                         'fuel': {'fuel_log_id': sample_fuel_log.id}}[kind]
+                db.session.add(Attachment(filename=name, original_filename=name, **owner))
+            db.session.commit()
+            return f'/api/uploads/{name}'
+        return store
+
+    @pytest.mark.parametrize('kind', KINDS)
+    def test_only_with_access_to_the_vehicle(self, client, api_headers, other_user, stored, kind):
+        url = stored(kind)
+        other = {'X-API-Key': other_user.generate_api_key()}
+        db.session.commit()
+        assert client.get(url).status_code == 401
+        assert client.get(url, headers={'X-API-Key': 'wrong'}).status_code == 401
+        assert client.get(url, headers=other).status_code == 404
+        response = client.get(url, headers=api_headers)
+        assert response.status_code == 200
+        assert response.cache_control.private
+
+    @pytest.mark.parametrize('kind', KINDS)
+    def test_a_session_of_someone_without_access(self, client, other_user, stored, kind):
+        url = stored(kind)
+        client.post('/auth/login', data={'username': 'other', 'password': 'TestPass123!'})
+        assert client.get('/vehicles/').status_code == 200
+        assert client.get(url).status_code == 404
+
+    def test_a_shared_vehicle_shares_its_files(self, client, other_user, sample_vehicle, stored):
+        url = stored('expense')
+        sample_vehicle.is_shared = True
+        other = {'X-API-Key': other_user.generate_api_key()}
+        db.session.commit()
+        assert client.get(url, headers=other).status_code == 200
+
+    def test_an_agent_key_opens_it_until_revoked(self, client, test_user, stored):
+        url = stored('expense')
+        record, key = AgentKey.create(test_user, 'Claude', False)
+        db.session.add(record)
+        db.session.commit()
+        headers = {'Authorization': f'Bearer {key}'}
+        assert client.get(url, headers=headers).status_code == 200
+        db.session.delete(record)
+        db.session.commit()
+        assert client.get(url, headers=headers).status_code == 401
+
+    def test_a_browser_without_a_session_goes_to_the_login_page(self, client, stored):
+        response = client.get(stored('expense'), headers={'Accept': 'text/html,*/*;q=0.8'})
+        assert response.status_code == 302 and '/auth/login' in response.headers['Location']
+
+    def test_a_file_no_record_points_at_stays_closed(self, admin_client, uploads):
+        (uploads / 'stray.pdf').write_bytes(b'%PDF')
+        assert admin_client.get('/api/uploads/stray.pdf').status_code == 404

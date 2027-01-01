@@ -10,10 +10,16 @@ This file starts at 0.28.0. Notes for earlier releases are on the
 
 ## [Unreleased]
 
+### Security
+
+- Uploaded files (`/api/uploads/...`) need a signed-in session or an API key with access to the vehicle they belong to. Before, anyone who knew a file's address could open receipts, documents and vehicle photos without signing in. Only the instance's logo and favicon stay public. Direct links kept in other apps now need a key.
+- The expense form checks the content of receipts as well as their extension, and skips a file that is not what its name says.
+
 ### Added
 
 - The Timeline page opens with a combined chart: consumption as a line, with repairs and services placed on it and other expenses along the bottom. Tap a point, or use the arrow keys, to see its date, cost, reading and notes under the chart. Shows the last 12 months or all time.
 - AI agents can connect over MCP at `/mcp`: they can read the whole logbook and, with a read and write key, add, edit, complete and delete records. Each agent gets its own key under Settings → API → AI agents, and everything it changes is listed there with the values before and after. An agent key also works on API v1. See [the setup](docs/integrations.md#ai-agents-mcp).
+- API v1 manages the files attached to expenses: upload one or more with an optional description, list, download, rename, describe, replace and delete them. Each expense now has an `attachment_count`. Over MCP, agents get `list_attachments`, `update_attachment` and `delete_attachment`; the files themselves only travel over HTTP. See [attaching receipts and invoices](docs/integrations.md#attaching-receipts-and-invoices).
 - API v1 covers maintenance schedules, reminders, parts and notes, can complete maintenance and reminders, and has a summary and a combined history for each vehicle.
 - `flask import-may` adds what May's backup leaves out (notes, mileage allowances, trip templates, engine-hour intervals) and keeps May's details that have no field here as notes. See [Moving from May](docs/usage.md#moving-from-may).
 - Tags on fuel logs, to record what a fill-up was for: Vacation, Business, Yosemite 2026, or any name you choose, several per fill-up (#88). Type them comma-separated on the fuel form or tap one already used on your vehicles; the fuel list shows them beside each fill-up. On a shared vehicle everyone sees the same tags, and anyone who can edit the fill-up can change them. Full backups include tags, and a restore brings them back. New tables `tags` and `fuel_log_tags`; `tags` is not fuel-specific, so other records can be tagged later.
